@@ -1,0 +1,233 @@
+{
+ "n_dataset": 20,
+ "ranking": {
+  "5": {
+   "PLS-Net v2028": 5.72,
+   "PLS-Net v1": 5.13,
+   "ResNet-tiny": 5.75,
+   "RepNet": 5.05,
+   "ResNet-8": 4.0,
+   "MobileNetV3-small": 7.71,
+   "MobileNetV2": 9.2,
+   "ShuffleNetV2": 7.97,
+   "GhostNet": 9.12,
+   "ECN b5 32/7/8": 9.48,
+   "PLS-Net v2002": 3.23,
+   "PLS-Net v2006": 5.64
+  },
+  "4": {
+   "PLS-Net v2028": 5.55,
+   "PLS-Net v1": 4.95,
+   "ResNet-tiny": 4.675,
+   "RepNet": 4.1375,
+   "ResNet-8": 3.4625,
+   "MobileNetV3-small": 8.35,
+   "MobileNetV2": 8.7,
+   "ShuffleNetV2": 8.8375,
+   "GhostNet": 10.675,
+   "ECN b5 32/7/8": 9.7125,
+   "PLS-Net v2002": 3.5875,
+   "PLS-Net v2006": 5.3625
+  },
+  "acc3x": {
+   "PLS-Net v2028": 4.785714285714286,
+   "PLS-Net v1": 5.335714285714285,
+   "ResNet-tiny": 5.635714285714286,
+   "RepNet": 5.392857142857143,
+   "ResNet-8": 5.128571428571429,
+   "MobileNetV3-small": 8.735714285714286,
+   "MobileNetV2": 8.8,
+   "ShuffleNetV2": 7.821428571428571,
+   "GhostNet": 9.285714285714285,
+   "ECN b5 32/7/8": 7.585714285714285,
+   "PLS-Net v2002": 4.078571428571428,
+   "PLS-Net v2006": 5.414285714285715
+  }
+ },
+ "n1": {
+  "PLS-Net v2028": 0,
+  "PLS-Net v1": 0,
+  "ResNet-tiny": 0,
+  "RepNet": 0,
+  "ResNet-8": 7,
+  "MobileNetV3-small": 0,
+  "MobileNetV2": 0,
+  "ShuffleNetV2": 0,
+  "GhostNet": 0,
+  "ECN b5 32/7/8": 0,
+  "PLS-Net v2002": 13,
+  "PLS-Net v2006": 0
+ },
+ "lidera": {
+  "5 sumbus": {
+   "melhor_PLS": "PLS-Net v2002",
+   "v_PLS": 3.23,
+   "melhor_nao_PLS": "ResNet-8",
+   "v_nao_PLS": 4.0,
+   "margem": 0.77
+  },
+  "4 sumbus (sem memoria)": {
+   "melhor_PLS": "PLS-Net v2002",
+   "v_PLS": 3.5875,
+   "melhor_nao_PLS": "ResNet-8",
+   "v_nao_PLS": 3.4625,
+   "margem": -0.125
+  }
+ },
+ "c1": false,
+ "c2": {
+  "nao_kalah": 140,
+  "pares": 140,
+  "ok": true
+ },
+ "dominancia": {
+  "PLS-Net v2028": [],
+  "PLS-Net v1": [],
+  "PLS-Net v2002": [
+   "PLS-Net v1"
+  ],
+  "PLS-Net v2006": []
+ },
+ "agg": {
+  "PLS-Net v2028": {
+   "acc": 80.81028333333333,
+   "min": 2.293698394320115,
+   "mem": 1.007787698571117,
+   "gpu": 1.7287519574165344,
+   "cpu": 1.6221499972743914,
+   "macs": 22713120.0,
+   "params": 114098
+  },
+  "PLS-Net v1": {
+   "acc": 79.75732333333333,
+   "min": 1.4152770388524836,
+   "mem": 0.9871382242879603,
+   "gpu": 1.4846880435943604,
+   "cpu": 1.5158499882090837,
+   "macs": 24167040.0,
+   "params": 113162
+  },
+  "ResNet-tiny": {
+   "acc": 80.17170833333333,
+   "min": 2.379130521474608,
+   "mem": 1.10157281261924,
+   "gpu": 0.7626560032367706,
+   "cpu": 1.210899994475767,
+   "macs": 17530616.0,
+   "params": 109260
+  },
+  "RepNet": {
+   "acc": 80.12588333333333,
+   "min": 2.349868219978599,
+   "mem": 1.0606790189770767,
+   "gpu": 0.6348320245742798,
+   "cpu": 0.9292999893659726,
+   "macs": 15299360.0,
+   "params": 113230
+  },
+  "ResNet-8": {
+   "acc": 79.30621666666667,
+   "min": 1.0,
+   "mem": 1.0,
+   "gpu": 0.8729120194911957,
+   "cpu": 0.7967499986989424,
+   "macs": 12239488.0,
+   "params": 75050
+  },
+  "MobileNetV3-small": {
+   "acc": 77.20526666666666,
+   "min": 1.869192144106859,
+   "mem": 0.9874587307344819,
+   "gpu": 4.234783887863159,
+   "cpu": 2.1110500092618167,
+   "macs": 1678112.0,
+   "params": 87274
+  },
+  "MobileNetV2": {
+   "acc": 78.85326666666667,
+   "min": 4.2331401931858705,
+   "mem": 1.1927466820779191,
+   "gpu": 3.7077760696411133,
+   "cpu": 2.4792499898467213,
+   "macs": 6558968.0,
+   "params": 116074
+  },
+  "ShuffleNetV2": {
+   "acc": 78.68778333333333,
+   "min": 2.3815110261014736,
+   "mem": 0.9387755823004496,
+   "gpu": 4.712912082672119,
+   "cpu": 3.032300010090694,
+   "macs": 4226512.0,
+   "params": 115420
+  },
+  "GhostNet": {
+   "acc": 78.02745,
+   "min": 5.282287236203496,
+   "mem": 0.9213751461259848,
+   "gpu": 7.546528100967407,
+   "cpu": 5.485649991896935,
+   "macs": 1802776.0,
+   "params": 112486
+  },
+  "ECN b5 32/7/8": {
+   "acc": 80.54473333333333,
+   "min": 31.816535383650947,
+   "mem": 1.1042431756839142,
+   "gpu": 9.358320236206055,
+   "cpu": 9.28514999395702,
+   "macs": 52755440.0,
+   "params": 108762
+  },
+  "PLS-Net v2002": {
+   "acc": 79.85501666666667,
+   "min": 0.942088013787011,
+   "mem": 0.8714922466176144,
+   "gpu": 1.4480800032615662,
+   "cpu": 1.077399996574968,
+   "macs": 19448448.0,
+   "params": 108522
+  },
+  "PLS-Net v2006": {
+   "acc": 80.08876666666667,
+   "min": 1.7955679167764789,
+   "mem": 1.0163123519444919,
+   "gpu": 1.4668640494346619,
+   "cpu": 1.7668000218691304,
+   "macs": 29123200.0,
+   "params": 111138
+  }
+ },
+ "itens": [
+  {
+   "item": "(C1) PLS-Net lidera o ranking de 5 sumbus (margem >= 0,20 nas versoes de 5 E 4 sumbus; variante unica)",
+   "ok": false,
+   "valor": "{'5 sumbus': 0.77, '4 sumbus (sem memoria)': -0.12}"
+  },
+  {
+   "item": "(C2) v2028 nao 'kalah' em >= 90 % dos pares contra os 7 nao-PLS nao-ECN",
+   "ok": true,
+   "valor": "140 de 140"
+  },
+  {
+   "item": "(C3a) alguma variante PLS domina >= 5 dos 11 outros modelos",
+   "ok": false,
+   "valor": "max 1"
+  },
+  {
+   "item": "(C3b) alguma variante PLS domina todos os 11",
+   "ok": false,
+   "valor": "max 1"
+  },
+  {
+   "item": "(P1) ECN tem a maior acuracia media nos 20 dataset",
+   "ok": false,
+   "valor": "PLS-Net v2028"
+  },
+  {
+   "item": "(P2) PLS-Net v2028 e o segundo em acuracia media",
+   "ok": false,
+   "valor": "ECN b5 32/7/8"
+  }
+ ]
+}

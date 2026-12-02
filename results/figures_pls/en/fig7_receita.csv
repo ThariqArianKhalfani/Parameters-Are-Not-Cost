@@ -1,0 +1,6 @@
+﻿modelo,acc_R0,acc_receita,min_R0,min_receita
+PLS v1,90.6,91.657,3.17,14.91
+PLS v2028,91.157,92.36,5.24,17.42
+"PLS v2028 (recipe, 400 epochs)",91.157,92.78,5.24,39.81
+ResNet-tiny,89.987,89.78,5.67,18.14
+ECN (recipe: 1 seed),91.86,93.5,94.77,110.37

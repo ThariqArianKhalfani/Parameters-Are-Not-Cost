@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "capability": [
+   12,
+   0
+  ],
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+  "host": "Arian",
+  "amp_bf16": true,
+  "channels_last": true,
+  "cap_params": 117450,
+  "smoke": true,
+  "waktu_mulai": "2026-11-11 02:47:46",
+  "families": [
+   {
+    "label": "ResNet-tiny",
+    "model": "resnettiny",
+    "size": 19,
+    "blocks": [
+     1,
+     1,
+     1
+    ],
+    "params_deploy": 109260
+   },
+   {
+    "label": "ECN b5 32/7/8",
+    "model": "ecn",
+    "size": 32,
+    "blocks": [
+     5,
+     7,
+     8
+    ],
+    "params_deploy": 108762
+   }
+  ],
+  "power_limit_w": "[N/A], 3090 MHz",
+  "detik": 88.1,
+  "waktu_selesai": "2026-11-11 02:49:14"
+ },
+ "B_kernel_profile": {
+  "ResNet-tiny": {
+   "wall_ms_step_eager": 25.671673583984376,
+   "ops": {
+    "ops_total": 179,
+    "ops_view_only": 58,
+    "ops_compute": 121,
+    "by_category": {
+     "convolution": 18,
+     "batchnorm": 18,
+     "activation": 14,
+     "add_mul": 17,
+     "cat_copy": 26,
+     "matmul": 3,
+     "reduction": 2,
+     "optimizer": 4
+    },
+    "top": [
+     [
+      "detach",
+      45
+     ],
+     [
+      "_to_copy",
+      25
+     ],
+     [
+      "convolution",
+      9
+     ],
+     [
+      "add_",
+      9
+     ],
+     [
+      "empty",
+      9
+     ],
+     [
+      "native_batch_norm",
+      9
+     ],
+     [
+      "native_batch_norm_backward",
+      9
+     ],
+     [
+      "convolution_backward",
+      9
+     ]
+    ]
+   },
+   "wall_ms_step_graph": 18.788294982910156,
+   "us_per_compute_op_graph": 155.27516514801783,
+   "cupti": null
+  },
+  "ECN b5 32/7/8": {
+   "wall_ms_step_eager": 343.2155517578125,
+   "ops": {
+    "ops_total": 1321,
+    "ops_view_only": 406,
+    "ops_compute": 915,
+    "by_category": {
+     "convolution": 146,
+     "batchnorm": 146,
+     "activation": 146,
+     "add_mul": 207,
+     "cat_copy": 118,
+     "matmul": 3,
+     "reduction": 2,
+     "optimizer": 4
+    },
+    "top": [
+     [
+      "detach",
+      321
+     ],
+     [
+      "add",
+      132
+     ],
+     [
+      "_to_copy",
+      105
+     ],
+     [
+      "convolution",
+      73
+     ],
+     [
+      "add_",
+      73
+     ],
+     [
+      "relu",
+      73
+     ],
+     [
+      "threshold_backward",
+      73
+     ],
+     [
+      "convolution_backward",
+      73
+     ]
+    ]
+   },
+   "wall_ms_step_graph": 331.5844970703125,
+   "us_per_compute_op_graph": 362.3874284921448,
+   "cupti": null
+  }
+ }
+}

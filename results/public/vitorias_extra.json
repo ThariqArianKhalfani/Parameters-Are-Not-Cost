@@ -1,0 +1,237 @@
+{
+ "pareto": {
+  "sem_tolerancia": [
+   "PLS-Net v2028",
+   "PLS-Net v2002",
+   "PLS-Net v2006"
+  ],
+  "com_tolerancia": [
+   "PLS-Net v2028",
+   "PLS-Net v2002",
+   "PLS-Net v2006"
+  ],
+  "com_tolerancia_tempo_geometrico": [
+   "PLS-Net v2028",
+   "PLS-Net v2002",
+   "PLS-Net v2006"
+  ],
+  "dominados_por": {
+   "ResNet-tiny": [
+    "PLS-Net v2028",
+    "PLS-Net v2006"
+   ],
+   "RepNet": [
+    "PLS-Net v2028",
+    "PLS-Net v2006"
+   ],
+   "ResNet-8": [
+    "PLS-Net v2002"
+   ],
+   "MobileNetV3-small": [
+    "PLS-Net v1",
+    "PLS-Net v2002"
+   ],
+   "MobileNetV2": [
+    "PLS-Net v2028",
+    "PLS-Net v1",
+    "PLS-Net v2002",
+    "PLS-Net v2006"
+   ],
+   "ShuffleNetV2": [
+    "PLS-Net v2028",
+    "PLS-Net v1",
+    "PLS-Net v2002",
+    "PLS-Net v2006"
+   ],
+   "GhostNet": [
+    "PLS-Net v2028",
+    "PLS-Net v1",
+    "PLS-Net v2002",
+    "PLS-Net v2006"
+   ],
+   "ECN b5 32/7/8": [
+    "PLS-Net v2028"
+   ]
+  },
+  "pontos": {
+   "PLS-Net v2028": [
+    80.81028333333333,
+    22.358
+   ],
+   "PLS-Net v1": [
+    79.75732333333333,
+    13.545015873015876
+   ],
+   "ResNet-tiny": [
+    80.17170833333333,
+    23.533619047619045
+   ],
+   "RepNet": [
+    80.12588333333333,
+    22.695944444444443
+   ],
+   "ResNet-8": [
+    79.30621666666667,
+    10.355555555555556
+   ],
+   "MobileNetV3-small": [
+    77.20526666666666,
+    15.530166666666666
+   ],
+   "MobileNetV2": [
+    78.85326666666667,
+    39.64911111111112
+   ],
+   "ShuffleNetV2": [
+    78.68778333333333,
+    22.813722222222214
+   ],
+   "GhostNet": [
+    78.02745,
+    48.42011111111112
+   ],
+   "ECN b5 32/7/8": [
+    80.54473333333333,
+    332.3185
+   ],
+   "PLS-Net v2002": [
+    79.85501666666667,
+    9.545444444444446
+   ],
+   "PLS-Net v2006": [
+    80.08876666666667,
+    17.532388888888885
+   ]
+  }
+ },
+ "memoria_mesma_sessao": {
+  "posto": {
+   "PLS-Net v1": 5.181818181818182,
+   "PLS-Net v2002": 1.6363636363636365,
+   "PLS-Net v2006": 7.636363636363637,
+   "PLS-Net v2028": 7.909090909090909,
+   "ResNet-tiny": 9.545454545454545,
+   "RepNet": 7.636363636363637,
+   "ResNet-8": 4.545454545454546,
+   "MobileNetV3-small": 4.454545454545454,
+   "MobileNetV2": 10.636363636363637,
+   "ShuffleNetV2": 4,
+   "GhostNet": 2.8181818181818183
+  },
+  "razao_resnet8": {
+   "PLS-Net v1": 0.9628795962496844,
+   "PLS-Net v2002": 0.9098495183871437,
+   "PLS-Net v2006": 1.0547302652222563,
+   "PLS-Net v2028": 1.0683694882953392,
+   "ResNet-tiny": 1.0929893057814948,
+   "RepNet": 1.0678244384274374,
+   "ResNet-8": 1.0,
+   "MobileNetV3-small": 0.9971294809298002,
+   "MobileNetV2": 1.2658246465888012,
+   "ShuffleNetV2": 0.9937253653555082,
+   "GhostNet": 0.9790991520696054
+  },
+  "primeiro": {
+   "PLS-Net v1": 1,
+   "PLS-Net v2002": 6,
+   "PLS-Net v2006": 0,
+   "PLS-Net v2028": 0,
+   "ResNet-tiny": 0,
+   "RepNet": 0,
+   "ResNet-8": 0,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 4
+  },
+  "n_datasets": 11
+ },
+ "energia_chaves": [
+  "per_run",
+  "per_konfigurasi",
+  "pasangan",
+  "run_tanpa_energi"
+ ],
+ "dp_medio": {
+  "PLS-Net v2028": 0.3650419691592122,
+  "PLS-Net v1": 0.48656429867351025,
+  "ResNet-tiny": 0.5584749567363045,
+  "RepNet": 0.4303477959537088,
+  "ResNet-8": 0.49054373007624763,
+  "MobileNetV3-small": 0.5499976476929688,
+  "MobileNetV2": 0.5751787486737063,
+  "ShuffleNetV2": 0.42850574054030155,
+  "GhostNet": 0.5621062053978061,
+  "ECN b5 32/7/8": 0.4858469756538316,
+  "PLS-Net v2002": 0.45379963577012866,
+  "PLS-Net v2006": 0.5464089808499344
+ },
+ "dificeis": {
+  "datasets": [
+   "pets",
+   "tin32",
+   "retinamnist",
+   "cifar100",
+   "stl10",
+   "tissuemnist"
+  ],
+  "acc": {
+   "PLS-Net v2028": 56.97366666666667,
+   "PLS-Net v1": 54.819611111111115,
+   "ResNet-tiny": 55.56988888888889,
+   "RepNet": 55.77055555555555,
+   "ResNet-8": 53.992444444444445,
+   "MobileNetV3-small": 49.73266666666667,
+   "MobileNetV2": 52.69905555555555,
+   "ShuffleNetV2": 53.538722222222226,
+   "GhostNet": 52.12016666666666,
+   "ECN b5 32/7/8": 55.91733333333333,
+   "PLS-Net v2002": 54.92566666666667,
+   "PLS-Net v2006": 55.32716666666667
+  }
+ },
+ "balanceada": {
+  "PLS-Net v1": 68.35351468519247,
+  "PLS-Net v2002": 69.4864479988961,
+  "PLS-Net v2006": 69.09791440893764,
+  "PLS-Net v2028": 70.26255998228699,
+  "ResNet-tiny": 69.46012251287038,
+  "RepNet": 68.81561080897139,
+  "ResNet-8": 68.5660305429773,
+  "MobileNetV3-small": 65.17782184089323,
+  "MobileNetV2": 67.12301726208206,
+  "ShuffleNetV2": 67.8031030218223,
+  "GhostNet": 67.34884722420617,
+  "ECN": 69.23652525300444
+ },
+ "receita": {
+  "PLS-Net v1": {
+   "r0": 90.6,
+   "receita": 91.65666666666667,
+   "ganho": 1.056666666666672,
+   "n0": 3,
+   "nr": 3
+  },
+  "PLS-Net v2028": {
+   "r0": 91.15666666666667,
+   "receita": 92.36,
+   "ganho": 1.2033333333333331,
+   "n0": 3,
+   "nr": 3
+  },
+  "ResNet-tiny": {
+   "r0": 89.98666666666666,
+   "receita": 89.78,
+   "ganho": -0.20666666666666345,
+   "n0": 3,
+   "nr": 3
+  },
+  "ECN": {
+   "r0": 91.86,
+   "receita": 93.5,
+   "ganho": 1.6400000000000006,
+   "n0": 3,
+   "nr": 1
+  }
+ }
+}

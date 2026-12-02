@@ -1,0 +1,2096 @@
+{
+ "slots": {
+  "S5": {
+   "cap": 5250,
+   "fams": {
+    "ecn_b5": {
+     "n": 3,
+     "mean": 82.04,
+     "sd": 0.2080865204668518,
+     "ci": 0.5169155727986134,
+     "val": 82.68666666666667,
+     "val_seed0": 83.18,
+     "test_seed0": 81.8,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 5136,
+     "macs_juta": 2.8,
+     "size": 11,
+     "epoch_s": 8.457,
+     "tests": [
+      81.8,
+      82.17,
+      82.15
+     ],
+     "lat": 0.21453600004315376,
+     "thr": 89733.75705107544,
+     "d_avg": -4.608219361770509,
+     "d_front": null,
+     "d_interp": null
+    },
+    "ecn_b6": {
+     "n": 3,
+     "mean": 80.40666666666667,
+     "sd": 0.20108041509140936,
+     "ci": 0.49951144222298016,
+     "val": 80.87333333333333,
+     "val_seed0": 81.34,
+     "test_seed0": 80.63,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 4384,
+     "macs_juta": 2.43,
+     "size": 6,
+     "epoch_s": 9.052,
+     "tests": [
+      80.63,
+      80.24,
+      80.35
+     ],
+     "lat": 0.3936159983277321,
+     "thr": 55620.15415147581,
+     "d_avg": -6.003810899303744,
+     "d_front": null,
+     "d_interp": null
+    },
+    "thriftyres_T15": {
+     "n": 1,
+     "mean": 78.76,
+     "sd": null,
+     "ci": null,
+     "val": 78.82,
+     "val_seed0": 78.82,
+     "test_seed0": 78.76,
+     "seeds": [
+      0
+     ],
+     "params": 4909,
+     "macs_juta": 16.24,
+     "size": 21,
+     "epoch_s": 7.191,
+     "tests": [
+      78.76
+     ],
+     "lat": 0.502240002155304,
+     "thr": 38008.09054133041,
+     "d_avg": -7.8203351512973,
+     "d_front": null,
+     "d_interp": null
+    },
+    "thriftyres_T30": {
+     "n": 3,
+     "mean": 79.16333333333333,
+     "sd": 0.36473734842120614,
+     "ci": 0.906057802096938,
+     "val": 79.42666666666666,
+     "val_seed0": 79.64,
+     "test_seed0": 79.44,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 5190,
+     "macs_juta": 29.46,
+     "size": 20,
+     "epoch_s": 16.667,
+     "tests": [
+      79.44,
+      78.75,
+      79.3
+     ],
+     "lat": 1.0238800048828125,
+     "thr": 21108.567008851147,
+     "d_avg": -7.500592712497223,
+     "d_front": null,
+     "d_interp": null
+    },
+    "thriftyres_T45": {
+     "n": 3,
+     "mean": 78.34333333333333,
+     "sd": 0.5953430383680725,
+     "ci": 1.4789140930381524,
+     "val": 79.23333333333333,
+     "val_seed0": 79.4,
+     "test_seed0": 78.11,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 4996,
+     "macs_juta": 35.8,
+     "size": 18,
+     "epoch_s": 24.62,
+     "tests": [
+      78.11,
+      77.9,
+      79.02
+     ],
+     "lat": 1.606335997581482,
+     "thr": 13829.795219382146,
+     "d_avg": -8.26338303649112,
+     "d_front": null,
+     "d_interp": null
+    },
+    "thrifty_lama": {
+     "n": 1,
+     "mean": 76.33,
+     "sd": null,
+     "ci": null,
+     "val": 76.74,
+     "val_seed0": 76.74,
+     "test_seed0": 76.33,
+     "seeds": [
+      0
+     ],
+     "params": 4970,
+     "macs_juta": 20.08,
+     "size": 20,
+     "epoch_s": 5.444,
+     "tests": [
+      76.33
+     ],
+     "lat": 0.29048799723386765,
+     "thr": 93315.20595765406,
+     "d_avg": -10.268880767971552,
+     "d_front": null,
+     "d_interp": null
+    },
+    "resnettiny": {
+     "n": 1,
+     "mean": 75.43,
+     "sd": null,
+     "ci": null,
+     "val": 75.22,
+     "val_seed0": 75.22,
+     "test_seed0": 75.43,
+     "seeds": [
+      0
+     ],
+     "params": 5130,
+     "macs_juta": 0.86,
+     "size": 4,
+     "epoch_s": 1.289,
+     "tests": [
+      75.43
+     ],
+     "lat": 0.06784000247716904,
+     "thr": 190001.40663964965,
+     "d_avg": -11.216463990647185,
+     "d_front": null,
+     "d_interp": null
+    },
+    "repnet": {
+     "n": 1,
+     "mean": 75.09,
+     "sd": null,
+     "ci": null,
+     "val": 75.74,
+     "val_seed0": 75.74,
+     "test_seed0": 75.09,
+     "seeds": [
+      0
+     ],
+     "params": 4798,
+     "macs_juta": 0.7,
+     "size": 4,
+     "epoch_s": 1.34,
+     "tests": [
+      75.09
+     ],
+     "lat": 0.048127999529242516,
+     "thr": 221031.49101859512,
+     "d_avg": -11.455989181035733,
+     "d_front": null,
+     "d_interp": null
+    }
+   },
+   "pub_best": "ecn_b5",
+   "ours_best": "thriftyres_T30",
+   "race": {
+    "diff": -2.8766666666666794,
+    "lo": -3.624439301007734,
+    "hi": -2.1288940323256247,
+    "df": 3.1772164962616816,
+    "verdict": "publik unggul",
+    "params_ratio": 1.0105140186915889
+   },
+   "race_all": {
+    "ecn_b5": {
+     "diff": -2.8766666666666794,
+     "lo": -3.624439301007734,
+     "hi": -2.1288940323256247,
+     "df": 3.1772164962616816
+    },
+    "ecn_b6": {
+     "diff": -1.2433333333333394,
+     "lo": -1.9931244279054363,
+     "hi": -0.49354223876124237,
+     "df": 3.112927822431179
+    }
+   }
+  },
+  "S10": {
+   "cap": 10500,
+   "fams": {
+    "ecn_b5": {
+     "n": 3,
+     "mean": 85.83666666666666,
+     "sd": 0.06350852961085851,
+     "ci": 0.15776393342414613,
+     "val": 86.2,
+     "val_seed0": 86.38,
+     "test_seed0": 85.8,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 9972,
+     "macs_juta": 5.65,
+     "size": 17,
+     "epoch_s": 11.027,
+     "tests": [
+      85.8,
+      85.8,
+      85.91
+     ],
+     "lat": 0.2550639994442463,
+     "thr": 57184.205980706305,
+     "d_avg": -1.8079537092647087,
+     "d_front": 1.2766666666666566,
+     "d_interp": 0.7748465718268704
+    },
+    "ecn_b6": {
+     "n": 3,
+     "mean": 85.26666666666667,
+     "sd": 0.25006665778014725,
+     "ci": 0.6212000150430279,
+     "val": 86.14666666666666,
+     "val_seed0": 86.06,
+     "test_seed0": 85.26,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 9260,
+     "macs_juta": 5.47,
+     "size": 10,
+     "epoch_s": 9.089,
+     "tests": [
+      85.26,
+      85.02,
+      85.52
+     ],
+     "lat": 0.46079200506210327,
+     "thr": 56099.21075609949,
+     "d_avg": -2.2667106340806384,
+     "d_front": 0.7066666666666634,
+     "d_interp": 0.595118285746139
+    },
+    "ecn_b5_paper": {
+     "n": 3,
+     "mean": 85.48,
+     "sd": 0.4950757517794655,
+     "ci": 1.229836345168516,
+     "val": 85.94,
+     "val_seed0": 86.44,
+     "test_seed0": 85.34,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 9066,
+     "macs_juta": 5.11,
+     "size": 16,
+     "epoch_s": 8.913,
+     "tests": [
+      85.34,
+      85.07,
+      86.03
+     ],
+     "lat": 0.19895199686288834,
+     "thr": 77102.75297640063,
+     "d_avg": -2.0215815428616253,
+     "d_front": 0.9200000000000017,
+     "d_interp": 0.9200000000000017
+    },
+    "thriftyres_T15": {
+     "n": 3,
+     "mean": 83.03666666666666,
+     "sd": 0.12423096769056766,
+     "ci": 0.3086068318073759,
+     "val": 83.46666666666667,
+     "val_seed0": 84.18,
+     "test_seed0": 83.18,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 9989,
+     "macs_juta": 35.39,
+     "size": 31,
+     "epoch_s": 8.327,
+     "tests": [
+      83.18,
+      82.97,
+      82.96
+     ],
+     "lat": 0.5062639936804771,
+     "thr": 35361.96039444469,
+     "d_avg": -4.610511621513368,
+     "d_front": -1.5233333333333405,
+     "d_interp": -2.0341272972942903
+    },
+    "thriftyres_T30": {
+     "n": 3,
+     "mean": 84.15,
+     "sd": 0.14000000000000057,
+     "ci": 0.3477792796450476,
+     "val": 84.18666666666667,
+     "val_seed0": 84.02,
+     "test_seed0": 84.29,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 10390,
+     "macs_juta": 66.29,
+     "size": 30,
+     "epoch_s": 19.445,
+     "tests": [
+      84.29,
+      84.01,
+      84.15
+     ],
+     "lat": 1.053712010383606,
+     "thr": 15724.716478689086,
+     "d_avg": -3.5562849556608143,
+     "d_front": -0.4099999999999966,
+     "d_interp": -1.1281566279615447
+    },
+    "thriftyres_T45": {
+     "n": 1,
+     "mean": 83.45,
+     "sd": null,
+     "ci": null,
+     "val": 84.02,
+     "val_seed0": 84.02,
+     "test_seed0": 83.45,
+     "seeds": [
+      0
+     ],
+     "params": 10136,
+     "macs_juta": 86.62,
+     "size": 28,
+     "epoch_s": 32.842,
+     "tests": [
+      83.45
+     ],
+     "lat": 1.6238239705562592,
+     "thr": 11116.683167767338,
+     "d_avg": -4.219116846230392,
+     "d_front": -1.1099999999999994,
+     "d_interp": -1.6977605404158709
+    },
+    "thrifty_lama": {
+     "n": 1,
+     "mean": 81.47,
+     "sd": null,
+     "ci": null,
+     "val": 82.86,
+     "val_seed0": 82.86,
+     "test_seed0": 81.47,
+     "seeds": [
+      0
+     ],
+     "params": 10150,
+     "macs_juta": 44.76,
+     "size": 30,
+     "epoch_s": 7.901,
+     "tests": [
+      81.47
+     ],
+     "lat": 0.3077839985489845,
+     "thr": 40483.65976883769,
+     "d_avg": -6.2011896137437645,
+     "d_front": -3.0900000000000034,
+     "d_interp": -3.6850323865838988
+    },
+    "resnettiny": {
+     "n": 1,
+     "mean": 78.86,
+     "sd": null,
+     "ci": null,
+     "val": 79.28,
+     "val_seed0": 79.28,
+     "test_seed0": 78.86,
+     "seeds": [
+      0
+     ],
+     "params": 7900,
+     "macs_juta": 1.32,
+     "size": 5,
+     "epoch_s": 1.799,
+     "tests": [
+      78.86
+     ],
+     "lat": 0.09174399822950363,
+     "thr": 149965.80431453517,
+     "d_avg": -8.434842187746284,
+     "d_front": null,
+     "d_interp": null
+    },
+    "repnet": {
+     "n": 1,
+     "mean": 78.46,
+     "sd": null,
+     "ci": null,
+     "val": 79.68,
+     "val_seed0": 79.68,
+     "test_seed0": 78.46,
+     "seeds": [
+      0
+     ],
+     "params": 7390,
+     "macs_juta": 1.06,
+     "size": 5,
+     "epoch_s": 2.01,
+     "tests": [
+      78.46
+     ],
+     "lat": 0.0711359977722168,
+     "thr": 186059.6216214825,
+     "d_avg": -8.73462487841212,
+     "d_front": null,
+     "d_interp": null
+    }
+   },
+   "pub_best": "ecn_b5",
+   "ours_best": "thriftyres_T30",
+   "race": {
+    "diff": -1.6866666666666532,
+    "lo": -1.9815679742091223,
+    "hi": -1.391765359124184,
+    "df": 2.7896888050279425,
+    "verdict": "publik unggul",
+    "params_ratio": 1.04191736863217
+   },
+   "race_all": {
+    "ecn_b5": {
+     "diff": -1.6866666666666532,
+     "lo": -1.9815679742091223,
+     "hi": -1.391765359124184,
+     "df": 2.7896888050279425
+    },
+    "ecn_b6": {
+     "diff": -1.11666666666666,
+     "lo": -1.6300676229091051,
+     "hi": -0.603265710424215,
+     "df": 3.1415821501014287
+    },
+    "ecn_b5_paper": {
+     "diff": -1.3299999999999983,
+     "lo": -2.453971420894182,
+     "hi": -0.20602857910581474,
+     "df": 2.317836944121861
+    }
+   }
+  },
+  "S15": {
+   "cap": 15750,
+   "fams": {
+    "ecn_b5": {
+     "n": 3,
+     "mean": 87.71666666666667,
+     "sd": 0.005773502691899211,
+     "ci": 0.014342175765838879,
+     "val": 88.41333333333333,
+     "val_seed0": 88.7,
+     "test_seed0": 87.71,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 15102,
+     "macs_juta": 8.75,
+     "size": 22,
+     "epoch_s": 12.336,
+     "tests": [
+      87.71,
+      87.72,
+      87.72
+     ],
+     "lat": 0.3096799999475479,
+     "thr": 39868.51643427962,
+     "d_avg": -0.5512365453737686,
+     "d_front": 3.1566666666666663,
+     "d_interp": 0.46819665854241066
+    },
+    "ecn_b6": {
+     "n": 3,
+     "mean": 87.62333333333333,
+     "sd": 0.28571547618799986,
+     "ci": 0.7097565892293138,
+     "val": 88.4,
+     "val_seed0": 88.46,
+     "test_seed0": 87.92,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 15704,
+     "macs_juta": 9.63,
+     "size": 14,
+     "epoch_s": 10.874,
+     "tests": [
+      87.92,
+      87.35,
+      87.6
+     ],
+     "lat": 0.47063200175762177,
+     "thr": 43646.41347979708,
+     "d_avg": -0.7032695110839597,
+     "d_front": 3.0633333333333326,
+     "d_interp": 0.16892865380374644
+    },
+    "thriftyres_T15": {
+     "n": 1,
+     "mean": 85.48,
+     "sd": null,
+     "ci": null,
+     "val": 86.54,
+     "val_seed0": 86.54,
+     "test_seed0": 85.48,
+     "seeds": [
+      0
+     ],
+     "params": 15349,
+     "macs_juta": 56.02,
+     "size": 39,
+     "epoch_s": 13.664,
+     "tests": [
+      85.48
+     ],
+     "lat": 0.5122399926185608,
+     "thr": 24163.76378528122,
+     "d_avg": -2.812265822927472,
+     "d_front": 0.9200000000000017,
+     "d_interp": -1.8539408375732194
+    },
+    "thriftyres_T30": {
+     "n": 3,
+     "mean": 85.78999999999999,
+     "sd": 0.45530209751329165,
+     "ci": 1.131033110671794,
+     "val": 86.59333333333333,
+     "val_seed0": 86.86,
+     "test_seed0": 85.71,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 15101,
+     "macs_juta": 100.84,
+     "size": 37,
+     "epoch_s": 30.035,
+     "tests": [
+      85.71,
+      86.28,
+      85.38
+     ],
+     "lat": 1.032440036535263,
+     "thr": 10168.17782452153,
+     "d_avg": -2.477803770274676,
+     "d_front": 1.2299999999999898,
+     "d_interp": -1.45812113869313
+    },
+    "thriftyres_T45": {
+     "n": 3,
+     "mean": 85.90333333333334,
+     "sd": 0.25696951829610964,
+     "ci": 0.6383476711696825,
+     "val": 86.62,
+     "val_seed0": 86.82,
+     "test_seed0": 85.63,
+     "seeds": [
+      0,
+      1,
+      2
+     ],
+     "params": 15544,
+     "macs_juta": 143.19,
+     "size": 36,
+     "epoch_s": 35.494,
+     "tests": [
+      85.63,
+      85.94,
+      86.14
+     ],
+     "lat": 1.4579520225524902,
+     "thr": 7846.718180817354,
+     "d_avg": -2.4078907814461274,
+     "d_front": 1.3433333333333337,
+     "d_interp": -1.4971184761975849
+    },
+    "thrifty_lama": {
+     "n": 1,
+     "mean": 84.64,
+     "sd": null,
+     "ci": null,
+     "val": 85.28,
+     "val_seed0": 85.28,
+     "test_seed0": 84.64,
+     "seeds": [
+      0
+     ],
+     "params": 15590,
+     "macs_juta": 71.54,
+     "size": 38,
+     "epoch_s": 11.31,
+     "tests": [
+      84.64
+     ],
+     "lat": 0.28272799402475357,
+     "thr": 34369.871215429914,
+     "d_avg": -3.6756616533043314,
+     "d_front": 0.0799999999999983,
+     "d_interp": -2.7760199315269887
+    },
+    "resnettiny": {
+     "n": 1,
+     "mean": 83.25,
+     "sd": null,
+     "ci": null,
+     "val": 83.14,
+     "val_seed0": 83.14,
+     "test_seed0": 83.25,
+     "seeds": [
+      0
+     ],
+     "params": 15228,
+     "macs_juta": 2.5,
+     "size": 7,
+     "epoch_s": 2.132,
+     "tests": [
+      83.25
+     ],
+     "lat": 0.11511199735105038,
+     "thr": 228722.81320627776,
+     "d_avg": -5.030380481178511,
+     "d_front": -1.3100000000000023,
+     "d_interp": -4.04224374598158
+    },
+    "repnet": {
+     "n": 1,
+     "mean": 82.08,
+     "sd": null,
+     "ci": null,
+     "val": 83.1,
+     "val_seed0": 83.1,
+     "test_seed0": 82.08,
+     "seeds": [
+      0
+     ],
+     "params": 14248,
+     "macs_juta": 2.0,
+     "size": 7,
+     "epoch_s": 2.302,
+     "tests": [
+      82.08
+     ],
+     "lat": 0.08630400151014328,
+     "thr": 337547.23074310867,
+     "d_avg": -6.100487140835568,
+     "d_front": -2.480000000000004,
+     "d_interp": -4.861790065334446
+    }
+   },
+   "pub_best": "ecn_b5",
+   "ours_best": "thriftyres_T45",
+   "race": {
+    "diff": -1.8133333333333326,
+    "lo": -2.4512253756729327,
+    "hi": -1.1754412909937324,
+    "df": 2.002019181716673,
+    "verdict": "publik unggul",
+    "params_ratio": 1.0292676466693154
+   },
+   "race_all": {
+    "ecn_b5": {
+     "diff": -1.8133333333333326,
+     "lo": -2.4512253756729327,
+     "hi": -1.1754412909937324,
+     "df": 2.002019181716673
+    },
+    "ecn_b6": {
+     "diff": -1.7199999999999989,
+     "lo": -2.3387051218453894,
+     "hi": -1.1012948781546084,
+     "df": 3.9558506674385545
+    }
+   }
+  }
+ },
+ "q1c": {
+  "test": 85.44,
+  "val": 89.8,
+  "claim": 84.56,
+  "diff": 0.8799999999999955,
+  "params": 9066,
+  "reproduced": false,
+  "epochs": 500,
+  "label": "lebih tinggi dari klaim (di luar ±0,6)"
+ },
+ "avg_line": {
+  "a": 73.817480357416,
+  "b": 3.4578376829447137,
+  "sd": 1.6106778221160574,
+  "n": 42
+ },
+ "n_runs": 52,
+ "inf": {
+  "q_ecn_b5_S5": {
+   "id": "q_ecn_b5_S5",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 11,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S5",
+   "params_train": 5136,
+   "params_deploy": 5136,
+   "macs_juta": 2.8,
+   "lat": 0.21453600004315376,
+   "lat_rounds": [
+    0.21348799765110016,
+    0.21558400243520737
+   ],
+   "drift_pct": 1.0,
+   "thr": 89733.75705107544,
+   "lat32_eager": 2.082720011472702,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b6_S5": {
+   "id": "q_ecn_b6_S5",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 6,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S5",
+   "params_train": 4384,
+   "params_deploy": 4384,
+   "macs_juta": 2.43,
+   "lat": 0.3936159983277321,
+   "lat_rounds": [
+    0.39476799964904785,
+    0.3924639970064163
+   ],
+   "drift_pct": 0.6,
+   "thr": 55620.15415147581,
+   "lat32_eager": 3.470959961414337,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T15_S5": {
+   "id": "q_thriftyres_T15_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 21,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S5",
+   "params_train": 4909,
+   "params_deploy": 4909,
+   "macs_juta": 16.24,
+   "lat": 0.502240002155304,
+   "lat_rounds": [
+    0.49246400594711304,
+    0.5120159983634949
+   ],
+   "drift_pct": 3.9,
+   "thr": 38008.09054133041,
+   "lat32_eager": 4.524327993392944,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T30_S5": {
+   "id": "q_thriftyres_T30_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 20,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S5",
+   "params_train": 5190,
+   "params_deploy": 5190,
+   "macs_juta": 29.46,
+   "lat": 1.0238800048828125,
+   "lat_rounds": [
+    1.0183680057525635,
+    1.0293920040130615
+   ],
+   "drift_pct": 1.1,
+   "thr": 21108.567008851147,
+   "lat32_eager": 8.770503997802734,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T45_S5": {
+   "id": "q_thriftyres_T45_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 18,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S5",
+   "params_train": 4996,
+   "params_deploy": 4996,
+   "macs_juta": 35.8,
+   "lat": 1.606335997581482,
+   "lat_rounds": [
+    1.6530880331993103,
+    1.5595839619636536
+   ],
+   "drift_pct": 5.8,
+   "thr": 13829.795219382146,
+   "lat32_eager": 12.965312004089355,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thrifty_lama_S5": {
+   "id": "q_thrifty_lama_S5",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 20,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S5",
+   "params_train": 4990,
+   "params_deploy": 4970,
+   "macs_juta": 20.08,
+   "lat": 0.29048799723386765,
+   "lat_rounds": [
+    0.2922400087118149,
+    0.2887359857559204
+   ],
+   "drift_pct": 1.2,
+   "thr": 93315.20595765406,
+   "lat32_eager": 1.617784023284912,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_resnettiny_S5": {
+   "id": "q_resnettiny_S5",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 4,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S5",
+   "params_train": 5214,
+   "params_deploy": 5130,
+   "macs_juta": 0.86,
+   "lat": 0.06784000247716904,
+   "lat_rounds": [
+    0.06780800223350525,
+    0.06787200272083282
+   ],
+   "drift_pct": 0.1,
+   "thr": 190001.40663964965,
+   "lat32_eager": 0.6268479973077774,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_repnet_S5": {
+   "id": "q_repnet_S5",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 4,
+   "blocks": null,
+   "keterangan": "kami: repnet S5",
+   "params_train": 5530,
+   "params_deploy": 4798,
+   "macs_juta": 0.7,
+   "lat": 0.048127999529242516,
+   "lat_rounds": [
+    0.05145600065588951,
+    0.04479999840259552
+   ],
+   "drift_pct": 13.8,
+   "thr": 221031.49101859512,
+   "lat32_eager": 0.4001759961247444,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b5_S10": {
+   "id": "q_ecn_b5_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 17,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S10",
+   "params_train": 9972,
+   "params_deploy": 9972,
+   "macs_juta": 5.65,
+   "lat": 0.2550639994442463,
+   "lat_rounds": [
+    0.24401599913835526,
+    0.26611199975013733
+   ],
+   "drift_pct": 8.7,
+   "thr": 57184.205980706305,
+   "lat32_eager": 2.0367599725723267,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b6_S10": {
+   "id": "q_ecn_b6_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 10,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S10",
+   "params_train": 9260,
+   "params_deploy": 9260,
+   "macs_juta": 5.47,
+   "lat": 0.46079200506210327,
+   "lat_rounds": [
+    0.4612320065498352,
+    0.46035200357437134
+   ],
+   "drift_pct": 0.2,
+   "thr": 56099.21075609949,
+   "lat32_eager": 3.48035204410553,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b5_paper_S10": {
+   "id": "q_ecn_b5_paper_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 16,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5_paper S10",
+   "params_train": 9066,
+   "params_deploy": 9066,
+   "macs_juta": 5.11,
+   "lat": 0.19895199686288834,
+   "lat_rounds": [
+    0.19912000000476837,
+    0.1987839937210083
+   ],
+   "drift_pct": 0.2,
+   "thr": 77102.75297640063,
+   "lat32_eager": 2.0458719730377197,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T15_S10": {
+   "id": "q_thriftyres_T15_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 31,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S10",
+   "params_train": 9989,
+   "params_deploy": 9989,
+   "macs_juta": 35.39,
+   "lat": 0.5062639936804771,
+   "lat_rounds": [
+    0.5184159874916077,
+    0.4941119998693466
+   ],
+   "drift_pct": 4.8,
+   "thr": 35361.96039444469,
+   "lat32_eager": 4.649335980415344,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T30_S10": {
+   "id": "q_thriftyres_T30_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 30,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S10",
+   "params_train": 10390,
+   "params_deploy": 10390,
+   "macs_juta": 66.29,
+   "lat": 1.053712010383606,
+   "lat_rounds": [
+    1.0542240142822266,
+    1.0532000064849854
+   ],
+   "drift_pct": 0.1,
+   "thr": 15724.716478689086,
+   "lat32_eager": 9.666559934616089,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T45_S10": {
+   "id": "q_thriftyres_T45_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 28,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S10",
+   "params_train": 10136,
+   "params_deploy": 10136,
+   "macs_juta": 86.62,
+   "lat": 1.6238239705562592,
+   "lat_rounds": [
+    1.6401919722557068,
+    1.6074559688568115
+   ],
+   "drift_pct": 2.0,
+   "thr": 11116.683167767338,
+   "lat32_eager": 14.55027174949646,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thrifty_lama_S10": {
+   "id": "q_thrifty_lama_S10",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 30,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S10",
+   "params_train": 10180,
+   "params_deploy": 10150,
+   "macs_juta": 44.76,
+   "lat": 0.3077839985489845,
+   "lat_rounds": [
+    0.30512000620365143,
+    0.3104479908943176
+   ],
+   "drift_pct": 1.7,
+   "thr": 40483.65976883769,
+   "lat32_eager": 2.0371439456939697,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_resnettiny_S10": {
+   "id": "q_resnettiny_S10",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 5,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S10",
+   "params_train": 8005,
+   "params_deploy": 7900,
+   "macs_juta": 1.32,
+   "lat": 0.09174399822950363,
+   "lat_rounds": [
+    0.09177599847316742,
+    0.09171199798583984
+   ],
+   "drift_pct": 0.1,
+   "thr": 149965.80431453517,
+   "lat32_eager": 0.6136559993028641,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_repnet_S10": {
+   "id": "q_repnet_S10",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 5,
+   "blocks": null,
+   "keterangan": "kami: repnet S10",
+   "params_train": 8460,
+   "params_deploy": 7390,
+   "macs_juta": 1.06,
+   "lat": 0.0711359977722168,
+   "lat_rounds": [
+    0.07103999704122543,
+    0.07123199850320816
+   ],
+   "drift_pct": 0.3,
+   "thr": 186059.6216214825,
+   "lat32_eager": 0.413952000439167,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b5_S15": {
+   "id": "q_ecn_b5_S15",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 22,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S15",
+   "params_train": 15102,
+   "params_deploy": 15102,
+   "macs_juta": 8.75,
+   "lat": 0.3096799999475479,
+   "lat_rounds": [
+    0.33820798993110657,
+    0.28115200996398926
+   ],
+   "drift_pct": 18.4,
+   "thr": 39868.51643427962,
+   "lat32_eager": 2.0518800020217896,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_ecn_b6_S15": {
+   "id": "q_ecn_b6_S15",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 14,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S15",
+   "params_train": 15704,
+   "params_deploy": 15704,
+   "macs_juta": 9.63,
+   "lat": 0.47063200175762177,
+   "lat_rounds": [
+    0.46964800357818604,
+    0.4716159999370575
+   ],
+   "drift_pct": 0.4,
+   "thr": 43646.41347979708,
+   "lat32_eager": 3.4966320395469666,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T15_S15": {
+   "id": "q_thriftyres_T15_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 39,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S15",
+   "params_train": 15349,
+   "params_deploy": 15349,
+   "macs_juta": 56.02,
+   "lat": 0.5122399926185608,
+   "lat_rounds": [
+    0.5062559843063354,
+    0.5182240009307861
+   ],
+   "drift_pct": 2.3,
+   "thr": 24163.76378528122,
+   "lat32_eager": 4.899608016014099,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T30_S15": {
+   "id": "q_thriftyres_T30_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 37,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S15",
+   "params_train": 15101,
+   "params_deploy": 15101,
+   "macs_juta": 100.84,
+   "lat": 1.032440036535263,
+   "lat_rounds": [
+    1.0335200428962708,
+    1.0313600301742554
+   ],
+   "drift_pct": 0.2,
+   "thr": 10168.17782452153,
+   "lat32_eager": 9.755208015441895,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thriftyres_T45_S15": {
+   "id": "q_thriftyres_T45_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 36,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S15",
+   "params_train": 15544,
+   "params_deploy": 15544,
+   "macs_juta": 143.19,
+   "lat": 1.4579520225524902,
+   "lat_rounds": [
+    1.461296021938324,
+    1.4546080231666565
+   ],
+   "drift_pct": 0.5,
+   "thr": 7846.718180817354,
+   "lat32_eager": 14.10319185256958,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_thrifty_lama_S15": {
+   "id": "q_thrifty_lama_S15",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 38,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S15",
+   "params_train": 15628,
+   "params_deploy": 15590,
+   "macs_juta": 71.54,
+   "lat": 0.28272799402475357,
+   "lat_rounds": [
+    0.27955199778079987,
+    0.2859039902687073
+   ],
+   "drift_pct": 2.2,
+   "thr": 34369.871215429914,
+   "lat32_eager": 2.2123599648475647,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_resnettiny_S15": {
+   "id": "q_resnettiny_S15",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 7,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S15",
+   "params_train": 15375,
+   "params_deploy": 15228,
+   "macs_juta": 2.5,
+   "lat": 0.11511199735105038,
+   "lat_rounds": [
+    0.09569599851965904,
+    0.1345279961824417
+   ],
+   "drift_pct": 33.7,
+   "thr": 228722.81320627776,
+   "lat32_eager": 0.6488080024719238,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "q_repnet_S15": {
+   "id": "q_repnet_S15",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 7,
+   "blocks": null,
+   "keterangan": "kami: repnet S15",
+   "params_train": 16180,
+   "params_deploy": 14248,
+   "macs_juta": 2.0,
+   "lat": 0.08630400151014328,
+   "lat_rounds": [
+    0.08734400197863579,
+    0.08526400104165077
+   ],
+   "drift_pct": 2.4,
+   "thr": 337547.23074310867,
+   "lat32_eager": 0.4413599967956543,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "ours_resnettiny_c10": {
+   "id": "ours_resnettiny_c10",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 11,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: ResNet-tiny",
+   "params_train": 37267,
+   "params_deploy": 37036,
+   "macs_juta": 6.0,
+   "lat": 0.09796799719333649,
+   "lat_rounds": [
+    0.0984639972448349,
+    0.09747199714183807
+   ],
+   "drift_pct": 1.0,
+   "thr": 159048.5234868445,
+   "lat32_eager": 0.6621599942445755,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "pub_resnet20_c10": {
+   "id": "pub_resnet20_c10",
+   "dataset": "cifar10",
+   "model": "cifarresnet",
+   "size": 20,
+   "blocks": null,
+   "keterangan": "publik: ResNet-20 (He et al.)",
+   "params_train": 269722,
+   "params_deploy": 269034,
+   "macs_juta": 40.55,
+   "lat": 0.14534400403499603,
+   "lat_rounds": [
+    0.13494400680065155,
+    0.15574400126934052
+   ],
+   "drift_pct": 14.3,
+   "thr": 98790.68879500194,
+   "lat32_eager": 1.7961679995059967,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  },
+  "pub_ecn_b6_16_34_c10": {
+   "id": "pub_ecn_b6_16_34_c10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 16,
+   "blocks": [
+    6,
+    3,
+    4
+   ],
+   "keterangan": "publik: ECN blok 6, 16 kanal, skala 3/4",
+   "params_train": 35370,
+   "params_deploy": 35370,
+   "macs_juta": 19.05,
+   "lat": 0.655008003115654,
+   "lat_rounds": [
+    0.6468639969825745,
+    0.6631520092487335
+   ],
+   "drift_pct": 2.5,
+   "thr": 28020.770266284933,
+   "lat32_eager": 6.789535880088806,
+   "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+   "torch": "2.11.0+cu128"
+  }
+ },
+ "inf1650": {
+  "q_ecn_b5_S5": {
+   "id": "q_ecn_b5_S5",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 11,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S5",
+   "params_train": 5136,
+   "params_deploy": 5136,
+   "macs_juta": 2.8,
+   "lat": 0.274447999894619,
+   "lat_rounds": [
+    0.2727520018815994,
+    0.27614399790763855
+   ],
+   "drift_pct": 1.2,
+   "thr": 28427.226233864465,
+   "lat32_eager": 1.2928320169448853,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b6_S5": {
+   "id": "q_ecn_b6_S5",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 6,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S5",
+   "params_train": 4384,
+   "params_deploy": 4384,
+   "macs_juta": 2.43,
+   "lat": 0.4474080055952072,
+   "lat_rounds": [
+    0.4442560076713562,
+    0.4505600035190582
+   ],
+   "drift_pct": 1.4,
+   "thr": 23540.38672396398,
+   "lat32_eager": 2.226415991783142,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T15_S5": {
+   "id": "q_thriftyres_T15_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 21,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S5",
+   "params_train": 4909,
+   "params_deploy": 4909,
+   "macs_juta": 16.24,
+   "lat": 1.3105599880218506,
+   "lat_rounds": [
+    1.3004800081253052,
+    1.320639967918396
+   ],
+   "drift_pct": 1.5,
+   "thr": 14375.253723717553,
+   "lat32_eager": 2.525599956512451,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T30_S5": {
+   "id": "q_thriftyres_T30_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 20,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S5",
+   "params_train": 5190,
+   "params_deploy": 5190,
+   "macs_juta": 29.46,
+   "lat": 2.807111978530884,
+   "lat_rounds": [
+    2.7965919971466064,
+    2.817631959915161
+   ],
+   "drift_pct": 0.7,
+   "thr": 4519.665671105778,
+   "lat32_eager": 5.0052560567855835,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T45_S5": {
+   "id": "q_thriftyres_T45_S5",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 18,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S5",
+   "params_train": 4996,
+   "params_deploy": 4996,
+   "macs_juta": 35.8,
+   "lat": 2.5388399362564087,
+   "lat_rounds": [
+    2.529007911682129,
+    2.5486719608306885
+   ],
+   "drift_pct": 0.8,
+   "thr": 2978.3379294258884,
+   "lat32_eager": 7.4514080286026,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thrifty_lama_S5": {
+   "id": "q_thrifty_lama_S5",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 20,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S5",
+   "params_train": 4990,
+   "params_deploy": 4970,
+   "macs_juta": 20.08,
+   "lat": 1.0795040130615234,
+   "lat_rounds": [
+    1.076192021369934,
+    1.0828160047531128
+   ],
+   "drift_pct": 0.6,
+   "thr": 7788.1340981863195,
+   "lat32_eager": 1.154776006937027,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_resnettiny_S5": {
+   "id": "q_resnettiny_S5",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 4,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S5",
+   "params_train": 5214,
+   "params_deploy": 5130,
+   "macs_juta": 0.86,
+   "lat": 0.12541599944233894,
+   "lat_rounds": [
+    0.12492799758911133,
+    0.12590400129556656
+   ],
+   "drift_pct": 0.8,
+   "thr": 70807.22599561804,
+   "lat32_eager": 0.4230160042643547,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_repnet_S5": {
+   "id": "q_repnet_S5",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 4,
+   "blocks": null,
+   "keterangan": "kami: repnet S5",
+   "params_train": 5530,
+   "params_deploy": 4798,
+   "macs_juta": 0.7,
+   "lat": 0.0974080003798008,
+   "lat_rounds": [
+    0.09651199728250504,
+    0.09830400347709656
+   ],
+   "drift_pct": 1.8,
+   "thr": 103628.15748597117,
+   "lat32_eager": 0.2932640016078949,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b5_S10": {
+   "id": "q_ecn_b5_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 17,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S10",
+   "params_train": 9972,
+   "params_deploy": 9972,
+   "macs_juta": 5.65,
+   "lat": 0.2775840014219284,
+   "lat_rounds": [
+    0.2764799892902374,
+    0.2786880135536194
+   ],
+   "drift_pct": 0.8,
+   "thr": 19689.230945999952,
+   "lat32_eager": 1.3193279802799225,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b6_S10": {
+   "id": "q_ecn_b6_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 10,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S10",
+   "params_train": 9260,
+   "params_deploy": 9260,
+   "macs_juta": 5.47,
+   "lat": 0.5280400067567825,
+   "lat_rounds": [
+    0.5275680124759674,
+    0.5285120010375977
+   ],
+   "drift_pct": 0.2,
+   "thr": 12832.473547278534,
+   "lat32_eager": 2.222383975982666,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b5_paper_S10": {
+   "id": "q_ecn_b5_paper_S10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 16,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5_paper S10",
+   "params_train": 9066,
+   "params_deploy": 9066,
+   "macs_juta": 5.11,
+   "lat": 0.3258480057120323,
+   "lat_rounds": [
+    0.32555200159549713,
+    0.3261440098285675
+   ],
+   "drift_pct": 0.2,
+   "thr": 23007.875514274674,
+   "lat32_eager": 1.3289199769496918,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T15_S10": {
+   "id": "q_thriftyres_T15_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 31,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S10",
+   "params_train": 9989,
+   "params_deploy": 9989,
+   "macs_juta": 35.39,
+   "lat": 2.145848035812378,
+   "lat_rounds": [
+    2.137984037399292,
+    2.153712034225464
+   ],
+   "drift_pct": 0.7,
+   "thr": 6161.45583883705,
+   "lat32_eager": 2.563088059425354,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T30_S10": {
+   "id": "q_thriftyres_T30_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 30,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S10",
+   "params_train": 10390,
+   "params_deploy": 10390,
+   "macs_juta": 66.29,
+   "lat": 4.094879865646362,
+   "lat_rounds": [
+    4.079423904418945,
+    4.110335826873779
+   ],
+   "drift_pct": 0.8,
+   "thr": 2892.0122241901754,
+   "lat32_eager": 5.076871991157532,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T45_S10": {
+   "id": "q_thriftyres_T45_S10",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 28,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S10",
+   "params_train": 10136,
+   "params_deploy": 10136,
+   "macs_juta": 86.62,
+   "lat": 4.311063885688782,
+   "lat_rounds": [
+    4.3089919090271,
+    4.313135862350464
+   ],
+   "drift_pct": 0.1,
+   "thr": 2198.1483883549436,
+   "lat32_eager": 7.54097592830658,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thrifty_lama_S10": {
+   "id": "q_thrifty_lama_S10",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 30,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S10",
+   "params_train": 10180,
+   "params_deploy": 10150,
+   "macs_juta": 44.76,
+   "lat": 2.0569199919700623,
+   "lat_rounds": [
+    2.056496024131775,
+    2.0573439598083496
+   ],
+   "drift_pct": 0.0,
+   "thr": 4870.53821194105,
+   "lat32_eager": 1.1652640104293823,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_resnettiny_S10": {
+   "id": "q_resnettiny_S10",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 5,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S10",
+   "params_train": 8005,
+   "params_deploy": 7900,
+   "macs_juta": 1.32,
+   "lat": 0.16366399824619293,
+   "lat_rounds": [
+    0.16368000209331512,
+    0.16364799439907074
+   ],
+   "drift_pct": 0.0,
+   "thr": 71127.2416523064,
+   "lat32_eager": 0.42235200852155685,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_repnet_S10": {
+   "id": "q_repnet_S10",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 5,
+   "blocks": null,
+   "keterangan": "kami: repnet S10",
+   "params_train": 8460,
+   "params_deploy": 7390,
+   "macs_juta": 1.06,
+   "lat": 0.14107200503349304,
+   "lat_rounds": [
+    0.14083200693130493,
+    0.14131200313568115
+   ],
+   "drift_pct": 0.3,
+   "thr": 95281.76678300812,
+   "lat32_eager": 0.29312000423669815,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b5_S15": {
+   "id": "q_ecn_b5_S15",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 22,
+   "blocks": [
+    5,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b5 S15",
+   "params_train": 15102,
+   "params_deploy": 15102,
+   "macs_juta": 8.75,
+   "lat": 0.3434159979224205,
+   "lat_rounds": [
+    0.3436319977045059,
+    0.3431999981403351
+   ],
+   "drift_pct": 0.1,
+   "thr": 13418.893329824466,
+   "lat32_eager": 1.3210319876670837,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_ecn_b6_S15": {
+   "id": "q_ecn_b6_S15",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 14,
+   "blocks": [
+    6,
+    1,
+    2
+   ],
+   "keterangan": "publik: ecn_b6 S15",
+   "params_train": 15704,
+   "params_deploy": 15704,
+   "macs_juta": 9.63,
+   "lat": 0.5709600150585175,
+   "lat_rounds": [
+    0.573632001876831,
+    0.5682880282402039
+   ],
+   "drift_pct": 0.9,
+   "thr": 13771.942209677549,
+   "lat32_eager": 2.241167962551117,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T15_S15": {
+   "id": "q_thriftyres_T15_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 39,
+   "blocks": [
+    15,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T15 S15",
+   "params_train": 15349,
+   "params_deploy": 15349,
+   "macs_juta": 56.02,
+   "lat": 1.7288320362567902,
+   "lat_rounds": [
+    1.7312000393867493,
+    1.726464033126831
+   ],
+   "drift_pct": 0.3,
+   "thr": 1838.866361024241,
+   "lat32_eager": 2.5521680116653442,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T30_S15": {
+   "id": "q_thriftyres_T30_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 37,
+   "blocks": [
+    30,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T30 S15",
+   "params_train": 15101,
+   "params_deploy": 15101,
+   "macs_juta": 100.84,
+   "lat": 4.476903796195984,
+   "lat_rounds": [
+    4.470127820968628,
+    4.48367977142334
+   ],
+   "drift_pct": 0.3,
+   "thr": 901.1582839484206,
+   "lat32_eager": 5.112863898277283,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thriftyres_T45_S15": {
+   "id": "q_thriftyres_T45_S15",
+   "dataset": "cifar10",
+   "model": "thriftyres",
+   "size": 36,
+   "blocks": [
+    45,
+    5
+   ],
+   "keterangan": "kami: thriftyres_T45 S15",
+   "params_train": 15544,
+   "params_deploy": 15544,
+   "macs_juta": 143.19,
+   "lat": 3.4962639808654785,
+   "lat_rounds": [
+    3.480191946029663,
+    3.512336015701294
+   ],
+   "drift_pct": 0.9,
+   "thr": 869.2895167690613,
+   "lat32_eager": 7.6000001430511475,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_thrifty_lama_S15": {
+   "id": "q_thrifty_lama_S15",
+   "dataset": "cifar10",
+   "model": "thrifty",
+   "size": 38,
+   "blocks": null,
+   "keterangan": "kami: thrifty_lama S15",
+   "params_train": 15628,
+   "params_deploy": 15590,
+   "macs_juta": 71.54,
+   "lat": 2.0759920477867126,
+   "lat_rounds": [
+    2.076672077178955,
+    2.07531201839447
+   ],
+   "drift_pct": 0.1,
+   "thr": 1425.974792756374,
+   "lat32_eager": 1.1566160023212433,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_resnettiny_S15": {
+   "id": "q_resnettiny_S15",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 7,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: resnettiny S15",
+   "params_train": 15375,
+   "params_deploy": 15228,
+   "macs_juta": 2.5,
+   "lat": 0.3715680092573166,
+   "lat_rounds": [
+    0.37273600697517395,
+    0.37040001153945923
+   ],
+   "drift_pct": 0.6,
+   "thr": 13640.343678980447,
+   "lat32_eager": 0.42949599772691727,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "q_repnet_S15": {
+   "id": "q_repnet_S15",
+   "dataset": "cifar10",
+   "model": "repnet",
+   "size": 7,
+   "blocks": null,
+   "keterangan": "kami: repnet S15",
+   "params_train": 16180,
+   "params_deploy": 14248,
+   "macs_juta": 2.0,
+   "lat": 0.29184000194072723,
+   "lat_rounds": [
+    0.29286399483680725,
+    0.2908160090446472
+   ],
+   "drift_pct": 0.7,
+   "thr": 24923.824848319895,
+   "lat32_eager": 0.3009759932756424,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "ours_resnettiny_c10": {
+   "id": "ours_resnettiny_c10",
+   "dataset": "cifar10",
+   "model": "resnettiny",
+   "size": 11,
+   "blocks": [
+    1,
+    1,
+    1
+   ],
+   "keterangan": "kami: ResNet-tiny",
+   "params_train": 37267,
+   "params_deploy": 37036,
+   "macs_juta": 6.0,
+   "lat": 0.34674400091171265,
+   "lat_rounds": [
+    0.3481599986553192,
+    0.3453280031681061
+   ],
+   "drift_pct": 0.8,
+   "thr": 3977.4217104856234,
+   "lat32_eager": 0.42632799595594406,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "pub_resnet20_c10": {
+   "id": "pub_resnet20_c10",
+   "dataset": "cifar10",
+   "model": "cifarresnet",
+   "size": 20,
+   "blocks": null,
+   "keterangan": "publik: ResNet-20 (He et al.)",
+   "params_train": 269722,
+   "params_deploy": 269034,
+   "macs_juta": 40.55,
+   "lat": 0.7505120038986206,
+   "lat_rounds": [
+    0.7514240145683289,
+    0.7495999932289124
+   ],
+   "drift_pct": 0.2,
+   "thr": 6207.900193511721,
+   "lat32_eager": 0.9648799896240234,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  },
+  "pub_ecn_b6_16_34_c10": {
+   "id": "pub_ecn_b6_16_34_c10",
+   "dataset": "cifar10",
+   "model": "ecn",
+   "size": 16,
+   "blocks": [
+    6,
+    3,
+    4
+   ],
+   "keterangan": "publik: ECN blok 6, 16 kanal, skala 3/4",
+   "params_train": 35370,
+   "params_deploy": 35370,
+   "macs_juta": 19.05,
+   "lat": 1.378328025341034,
+   "lat_rounds": [
+    1.3803520202636719,
+    1.376304030418396
+   ],
+   "drift_pct": 0.3,
+   "thr": 5442.341722642886,
+   "lat32_eager": 4.340952038764954,
+   "gpu": "NVIDIA GeForce GTX 1650",
+   "torch": "2.11.0+cu130"
+  }
+ }
+}

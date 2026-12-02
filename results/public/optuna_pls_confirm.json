@@ -1,0 +1,133 @@
+{
+ "busca": {
+  "base": {
+   "val": 90.7,
+   "test": 90.29,
+   "hp": {
+    "lr": 0.4,
+    "wd": 0.0005,
+    "warmup_frac": 0.15,
+    "momentum": 0.9,
+    "ls": 0.0
+   },
+   "tempo_s": 88.4
+  },
+  "melhor": {
+   "tag": "trial25",
+   "val": 91.06,
+   "test": 90.15,
+   "hp": {
+    "lr": 0.10877827901634793,
+    "wd": 0.000896198119755034,
+    "warmup_frac": 0.1905275883733708,
+    "momentum": 0.9563381002586645,
+    "ls": 0.021092757213918727
+   },
+   "tempo_s": 82.51
+  },
+  "ganho_val_sobre_base": 0.35999999999999943,
+  "layak": true,
+  "n_val_abaixo_80": 0,
+  "val_min": 88.18,
+  "importancia": {
+   "ls": 0.807087144827678,
+   "warmup_frac": 0.06284606734194845,
+   "wd": 0.051138645263025556,
+   "momentum": 0.05083116665661601,
+   "lr": 0.028096975910732132
+  }
+ },
+ "tempo_busca_min": 42.72016666666668,
+ "r0": {
+  "teste": [
+   91.24,
+   91.19,
+   91.04
+  ],
+  "media": 91.15666666666667,
+  "sd": 0.10408329997330072,
+  "val_media": 91.61333333333333,
+  "min_por_run": 5.236000000000001
+ },
+ "tersetel": {
+  "teste": [
+   90.83,
+   90.93,
+   91.24
+  ],
+  "media": 91.0,
+  "sd": 0.2137755832643162,
+  "val_media": 91.72,
+  "min_por_run": 5.3341666666666665,
+  "hp": {
+   "lr": 0.10877827901634793,
+   "wd": 0.000896198119755034,
+   "warmup_frac": 0.1905275883733708,
+   "momentum": 0.9563381002586645,
+   "ls": 0.021092757213918727
+  }
+ },
+ "selisih": {
+  "dif": -0.1566666666666663,
+  "se": 0.1372750685464901,
+  "gl_welch": 2.897763826106863,
+  "ic95": [
+   -0.6023875763231394,
+   0.2890542429898068
+  ],
+  "p_welch": 0.33923409984495445
+ },
+ "unggul": false,
+ "tempo_total_min": 58.72266666666668,
+ "perkiraan": [
+  {
+   "id": "P1",
+   "isi": "validasi terbaik ≥ R0 + 0,30 (layak)",
+   "ok": true,
+   "nilai": "ganho +0.36",
+   "peluang": 40
+  },
+  {
+   "id": "P2",
+   "isi": "konfirmasi: batas bawah IK95% (tersetel − R0) > 0",
+   "ok": false,
+   "nilai": "selisih -0.16; IK95% [-0.60; +0.29]",
+   "peluang": 20
+  },
+  {
+   "id": "P3",
+   "isi": "uji tersetel ≥ R0 − 0,10",
+   "ok": false,
+   "nilai": "91.00 vs 91.16",
+   "peluang": 70
+  },
+  {
+   "id": "P4",
+   "isi": "uji tersetel ≥ R0 + 0,30",
+   "ok": false,
+   "nilai": "91.00 vs 91.16 (-0.16)",
+   "peluang": 15
+  },
+  {
+   "id": "P5",
+   "isi": "hiperparameter terpenting (importance) = lr",
+   "ok": false,
+   "nilai": "teratas: ls; ls 0.81, warmup_frac 0.06, wd 0.05, momentum 0.05, lr 0.03",
+   "peluang": 65
+  },
+  {
+   "id": "P6",
+   "isi": "lr terbaik di [0,2; 0,8]",
+   "ok": false,
+   "nilai": "lr terbaik 0.109",
+   "peluang": 70
+  },
+  {
+   "id": "P7",
+   "isi": "≥ 1 dari 30 percobaan dengan validasi < 80%",
+   "ok": false,
+   "nilai": "0 percobaan; validasi terendah 88.18",
+   "peluang": 80
+  }
+ ]
+}

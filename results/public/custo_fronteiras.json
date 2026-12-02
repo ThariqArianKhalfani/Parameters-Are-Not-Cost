@@ -1,0 +1,139 @@
+{
+ "t": {
+  "por_dataset": {
+   "cifar10": [
+    "ResNet-8",
+    "PLS-Net v1",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "cifar100": [
+    "ResNet-8",
+    "PLS-Net v1",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "fmnist": [
+    "ResNet-8",
+    "PLS-Net v1",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "mnist": [
+    "ResNet-8",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "kmnist": [
+    "ResNet-8",
+    "PLS-Net v12"
+   ],
+   "svhn": [
+    "ResNet-8",
+    "PLS-Net v12"
+   ],
+   "eurosat": [
+    "RepNet",
+    "ResNet-8",
+    "PLS-Net v1",
+    "ECN"
+   ],
+   "gtsrb": [
+    "ResNet-8",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "bloodmnist": [
+    "ResNet-tiny",
+    "ResNet-8",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "tin32": [
+    "ResNet-tiny",
+    "RepNet",
+    "ResNet-8",
+    "PLS-Net v55",
+    "ECN"
+   ]
+  },
+  "contagem": {
+   "ResNet-8": 10,
+   "PLS-Net v1": 4,
+   "PLS-Net v12": 8,
+   "ECN": 8,
+   "RepNet": 2,
+   "ResNet-tiny": 2,
+   "PLS-Net v55": 1
+  },
+  "n_dataset": 10
+ },
+ "lat": {
+  "por_dataset": {
+   "cifar10": [
+    "RepNet",
+    "PLS-Net v1",
+    "ECN"
+   ],
+   "cifar100": [
+    "ResNet-tiny",
+    "RepNet",
+    "PLS-Net v1",
+    "ECN"
+   ],
+   "fmnist": [
+    "RepNet",
+    "ResNet-8",
+    "PLS-Net v1",
+    "ECN"
+   ],
+   "mnist": [
+    "RepNet",
+    "ResNet-8",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "kmnist": [
+    "ResNet-tiny",
+    "RepNet",
+    "PLS-Net v1",
+    "PLS-Net v12"
+   ],
+   "svhn": [
+    "ResNet-tiny",
+    "RepNet",
+    "ResNet-8",
+    "PLS-Net v1",
+    "PLS-Net v12"
+   ],
+   "eurosat": [
+    "RepNet",
+    "ECN"
+   ],
+   "gtsrb": [
+    "RepNet",
+    "PLS-Net v12",
+    "ECN"
+   ],
+   "bloodmnist": [
+    "ResNet-tiny",
+    "RepNet",
+    "ResNet-8",
+    "ECN"
+   ],
+   "tin32": [
+    "RepNet",
+    "ECN"
+   ]
+  },
+  "contagem": {
+   "RepNet": 10,
+   "PLS-Net v1": 5,
+   "ECN": 8,
+   "ResNet-tiny": 4,
+   "ResNet-8": 4,
+   "PLS-Net v12": 4
+  },
+  "n_dataset": 10
+ }
+}

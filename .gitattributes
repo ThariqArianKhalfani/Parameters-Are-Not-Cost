@@ -1,0 +1,2 @@
+# Store every file byte-for-byte: no line-ending conversion, so MANIFEST_SHA256.txt matches after a clone on any system.
+* -text

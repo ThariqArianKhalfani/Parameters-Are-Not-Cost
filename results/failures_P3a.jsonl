@@ -1,0 +1,1 @@
+{"run_id": "P3a|thriftynet_T15_protoA|cifar10|thriftyresNone|e200|s0", "error": "berulang|P3a|thriftynet_T15_protoA|cifar10|thriftyresNone|e200|s0: galat CUDA/cuDNN yang sama pada 2 percobaan (lihat results/cuda_incidents.jsonl); run dilewati"}

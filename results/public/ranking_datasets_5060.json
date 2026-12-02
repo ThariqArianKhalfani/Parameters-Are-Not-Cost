@@ -1,0 +1,480 @@
+{
+ "acc": {
+  "PLS-Net v2028": {
+   "cifar10": 90.25,
+   "cifar100": 66.79666666666667,
+   "fmnist": 94.22666666666666,
+   "mnist": 99.68333333333334,
+   "kmnist": 98.61666666666666,
+   "svhn": 96.65299999999999,
+   "eurosat": 97.432,
+   "gtsrb": 97.89133333333334,
+   "bloodmnist": 97.184
+  },
+  "PLS-Net v1": {
+   "cifar10": 89.699,
+   "cifar100": 63.491,
+   "fmnist": 94.137,
+   "mnist": 99.656,
+   "kmnist": 98.691,
+   "svhn": 96.4728,
+   "eurosat": 97.2889,
+   "gtsrb": 97.1154,
+   "bloodmnist": 97.2347
+  },
+  "ResNet-tiny": {
+   "cifar10": 88.94,
+   "cifar100": 63.53,
+   "fmnist": 93.803,
+   "mnist": 99.637,
+   "kmnist": 98.211,
+   "svhn": 96.2196,
+   "eurosat": 97.35,
+   "gtsrb": 96.4187,
+   "bloodmnist": 97.2142
+  },
+  "RepNet": {
+   "cifar10": 89.36666666666666,
+   "cifar100": 62.54333333333333,
+   "fmnist": 93.80333333333333,
+   "mnist": 99.60666666666667,
+   "kmnist": 98.11333333333333,
+   "svhn": 96.08966666666667,
+   "eurosat": 97.64833333333334,
+   "gtsrb": 97.42933333333333,
+   "bloodmnist": 97.145
+  },
+  "ResNet-8": {
+   "cifar10": 87.68333333333334,
+   "cifar100": 59.696666666666665,
+   "fmnist": 93.50333333333333,
+   "mnist": 99.67333333333333,
+   "kmnist": 98.07333333333332,
+   "svhn": 96.06133333333332,
+   "eurosat": 97.11733333333333,
+   "gtsrb": 95.252,
+   "bloodmnist": 96.97933333333333
+  },
+  "MobileNetV3-small": {
+   "cifar10": 84.70666666666666,
+   "cifar100": 58.17666666666667,
+   "fmnist": 92.57333333333334,
+   "mnist": 99.55333333333333,
+   "kmnist": 97.99,
+   "svhn": 95.83333333333333,
+   "eurosat": 95.358,
+   "gtsrb": 96.77466666666666,
+   "bloodmnist": 96.29733333333333
+  },
+  "MobileNetV2": {
+   "cifar10": 88.88333333333333,
+   "cifar100": 63.13333333333333,
+   "fmnist": 93.34333333333333,
+   "mnist": 99.59666666666666,
+   "kmnist": 98.54333333333334,
+   "svhn": 96.634,
+   "eurosat": 96.80266666666667,
+   "gtsrb": 97.46366666666667,
+   "bloodmnist": 96.463
+  },
+  "ShuffleNetV2": {
+   "cifar10": 88.02333333333333,
+   "cifar100": 63.97666666666667,
+   "fmnist": 93.19666666666667,
+   "mnist": 99.61666666666667,
+   "kmnist": 98.54,
+   "svhn": 96.59266666666667,
+   "eurosat": 96.74066666666667,
+   "gtsrb": 97.894,
+   "bloodmnist": 96.726
+  },
+  "GhostNet": {
+   "cifar10": 85.95,
+   "cifar100": 58.836666666666666,
+   "fmnist": 92.61666666666667,
+   "mnist": 99.61666666666667,
+   "kmnist": 98.27333333333333,
+   "svhn": 96.28133333333334,
+   "eurosat": 96.45033333333333,
+   "gtsrb": 97.105,
+   "bloodmnist": 96.385
+  },
+  "ECN b5 32/7/8": {
+   "cifar10": 91.04333333333334,
+   "cifar100": 66.95333333333333,
+   "fmnist": 94.44666666666667,
+   "mnist": 99.67333333333333,
+   "kmnist": 98.77333333333333,
+   "svhn": 96.538,
+   "eurosat": 97.969,
+   "gtsrb": 98.40299999999999,
+   "bloodmnist": 97.64200000000001
+  }
+ },
+ "n": {
+  "PLS-Net v2028": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "PLS-Net v1": {
+   "cifar10": 10,
+   "cifar100": 10,
+   "fmnist": 10,
+   "mnist": 10,
+   "kmnist": 10,
+   "svhn": 10,
+   "eurosat": 10,
+   "gtsrb": 10,
+   "bloodmnist": 10
+  },
+  "ResNet-tiny": {
+   "cifar10": 10,
+   "cifar100": 10,
+   "fmnist": 10,
+   "mnist": 10,
+   "kmnist": 10,
+   "svhn": 10,
+   "eurosat": 10,
+   "gtsrb": 10,
+   "bloodmnist": 10
+  },
+  "RepNet": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "ResNet-8": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "MobileNetV3-small": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "MobileNetV2": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "ShuffleNetV2": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "GhostNet": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  },
+  "ECN b5 32/7/8": {
+   "cifar10": 3,
+   "cifar100": 3,
+   "fmnist": 3,
+   "mnist": 3,
+   "kmnist": 3,
+   "svhn": 3,
+   "eurosat": 3,
+   "gtsrb": 3,
+   "bloodmnist": 3
+  }
+ },
+ "postos": {
+  "cifar10": {
+   "ECN b5 32/7/8": 1,
+   "PLS-Net v2028": 2,
+   "PLS-Net v1": 3,
+   "RepNet": 4,
+   "ResNet-tiny": 5,
+   "MobileNetV2": 6,
+   "ShuffleNetV2": 7,
+   "ResNet-8": 8,
+   "GhostNet": 9,
+   "MobileNetV3-small": 10
+  },
+  "cifar100": {
+   "ECN b5 32/7/8": 1,
+   "PLS-Net v2028": 2,
+   "ShuffleNetV2": 3,
+   "ResNet-tiny": 4,
+   "PLS-Net v1": 5,
+   "MobileNetV2": 6,
+   "RepNet": 7,
+   "ResNet-8": 8,
+   "GhostNet": 9,
+   "MobileNetV3-small": 10
+  },
+  "fmnist": {
+   "ECN b5 32/7/8": 1,
+   "PLS-Net v2028": 2,
+   "PLS-Net v1": 3,
+   "RepNet": 4,
+   "ResNet-tiny": 5,
+   "ResNet-8": 6,
+   "MobileNetV2": 7,
+   "ShuffleNetV2": 8,
+   "GhostNet": 9,
+   "MobileNetV3-small": 10
+  },
+  "mnist": {
+   "PLS-Net v2028": 1,
+   "ResNet-8": 2,
+   "ECN b5 32/7/8": 3,
+   "PLS-Net v1": 4,
+   "ResNet-tiny": 5,
+   "ShuffleNetV2": 6,
+   "GhostNet": 7,
+   "RepNet": 8,
+   "MobileNetV2": 9,
+   "MobileNetV3-small": 10
+  },
+  "kmnist": {
+   "ECN b5 32/7/8": 1,
+   "PLS-Net v1": 2,
+   "PLS-Net v2028": 3,
+   "MobileNetV2": 4,
+   "ShuffleNetV2": 5,
+   "GhostNet": 6,
+   "ResNet-tiny": 7,
+   "RepNet": 8,
+   "ResNet-8": 9,
+   "MobileNetV3-small": 10
+  },
+  "svhn": {
+   "PLS-Net v2028": 1,
+   "MobileNetV2": 2,
+   "ShuffleNetV2": 3,
+   "ECN b5 32/7/8": 4,
+   "PLS-Net v1": 5,
+   "GhostNet": 6,
+   "ResNet-tiny": 7,
+   "RepNet": 8,
+   "ResNet-8": 9,
+   "MobileNetV3-small": 10
+  },
+  "eurosat": {
+   "ECN b5 32/7/8": 1,
+   "RepNet": 2,
+   "PLS-Net v2028": 3,
+   "ResNet-tiny": 4,
+   "PLS-Net v1": 5,
+   "ResNet-8": 6,
+   "MobileNetV2": 7,
+   "ShuffleNetV2": 8,
+   "GhostNet": 9,
+   "MobileNetV3-small": 10
+  },
+  "gtsrb": {
+   "ECN b5 32/7/8": 1,
+   "ShuffleNetV2": 2,
+   "PLS-Net v2028": 3,
+   "MobileNetV2": 4,
+   "RepNet": 5,
+   "PLS-Net v1": 6,
+   "GhostNet": 7,
+   "MobileNetV3-small": 8,
+   "ResNet-tiny": 9,
+   "ResNet-8": 10
+  },
+  "bloodmnist": {
+   "ECN b5 32/7/8": 1,
+   "PLS-Net v1": 2,
+   "ResNet-tiny": 3,
+   "PLS-Net v2028": 4,
+   "RepNet": 5,
+   "ResNet-8": 6,
+   "ShuffleNetV2": 7,
+   "MobileNetV2": 8,
+   "GhostNet": 9,
+   "MobileNetV3-small": 10
+  }
+ },
+ "resumo": {
+  "PLS-Net v2028": {
+   "posto_medio": 2.3333333333333335,
+   "n1": 2,
+   "top3": 8,
+   "acc_media": 93.19262962962962
+  },
+  "PLS-Net v1": {
+   "posto_medio": 3.888888888888889,
+   "n1": 0,
+   "top3": 4,
+   "acc_media": 92.64286666666666
+  },
+  "ResNet-tiny": {
+   "posto_medio": 5.444444444444445,
+   "n1": 0,
+   "top3": 1,
+   "acc_media": 92.36927777777778
+  },
+  "RepNet": {
+   "posto_medio": 5.666666666666667,
+   "n1": 0,
+   "top3": 1,
+   "acc_media": 92.41618518518518
+  },
+  "ResNet-8": {
+   "posto_medio": 7.111111111111111,
+   "n1": 0,
+   "top3": 1,
+   "acc_media": 91.56
+  },
+  "MobileNetV3-small": {
+   "posto_medio": 9.777777777777779,
+   "n1": 0,
+   "top3": 0,
+   "acc_media": 90.80703703703703
+  },
+  "MobileNetV2": {
+   "posto_medio": 5.888888888888889,
+   "n1": 0,
+   "top3": 1,
+   "acc_media": 92.31814814814814
+  },
+  "ShuffleNetV2": {
+   "posto_medio": 5.444444444444445,
+   "n1": 0,
+   "top3": 3,
+   "acc_media": 92.36740740740741
+  },
+  "GhostNet": {
+   "posto_medio": 7.888888888888889,
+   "n1": 0,
+   "top3": 0,
+   "acc_media": 91.27944444444445
+  },
+  "ECN b5 32/7/8": {
+   "posto_medio": 1.5555555555555556,
+   "n1": 7,
+   "top3": 8,
+   "acc_media": 93.49355555555556
+  }
+ },
+ "geral": {
+  "PLS-Net v2028": {
+   "acc": 2.3333333333333335,
+   "min": 4,
+   "gpu": 5,
+   "cpu": 5,
+   "mem": 9,
+   "r5": 5.066666666666666
+  },
+  "PLS-Net v1": {
+   "acc": 3.888888888888889,
+   "min": 2,
+   "gpu": 4,
+   "cpu": 4,
+   "mem": 7,
+   "r5": 4.177777777777778
+  },
+  "ResNet-tiny": {
+   "acc": 5.444444444444445,
+   "min": 7,
+   "gpu": 2,
+   "cpu": 3,
+   "mem": 6,
+   "r5": 4.688888888888888
+  },
+  "RepNet": {
+   "acc": 5.666666666666667,
+   "min": 6,
+   "gpu": 1,
+   "cpu": 2,
+   "mem": 5,
+   "r5": 3.9333333333333336
+  },
+  "ResNet-8": {
+   "acc": 7.111111111111111,
+   "min": 1,
+   "gpu": 3,
+   "cpu": 1,
+   "mem": 1,
+   "r5": 2.6222222222222222
+  },
+  "MobileNetV3-small": {
+   "acc": 9.777777777777779,
+   "min": 3,
+   "gpu": 7,
+   "cpu": 6,
+   "mem": 2,
+   "r5": 5.555555555555555
+  },
+  "MobileNetV2": {
+   "acc": 5.888888888888889,
+   "min": 8,
+   "gpu": 6,
+   "cpu": 7,
+   "mem": 8,
+   "r5": 6.977777777777777
+  },
+  "ShuffleNetV2": {
+   "acc": 5.444444444444445,
+   "min": 5,
+   "gpu": 8,
+   "cpu": 8,
+   "mem": 3,
+   "r5": 5.888888888888888
+  },
+  "GhostNet": {
+   "acc": 7.888888888888889,
+   "min": 9,
+   "gpu": 9,
+   "cpu": 9,
+   "mem": 4,
+   "r5": 7.777777777777777
+  },
+  "ECN b5 32/7/8": {
+   "acc": 1.5555555555555556,
+   "min": 10,
+   "gpu": 10,
+   "cpu": 10,
+   "mem": 10,
+   "r5": 8.311111111111112
+  }
+ }
+}

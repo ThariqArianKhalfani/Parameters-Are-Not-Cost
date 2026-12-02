@@ -1,0 +1,303 @@
+{
+ "completo": true,
+ "datasets": {
+  "cifar10": {
+   "n_ecn": 3,
+   "ecn_acc": 91.04333333333334,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 90.25,
+     "d": -0.7933333333333366,
+     "lo": -1.4730343855476815,
+     "hi": -0.11363228111899148,
+     "classe": "kalah",
+     "nao_pior": "False",
+     "razao_tempo": 15.638947409301002
+    },
+    "2030": {
+     "n": 3,
+     "acc": 90.42999999999999,
+     "d": -0.6133333333333439,
+     "lo": -1.3037959666035097,
+     "hi": 0.07712929993682194,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 13.978327589042602
+    }
+   }
+  },
+  "cifar100": {
+   "n_ecn": 3,
+   "ecn_acc": 66.95333333333333,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 66.79666666666667,
+     "d": -0.1566666666666663,
+     "lo": -0.6624376902887974,
+     "hi": 0.3491043569554648,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 15.771877415825648
+    },
+    "2030": {
+     "n": 3,
+     "acc": 66.86,
+     "d": -0.09333333333333371,
+     "lo": -0.5287345018904056,
+     "hi": 0.3420678352237382,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 13.738205483874765
+    }
+   }
+  },
+  "fmnist": {
+   "n_ecn": 3,
+   "ecn_acc": 94.44666666666667,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 94.22666666666666,
+     "d": -0.22000000000001307,
+     "lo": -0.4834071599718677,
+     "hi": 0.043407159971841525,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 14.988892439957011
+    },
+    "2030": {
+     "n": 3,
+     "acc": 93.98666666666666,
+     "d": -0.46000000000000796,
+     "lo": -0.9182615266490399,
+     "hi": -0.0017384733509759887,
+     "classe": "kalah",
+     "nao_pior": "False",
+     "razao_tempo": 12.959157682671314
+    }
+   }
+  },
+  "mnist": {
+   "n_ecn": 3,
+   "ecn_acc": 99.67333333333333,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 99.68333333333334,
+     "d": 0.010000000000005116,
+     "lo": -0.09772465396944244,
+     "hi": 0.11772465396945267,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 14.590527416684058
+    },
+    "2030": {
+     "n": 3,
+     "acc": 99.66333333333334,
+     "d": -0.009999999999990905,
+     "lo": -0.11772465396943846,
+     "hi": 0.09772465396945665,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 12.638464871093545
+    }
+   }
+  },
+  "kmnist": {
+   "n_ecn": 3,
+   "ecn_acc": 98.77333333333333,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 98.61666666666666,
+     "d": -0.1566666666666663,
+     "lo": -0.3618846429499586,
+     "hi": 0.048551309616626015,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 15.289003542627723
+    },
+    "2030": {
+     "n": 3,
+     "acc": 98.62333333333333,
+     "d": -0.14999999999999147,
+     "lo": -0.3171930331802485,
+     "hi": 0.01719303318026552,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 13.230105562563082
+    }
+   }
+  },
+  "svhn": {
+   "n_ecn": 3,
+   "ecn_acc": 96.538,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 96.65299999999999,
+     "d": 0.11499999999999488,
+     "lo": -0.07257427136942449,
+     "hi": 0.3025742713694143,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 17.00829550291721
+    },
+    "2030": {
+     "n": 3,
+     "acc": 96.60033333333334,
+     "d": 0.06233333333334201,
+     "lo": -0.24868370842734533,
+     "hi": 0.37335037509402935,
+     "classe": "seri",
+     "nao_pior": "True",
+     "razao_tempo": 14.815387947051327
+    }
+   }
+  },
+  "eurosat": {
+   "n_ecn": 3,
+   "ecn_acc": 97.969,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 97.432,
+     "d": -0.5369999999999919,
+     "lo": -1.1850455350687032,
+     "hi": 0.11104553506871939,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 15.347318678706507
+    },
+    "2030": {
+     "n": 3,
+     "acc": 97.611,
+     "d": -0.3579999999999899,
+     "lo": -0.8695770724671454,
+     "hi": 0.15357707246716568,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 14.047846324862682
+    }
+   }
+  },
+  "gtsrb": {
+   "n_ecn": 3,
+   "ecn_acc": 98.40299999999999,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 97.89133333333334,
+     "d": -0.5116666666666561,
+     "lo": -1.1923855544715036,
+     "hi": 0.16905222113819163,
+     "classe": "seri",
+     "nao_pior": "False",
+     "razao_tempo": 15.549232596733916
+    }
+   }
+  },
+  "bloodmnist": {
+   "n_ecn": 3,
+   "ecn_acc": 97.64200000000001,
+   "arms": {
+    "2028": {
+     "n": 3,
+     "acc": 97.184,
+     "d": -0.4580000000000126,
+     "lo": -0.8683356389467423,
+     "hi": -0.04766436105328292,
+     "classe": "kalah",
+     "nao_pior": "False",
+     "razao_tempo": 13.149005328589745
+    },
+    "2030": {
+     "n": 3,
+     "acc": 97.27133333333333,
+     "d": -0.37066666666667913,
+     "lo": -0.7294924856854293,
+     "hi": -0.01184084764792892,
+     "classe": "kalah",
+     "nao_pior": "False",
+     "razao_tempo": 13.37934536351903
+    }
+   }
+  }
+ },
+ "resumo": {
+  "2028": {
+   "unggul": 0,
+   "seri": 7,
+   "kalah": 2,
+   "nao_pior": "4",
+   "n": 9
+  },
+  "2030": {
+   "unggul": 0,
+   "seri": 6,
+   "kalah": 2,
+   "nao_pior": "3",
+   "n": 8
+  }
+ },
+ "claim": false,
+ "itens": [
+  {
+   "item": "(E1a) alguma variante unggul em >= 1 dataset",
+   "ok": false,
+   "valor": "0"
+  },
+  {
+   "item": "(E1b) alguma variante unggul em >= 3 datasets",
+   "ok": false,
+   "valor": "0"
+  },
+  {
+   "item": "(E2) alguma variante nao pior em >= 5 de 9",
+   "ok": false,
+   "valor": "4"
+  },
+  {
+   "item": "(E3/E4) CIFAR-10: alguma variante unggul",
+   "ok": false,
+   "valor": "['kalah', 'seri']"
+  },
+  {
+   "item": "(E3/E4) CIFAR-100: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', 'seri']"
+  },
+  {
+   "item": "(E3/E4) GTSRB: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', None]"
+  },
+  {
+   "item": "(E3/E4) SVHN: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', 'seri']"
+  },
+  {
+   "item": "(E3/E4) KMNIST: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', 'seri']"
+  },
+  {
+   "item": "(E3/E4) MNIST: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', 'seri']"
+  },
+  {
+   "item": "(E3/E4) Fashion-MNIST: alguma variante unggul",
+   "ok": false,
+   "valor": "['seri', 'kalah']"
+  },
+  {
+   "item": "(E5) razao de tempo ECN/PLS >= 8x em todos",
+   "ok": true,
+   "valor": "min 12.6x"
+  }
+ ]
+}

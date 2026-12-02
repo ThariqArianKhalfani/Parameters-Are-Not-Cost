@@ -1,0 +1,17 @@
+{
+ "PLS-Net v1|32": 336544.5,
+ "PLS-Net v1|48": 756384.5,
+ "PLS-Net v1|64": 1344160.5,
+ "PLS-Net v2 (no repetition)|32": 278942.5,
+ "PLS-Net v2 (no repetition)|48": 627102.5,
+ "PLS-Net v2 (no repetition)|64": 1114526.5,
+ "PLS-Net v4|32": 221823.5,
+ "PLS-Net v4|48": 498303.5,
+ "PLS-Net v4|64": 885375.5,
+ "PLS-Net v12|32": 324289.5,
+ "PLS-Net v12|48": 728769.5,
+ "PLS-Net v12|64": 1295041.5,
+ "Aligned ResNet 16/32/80|32": 284126.5,
+ "Aligned ResNet 16/32/80|48": 638686.5,
+ "Aligned ResNet 16/32/80|64": 1135070.5
+}

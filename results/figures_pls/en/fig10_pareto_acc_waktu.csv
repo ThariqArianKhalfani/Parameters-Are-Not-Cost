@@ -1,0 +1,13 @@
+﻿modelo,tempo_total_min,acuracia_media,status
+PLS-Net v2028,22.36,80.81,front
+PLS-Net v1,13.55,79.76,dominado por modelo PLS-Net
+ResNet-tiny,23.53,80.17,dominado por PLS-Net v2028+PLS-Net v2006
+RepNet,22.7,80.13,dominado por PLS-Net v2028+PLS-Net v2006
+ResNet-8,10.36,79.31,dominado por PLS-Net v2002
+MobileNetV3-small,15.53,77.21,dominado por PLS-Net v1+PLS-Net v2002
+MobileNetV2,39.65,78.85,dominado por PLS-Net v2028+PLS-Net v1+PLS-Net v2002+PLS-Net v2006
+ShuffleNetV2,22.81,78.69,dominado por PLS-Net v2028+PLS-Net v1+PLS-Net v2002+PLS-Net v2006
+GhostNet,48.42,78.03,dominado por PLS-Net v2028+PLS-Net v1+PLS-Net v2002+PLS-Net v2006
+ECN b5 32/7/8,332.32,80.54,dominado por PLS-Net v2028
+PLS-Net v2002,9.55,79.86,front
+PLS-Net v2006,17.53,80.09,front

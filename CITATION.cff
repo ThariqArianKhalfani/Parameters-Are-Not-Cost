@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Parameters Are Not Cost: Where to Share Weights in Tiny Convolutional Networks, Evaluated on Twenty Datasets"
+type: software
+version: "2.1"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/ThariqArianKhalfani/Parameters-Are-Not-Cost"
+authors:
+  - family-names: Khalfani
+    given-names: Thariq Arian
+    affiliation: "Master's Program in Informatics Engineering, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia"
+abstract: >-
+  Code, per-run results and manuscripts of a pre-specified study of tiny image classifiers
+  (about 117,000 parameters) on twenty datasets, including PLS-Net, a network that shares
+  one block only at the lowest resolution. Preprint; not peer reviewed.
+keywords:
+  - tiny neural networks
+  - weight sharing
+  - training cost
+  - parameter efficiency

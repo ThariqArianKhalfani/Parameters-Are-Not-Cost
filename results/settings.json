@@ -1,0 +1,20 @@
+{
+ "r0": {
+  "lr": 0.4,
+  "wd": 0.0005,
+  "val_acc": 84.2,
+  "dari": "S2a, 1 seed, akurasi validasi"
+ },
+ "best_aug": "cropflip",
+ "best_recipe": "R0",
+ "best_arch_cifar10": {
+  "model": "thrifty",
+  "recipe": "R0",
+  "val_acc": 86.78
+ },
+ "best_arch_cifar100": {
+  "model": "resnettiny",
+  "recipe": "R0",
+  "val_acc": 70.56
+ }
+}

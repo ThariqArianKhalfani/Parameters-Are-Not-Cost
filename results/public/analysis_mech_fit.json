@@ -1,0 +1,142 @@
+{
+ "volume": {
+  "ResNet-tiny|32": {
+   "elemen_per_gambar": 326377.5,
+   "operasi": 48
+  },
+  "ResNet-tiny|48": {
+   "elemen_per_gambar": 733737.5,
+   "operasi": 48
+  },
+  "ResNet-tiny|64": {
+   "elemen_per_gambar": 1304041.5,
+   "operasi": 48
+  },
+  "RepNet|32": {
+   "elemen_per_gambar": 502557.5,
+   "operasi": 74
+  },
+  "RepNet|48": {
+   "elemen_per_gambar": 1129757.5,
+   "operasi": 74
+  },
+  "RepNet|64": {
+   "elemen_per_gambar": 2007837.5,
+   "operasi": 74
+  },
+  "ResNet-8|32": {
+   "elemen_per_gambar": 262461.5,
+   "operasi": 42
+  },
+  "ResNet-8|48": {
+   "elemen_per_gambar": 590141.5,
+   "operasi": 42
+  },
+  "ResNet-8|64": {
+   "elemen_per_gambar": 1048893.5,
+   "operasi": 42
+  },
+  "MobileNetV3-small|32": {
+   "elemen_per_gambar": 325667.0,
+   "operasi": 227
+  },
+  "MobileNetV3-small|48": {
+   "elemen_per_gambar": 727267.0,
+   "operasi": 227
+  },
+  "MobileNetV3-small|64": {
+   "elemen_per_gambar": 1289507.0,
+   "operasi": 227
+  },
+  "MobileNetV2|32": {
+   "elemen_per_gambar": 1303352.0,
+   "operasi": 255
+  },
+  "MobileNetV2|48": {
+   "elemen_per_gambar": 2927432.0,
+   "operasi": 255
+  },
+  "MobileNetV2|64": {
+   "elemen_per_gambar": 5201144.0,
+   "operasi": 255
+  },
+  "ShuffleNetV2|32": {
+   "elemen_per_gambar": 597888.0,
+   "operasi": 295
+  },
+  "ShuffleNetV2|48": {
+   "elemen_per_gambar": 1341888.0,
+   "operasi": 295
+  },
+  "ShuffleNetV2|64": {
+   "elemen_per_gambar": 2383488.0,
+   "operasi": 295
+  },
+  "GhostNet|32": {
+   "elemen_per_gambar": 520476.5,
+   "operasi": 436
+  },
+  "GhostNet|48": {
+   "elemen_per_gambar": 1165356.5,
+   "operasi": 436
+  },
+  "GhostNet|64": {
+   "elemen_per_gambar": 2068188.5,
+   "operasi": 436
+  },
+  "ECN b5 32/7/8|32": {
+   "elemen_per_gambar": 5451038.5,
+   "operasi": 427
+  },
+  "ECN b5 32/7/8|48": {
+   "elemen_per_gambar": 12556062.5,
+   "operasi": 427
+  },
+  "ECN b5 32/7/8|64": {
+   "elemen_per_gambar": 23062790.5,
+   "operasi": 427
+  },
+  "ThriftyRes T15 (33K)|32": {
+   "elemen_per_gambar": 1418465.5,
+   "operasi": 246
+  },
+  "ThriftyRes T15 (33K)|48": {
+   "elemen_per_gambar": 3188335.5,
+   "operasi": 246
+  },
+  "ThriftyRes T15 (33K)|64": {
+   "elemen_per_gambar": 5670851.5,
+   "operasi": 246
+  }
+ },
+ "5060": {
+  "n_titik": 27,
+  "R2_MAC": 0.33937345505874716,
+  "R2_volume": 0.8944411888453099,
+  "R2_MAC_dan_volume": 0.8953584313375846,
+  "koef_MAC_saja": 0.4220143806921306,
+  "koef_volume_saja": 0.9404135630299341,
+  "koef_gabungan_MAC": -0.02857089491121012,
+  "koef_gabungan_volume": 0.9655348696190297,
+  "galat_kali_lepas_satu_keluarga": {
+   "MAC": 2.2948608453851316,
+   "volume": 1.424882550500416,
+   "MAC_dan_volume": 1.5141766316334364
+  }
+ },
+ "1650": {
+  "n_titik": 26,
+  "R2_MAC": 0.4547883257150829,
+  "R2_volume": 0.9726095089642196,
+  "R2_MAC_dan_volume": 0.9855180270838372,
+  "koef_MAC_saja": 0.4105012712767547,
+  "koef_volume_saja": 0.9053220199418065,
+  "koef_gabungan_MAC": 0.08572326195967672,
+  "koef_gabungan_volume": 0.8289363153200838,
+  "galat_kali_lepas_satu_keluarga": {
+   "MAC": 1.8532958162204942,
+   "volume": 1.15643254037938,
+   "MAC_dan_volume": 1.1258015623502322
+  }
+ }
+}

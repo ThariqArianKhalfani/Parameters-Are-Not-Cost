@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local-only bundle (kept in the author's folder, never committed): prepared datasets, checkpoints, teacher weights, per-sample predictions.
+# Some checkpoint files carry the author's local paths in their metadata, so do not zip and share the folder as is; share through git.
+# The SHA-256 of every file in the bundle is listed in LOCAL_DATA_SHA256.txt (which IS committed).
+data/**
+!data/**/
+!data/**/*.sh
+results/ckpt/
+results/teachers/
+results/preds/
+results/resume/
+results/export/
+results/surgery/
+results/tercemar/
+*.pt
+*.pth
+*.ckpt
+
+# Logs and editor/OS files
+*.log
+~$*
+.DS_Store
+Thumbs.db
+
+# Marker written by the packaging script
+.generated_by_build_repo

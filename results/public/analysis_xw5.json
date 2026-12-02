@@ -1,0 +1,201 @@
+{
+ "por_dataset": {
+  "cifar10": {
+   "E1": {
+    "classe": "a frente",
+    "d": 2.054197697059095,
+    "lo": 1.7178012581365347,
+    "hi": 2.3905941359816554,
+    "T": 0.7925555555555556,
+    "acc_pls": 89.81,
+    "acc_rival": 87.75580230294091
+   },
+   "E2": {
+    "classe": "a frente",
+    "d": 1.2037905424665354,
+    "lo": 0.4433082813897109,
+    "hi": 1.9642728035433599,
+    "T": 0.41044444444444445,
+    "acc_pls": 88.48,
+    "acc_rival": 87.27620945753347
+   }
+  },
+  "cifar100": {
+   "E1": {
+    "classe": "a frente",
+    "d": 2.510129670177129,
+    "lo": 1.5886912240598843,
+    "hi": 3.4315681162943736,
+    "T": 0.7936666666666666,
+    "acc_pls": 63.72666666666667,
+    "acc_rival": 61.21653699648954
+   },
+   "E2": {
+    "classe": "a frente",
+    "d": 1.1761903287314865,
+    "lo": 0.13934393238090248,
+    "hi": 2.2130367250820706,
+    "T": 0.4013333333333333,
+    "acc_pls": 60.71,
+    "acc_rival": 59.533809671268514
+   }
+  },
+  "fmnist": {
+   "E1": {
+    "classe": "a frente",
+    "d": 0.6850994641554422,
+    "lo": 0.42567766054388734,
+    "hi": 0.9445212677669971,
+    "T": 0.7421111111111112,
+    "acc_pls": 94.04,
+    "acc_rival": 93.35490053584456
+   },
+   "E2": {
+    "classe": "a frente",
+    "d": 0.3171725228069846,
+    "lo": 0.0821106563552709,
+    "hi": 0.5522343892586983,
+    "T": 0.3720555555555556,
+    "acc_pls": 93.50666666666666,
+    "acc_rival": 93.18949414385968
+   }
+  },
+  "mnist": {
+   "E1": {
+    "classe": "empate",
+    "d": -0.006162687262659006,
+    "lo": -0.09594531577651051,
+    "hi": 0.0836199412511925,
+    "T": 0.749,
+    "acc_pls": 99.64,
+    "acc_rival": 99.64616268726266
+   },
+   "E2": {
+    "classe": "empate",
+    "d": 0.05156958330152861,
+    "lo": -0.03840028052184212,
+    "hi": 0.14153944712489935,
+    "T": 0.3755,
+    "acc_pls": 99.69,
+    "acc_rival": 99.63843041669847
+   }
+  },
+  "kmnist": {
+   "E1": {
+    "classe": "a frente",
+    "d": 0.5947915013031064,
+    "lo": 0.4070008353745528,
+    "hi": 0.7825821672316601,
+    "T": 0.7430555555555556,
+    "acc_pls": 98.69,
+    "acc_rival": 98.09520849869689
+   },
+   "E2": {
+    "classe": "a frente",
+    "d": 0.4217899869017572,
+    "lo": 0.15293764892226125,
+    "hi": 0.6906423248812531,
+    "T": 0.4058333333333333,
+    "acc_pls": 98.59666666666666,
+    "acc_rival": 98.1748766797649
+   }
+  },
+  "svhn": {
+   "E1": {
+    "classe": "a frente",
+    "d": 0.2536543676340699,
+    "lo": 0.1681033445004741,
+    "hi": 0.3392053907676657,
+    "T": 1.1716666666666666,
+    "acc_pls": 96.448,
+    "acc_rival": 96.19434563236592
+   },
+   "E2": {
+    "classe": "a frente",
+    "d": 0.34531245874055116,
+    "lo": 0.15899082301993872,
+    "hi": 0.5316340944611636,
+    "T": 0.5903333333333334,
+    "acc_pls": 96.56566666666667,
+    "acc_rival": 96.22035420792612
+   }
+  },
+  "eurosat": {
+   "E1": {
+    "classe": "nao avaliavel",
+    "T": 0.34199999999999997,
+    "motivo": "tempo do PLS-Net fora do intervalo do rival"
+   },
+   "E2": {
+    "classe": "nao avaliavel",
+    "T": 0.18033333333333335,
+    "motivo": "tempo do PLS-Net fora do intervalo do rival"
+   }
+  },
+  "gtsrb": {
+   "E1": {
+    "classe": "atras",
+    "d": 0.6289763505564139,
+    "lo": -0.9760277357103062,
+    "hi": 2.233980436823134,
+    "T": 0.42322222222222217,
+    "acc_pls": 96.92266666666666,
+    "acc_rival": 96.29369031611024
+   },
+   "E2": {
+    "classe": "nao avaliavel",
+    "T": 0.21844444444444444,
+    "motivo": "tempo do PLS-Net fora do intervalo do rival"
+   }
+  },
+  "bloodmnist": {
+   "E1": {
+    "classe": "nao avaliavel",
+    "T": 0.17022222222222222,
+    "motivo": "tempo do PLS-Net fora do intervalo do rival"
+   },
+   "E2": {
+    "classe": "nao avaliavel",
+    "T": 0.0938888888888889,
+    "motivo": "tempo do PLS-Net fora do intervalo do rival"
+   }
+  }
+ },
+ "E1": {
+  "n_a_frente": 5,
+  "completo": true,
+  "veredito": "sebagian"
+ },
+ "E2": {
+  "n_a_frente": 5,
+  "completo": true,
+  "veredito": "sebagian"
+ },
+ "itens": [
+  {
+   "item": "(X1) E1 didukung (>= 7 de 9)",
+   "ok": false,
+   "valor": "5 de 9 -> sebagian"
+  },
+  {
+   "item": "(X2) E2 didukung (>= 7 de 9)",
+   "ok": false,
+   "valor": "5 de 9 -> sebagian"
+  },
+  {
+   "item": "(X3) o tempo do PLS-Net cai no intervalo do rival em todos os datasets e rivais",
+   "ok": false,
+   "valor": "5 nao avaliaveis"
+  },
+  {
+   "item": "(X4) MNIST: |delta| <= 0,2 nas duas comparacoes",
+   "ok": true,
+   "valor": "E1 -0.01; E2 +0.05"
+  },
+  {
+   "item": "(X5) a frente do ResNet-tiny no tempo igual em CIFAR-10 e CIFAR-100",
+   "ok": true,
+   "valor": "CIFAR-10 a frente; CIFAR-100 a frente"
+  }
+ ]
+}

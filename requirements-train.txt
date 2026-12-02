@@ -1,0 +1,7 @@
+# Training, measurements and Optuna study. Includes everything in requirements.txt.
+-r requirements.txt
+torch==2.11.0           # CUDA 12.8 build (cu128); bf16 on the RTX 5060, fp32 on the GTX 1650
+torchvision==0.26.0     # same CUDA build
+optuna==5.1.0           # Section 4.25 (Optuna study)
+scikit-learn            # parameter-importance evaluator of Optuna
+pymupdf                 # only for code/verify_pdf.py

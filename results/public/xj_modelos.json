@@ -1,0 +1,196 @@
+{
+ "antigas_identicas": true,
+ "modelos": {
+  "1": {
+   "params": {
+    "cifar10": 113162,
+    "cifar100": 119012,
+    "fmnist": 112874,
+    "mnist": 112874,
+    "kmnist": 112874,
+    "svhn": 113162,
+    "eurosat": 113162,
+    "gtsrb": 115307,
+    "bloodmnist": 113032,
+    "tin32": 125512
+   },
+   "folga_min": 2143,
+   "config": {
+    "c": [
+     16,
+     32,
+     64
+    ],
+    "stem": "s1",
+    "share": 3,
+    "n1": 1,
+    "kind": "basic"
+   }
+  },
+  "51": {
+   "params": {
+    "cifar10": 112618,
+    "cifar100": 118468,
+    "fmnist": 112330,
+    "mnist": 112330,
+    "kmnist": 112330,
+    "svhn": 112618,
+    "eurosat": 112618,
+    "gtsrb": 114763,
+    "bloodmnist": 112488,
+    "tin32": 124968
+   },
+   "folga_min": 2687,
+   "config": {
+    "c": [
+     16,
+     32,
+     64
+    ],
+    "stem": "s1",
+    "share": 3,
+    "n1": 1,
+    "kind": "basic",
+    "rep12": true
+   }
+  },
+  "52": {
+   "params": {
+    "cifar10": 101690,
+    "cifar100": 108980,
+    "fmnist": 101402,
+    "mnist": 101402,
+    "kmnist": 101402,
+    "svhn": 101690,
+    "eurosat": 101690,
+    "gtsrb": 104363,
+    "bloodmnist": 101528,
+    "tin32": 117080
+   },
+   "folga_min": 13087,
+   "config": {
+    "c": [
+     16,
+     32,
+     80
+    ],
+    "stem": "s1",
+    "share": 4,
+    "n1": 1,
+    "kind": "single"
+   }
+  },
+  "53": {
+   "params": {
+    "cifar10": 113162,
+    "cifar100": 119012,
+    "fmnist": 112874,
+    "mnist": 112874,
+    "kmnist": 112874,
+    "svhn": 113162,
+    "eurosat": 113162,
+    "gtsrb": 115307,
+    "bloodmnist": 113032,
+    "tin32": 125512
+   },
+   "folga_min": 2143,
+   "config": {
+    "c": [
+     16,
+     32,
+     64
+    ],
+    "stem": "s1",
+    "share": 3,
+    "n1": 1,
+    "kind": "basic",
+    "avgit": true
+   }
+  },
+  "54": {
+   "params": {
+    "cifar10": 112618,
+    "cifar100": 118468,
+    "fmnist": 112330,
+    "mnist": 112330,
+    "kmnist": 112330,
+    "svhn": 112618,
+    "eurosat": 112618,
+    "gtsrb": 114763,
+    "bloodmnist": 112488,
+    "tin32": 124968
+   },
+   "folga_min": 2687,
+   "config": {
+    "c": [
+     16,
+     32,
+     64
+    ],
+    "stem": "s1",
+    "share": 3,
+    "n1": 1,
+    "kind": "basic",
+    "rep12": true,
+    "avgit": true
+   }
+  },
+  "55": {
+   "params": {
+    "cifar10": 96970,
+    "cifar100": 101380,
+    "fmnist": 96682,
+    "mnist": 96682,
+    "kmnist": 96682,
+    "svhn": 96970,
+    "eurosat": 96970,
+    "gtsrb": 98587,
+    "bloodmnist": 96872,
+    "tin32": 106280
+   },
+   "folga_min": 18863,
+   "config": {
+    "c": [
+     16,
+     48,
+     48
+    ],
+    "stem": "s1",
+    "share": 3,
+    "n1": 1,
+    "kind": "basic"
+   }
+  }
+ },
+ "equivalencia_deploy": {
+  "51": 2.9802322387695312e-08,
+  "54": 3.725290298461914e-08
+ },
+ "macs": {
+  "1": {
+   "macs": 24167040.0,
+   "razao_v1": 1.0
+  },
+  "51": {
+   "macs": 24035968.0,
+   "razao_v1": 0.9945764148195227
+  },
+  "52": {
+   "macs": 25051936.0,
+   "razao_v1": 1.0366158205555998
+  },
+  "53": {
+   "macs": 24167040.0,
+   "razao_v1": 1.0
+  },
+  "54": {
+   "macs": 24035968.0,
+   "razao_v1": 0.9945764148195227
+  },
+  "55": {
+   "macs": 21725664.0,
+   "razao_v1": 0.8989791054262334
+  }
+ },
+ "ok": true
+}

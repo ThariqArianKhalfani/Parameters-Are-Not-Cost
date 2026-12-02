@@ -1,0 +1,117 @@
+{
+ "pls55": {
+  "n": 3,
+  "acc": 42.67666666666667,
+  "sd": 0.3910669166949981,
+  "min": 7.272944444444445,
+  "params": 106280
+ },
+ "pares": {
+  "ResNet-tiny": {
+   "n": 3,
+   "acc": 43.36333333333334,
+   "min": 10.325611111111112,
+   "d": -0.6866666666666674,
+   "lo": -1.635863696224776,
+   "hi": 0.26253036289144105,
+   "razao_tempo_par_sobre_pls": 1.4197245365140143,
+   "rt_lo": 1.3998440223540758,
+   "rt_hi": 1.439887392732748,
+   "k1": {
+    "d": -0.6866666666666674,
+    "lo": -1.635863696224776,
+    "hi": 0.26253036289144105,
+    "rho": 0.7043619901473251,
+    "rho_lo": 0.6944987538936013,
+    "rho_hi": 0.7143653035845593,
+    "classe": "T"
+   }
+  },
+  "RepNet": {
+   "n": 3,
+   "acc": 43.49,
+   "min": 12.301722222222223,
+   "d": -0.8133333333333326,
+   "lo": -1.6235840893884286,
+   "hi": -0.0030825772782365757,
+   "razao_tempo_par_sobre_pls": 1.6914430032293792,
+   "rt_lo": 1.67112400318616,
+   "rt_hi": 1.7120090596023316
+  },
+  "ResNet-8": {
+   "n": 3,
+   "acc": 41.193333333333335,
+   "min": 5.082611111111111,
+   "d": 1.4833333333333343,
+   "lo": 0.5260278130377459,
+   "hi": 2.4406388536289225,
+   "razao_tempo_par_sobre_pls": 0.6988351060460898,
+   "rt_lo": 0.6887937439153184,
+   "rt_hi": 0.7090228530044413
+  },
+  "MobileNetV3-small": {
+   "n": 3,
+   "acc": 37.77333333333333,
+   "min": 6.150611111111111,
+   "d": 4.903333333333336,
+   "lo": 4.101267893422734,
+   "hi": 5.705398773243938,
+   "razao_tempo_par_sobre_pls": 0.8456259688113287,
+   "rt_lo": 0.8177453572006395,
+   "rt_hi": 0.8744571556798795
+  },
+  "ECN b5 7/8": {
+   "n": 3,
+   "acc": 48.48,
+   "min": 154.2086111111111,
+   "d": -5.8033333333333275,
+   "lo": -6.620527256766796,
+   "hi": -4.986139409899859,
+   "razao_tempo_par_sobre_pls": 21.203023900081106,
+   "rt_lo": 20.91930346651156,
+   "rt_hi": 21.490592324314093
+  }
+ },
+ "itens": [
+  {
+   "item": "(D1) razao de tempo v55 / ResNet-tiny entre 0,55 e 0,85",
+   "ok": true,
+   "valor": "0.70"
+  },
+  {
+   "item": "(D2a) diferenca de acuracia v55 - ResNet-tiny entre -1,0 e +1,0",
+   "ok": true,
+   "valor": "-0.69"
+  },
+  {
+   "item": "(D2b) classe K1 D ou D+ contra ResNet-tiny",
+   "ok": false,
+   "valor": "T"
+  },
+  {
+   "item": "(D2c) limite inferior da diferenca contra ResNet-tiny > 0",
+   "ok": false,
+   "valor": "-1.64"
+  },
+  {
+   "item": "(D3) ECN mais acurado que v55 em pelo menos 3 pontos",
+   "ok": true,
+   "valor": "+5.80"
+  },
+  {
+   "item": "(D4a) v55 mais acurado que ResNet-8 em pelo menos 1,0 ponto",
+   "ok": true,
+   "valor": "+1.48"
+  },
+  {
+   "item": "(D4b) ResNet-8 mais rapido de treinar que v55",
+   "ok": true,
+   "valor": "par/PLS 0.70"
+  },
+  {
+   "item": "(D5) v55 mais acurado que MobileNetV3-small em pelo menos 3,0 pontos",
+   "ok": true,
+   "valor": "+4.90"
+  }
+ ]
+}

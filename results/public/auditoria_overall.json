@@ -1,0 +1,133 @@
+{
+ "deriva_mediana_pct": 1.6973964840545808,
+ "deriva_max_pct": 17.219382853629472,
+ "n_pares_deriva": 57,
+ "latencia_16nov": {
+  "PLS-Net v1": {
+   "gpu": 1.8246399760246277,
+   "cpu": 1.8329500162508339
+  },
+  "PLS-Net v2002": {
+   "gpu": 1.6413600444793701,
+   "cpu": 1.4386000111699104
+  },
+  "PLS-Net v2028": {
+   "gpu": 2.1185280084609985,
+   "cpu": 2.0109500037506223
+  },
+  "ResNet-8": {
+   "gpu": 0.9629599750041962,
+   "cpu": 1.1021500104106963
+  },
+  "ResNet-tiny": {
+   "gpu": 0.9376479983329773,
+   "cpu": 1.3971999869681895
+  },
+  "RepNet": {
+   "gpu": 0.9165599942207336,
+   "cpu": 1.071449980372563
+  },
+  "MobileNetV2": {
+   "gpu": 4.255936145782471,
+   "cpu": 3.2416499743703753
+  },
+  "MobileNetV3-small": {
+   "gpu": 5.419487953186035,
+   "cpu": 2.746650017797947
+  },
+  "ShuffleNetV2": {
+   "gpu": 6.058543920516968,
+   "cpu": 3.602949989726767
+  },
+  "GhostNet": {
+   "gpu": 9.626512050628662,
+   "cpu": 7.047000020975247
+  },
+  "ECN b5 32/7/8": {
+   "gpu": 11.930079936981201,
+   "cpu": 11.334799986798316
+  }
+ },
+ "mesma_ordem_gpu": true,
+ "mesma_ordem_cpu": false,
+ "posto_v2002_cpu_14nov": 3,
+ "posto_v2002_cpu_16nov": 4,
+ "mesma_sessao_v2002_resnet8_geo": 0.8867997486906857,
+ "mesma_sessao_v2002_mais_rapido_de_11": 11,
+ "mesma_sessao_v2028_repnet_geo": 0.9612418599920668,
+ "mesma_sessao_v2028_resnettiny_geo": 0.9595656171010013,
+ "tetos_parametros": {
+  "cifar10": 116074,
+  "cifar100": 128260,
+  "fmnist": 115930,
+  "mnist": 115930,
+  "kmnist": 115930,
+  "svhn": 116074,
+  "eurosat": 116074,
+  "gtsrb": 116771,
+  "bloodmnist": 115536,
+  "retinamnist": 114729,
+  "dermamnist": 115267,
+  "organcmnist": 116199,
+  "organsmnist": 116199,
+  "octmnist": 114316,
+  "pathmnist": 115805,
+  "tissuemnist": 115392,
+  "pets": 116285,
+  "stl10": 116074,
+  "imagenette": 116074,
+  "tin32": 133272
+ },
+ "divergentes_sem_explicacao": 0,
+ "celulas_regra_10_sementes": 18,
+ "welch_scipy_contagens": {
+  "ResNet-tiny": [
+   8,
+   0,
+   12,
+   0
+  ],
+  "RepNet": [
+   7,
+   0,
+   13,
+   0
+  ],
+  "ResNet-8": [
+   11,
+   0,
+   9,
+   0
+  ],
+  "MobileNetV3-small": [
+   17,
+   0,
+   3,
+   0
+  ],
+  "MobileNetV2": [
+   10,
+   0,
+   10,
+   0
+  ],
+  "ShuffleNetV2": [
+   13,
+   0,
+   7,
+   0
+  ],
+  "GhostNet": [
+   16,
+   0,
+   4,
+   0
+  ],
+  "ECN b5 32/7/8": [
+   1,
+   2,
+   13,
+   4
+  ]
+ }
+}

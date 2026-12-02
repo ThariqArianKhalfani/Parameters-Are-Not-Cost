@@ -1,0 +1,6 @@
+# Statistical analyses, tables and figures (no GPU, no PyTorch). Versions are the ones the results were produced with.
+numpy>=2.0        # tested with 2.4.6
+scipy>=1.13       # tested with 1.17.1
+matplotlib>=3.9   # tested with 3.11.2
+pillow>=10        # tested with 13.0.0
+# Python 3.11 was used for the analyses.

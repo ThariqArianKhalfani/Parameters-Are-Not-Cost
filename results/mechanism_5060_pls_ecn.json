@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "capability": [
+   12,
+   0
+  ],
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cpu": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+  "host": "Arian",
+  "amp_bf16": true,
+  "channels_last": true,
+  "cap_params": 117450,
+  "bs_b": 256,
+  "parts": "C",
+  "only": "ecn b5",
+  "smoke": false,
+  "waktu_mulai": "2026-11-11 19:17:01",
+  "families": [
+   {
+    "label": "ECN b5 32/7/8",
+    "model": "ecn",
+    "size": 32,
+    "blocks": [
+     5,
+     7,
+     8
+    ],
+    "params_deploy": 108762
+   }
+  ],
+  "power_limit_w": "[N/A], 3090 MHz",
+  "detik": 5.5,
+  "waktu_selesai": "2026-11-11 19:17:07"
+ },
+ "C_cpu_latency": {
+  "ECN b5 32/7/8": {
+   "threads1": {
+    "median_ms": 9.420350004802458,
+    "p95_ms": 13.423900003544986,
+    "min_ms": 7.2561999841127545
+   },
+   "threads4": {
+    "median_ms": 14.83384998573456,
+    "p95_ms": 19.555000006221235,
+    "min_ms": 7.819099992047995
+   }
+  }
+ }
+}

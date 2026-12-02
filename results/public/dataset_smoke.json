@@ -1,0 +1,400 @@
+{
+ "cifar10": {
+  "n_latih": 45000,
+  "n_val": 5000,
+  "n_uji": 10000,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 10,
+  "mean": [
+   0.491,
+   0.4818,
+   0.4464
+  ],
+  "std": [
+   0.2469,
+   0.2434,
+   0.2615
+  ],
+  "kelas_minoritas_latih": 4478,
+  "kelas_mayoritas_latih": 4514,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 109260
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 113230
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 113162
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108762
+   }
+  }
+ },
+ "cifar100": {
+  "n_latih": 45000,
+  "n_val": 5000,
+  "n_uji": 10000,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 100,
+  "mean": [
+   0.5068,
+   0.4863,
+   0.4406
+  ],
+  "std": [
+   0.2674,
+   0.2565,
+   0.2763
+  ],
+  "kelas_minoritas_latih": 431,
+  "kelas_mayoritas_latih": 466,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 116190
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 120520
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 119012
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 120372
+   }
+  }
+ },
+ "tin32": {
+  "n_latih": 90000,
+  "n_val": 10000,
+  "n_uji": 10000,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 200,
+  "mean": [
+   0.4824,
+   0.4501,
+   0.3997
+  ],
+  "std": [
+   0.2617,
+   0.2537,
+   0.2677
+  ],
+  "kelas_minoritas_latih": 428,
+  "kelas_mayoritas_latih": 465,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 123890
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 128620
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 125512
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 133272
+   }
+  }
+ },
+ "fmnist": {
+  "n_latih": 54000,
+  "n_val": 6000,
+  "n_uji": 10000,
+  "bentuk": [
+   1,
+   28,
+   28
+  ],
+  "kelas": 10,
+  "mean": [
+   0.286
+  ],
+  "std": [
+   0.3531
+  ],
+  "kelas_minoritas_latih": 5385,
+  "kelas_mayoritas_latih": 5432,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 108918
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 112870
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 112874
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108186
+   }
+  }
+ },
+ "mnist": {
+  "n_latih": 54000,
+  "n_val": 6000,
+  "n_uji": 10000,
+  "bentuk": [
+   1,
+   28,
+   28
+  ],
+  "kelas": 10,
+  "mean": [
+   0.1306
+  ],
+  "std": [
+   0.308
+  ],
+  "kelas_minoritas_latih": 4886,
+  "kelas_mayoritas_latih": 6044,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 108918
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 112870
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 112874
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108186
+   }
+  }
+ },
+ "kmnist": {
+  "n_latih": 54000,
+  "n_val": 6000,
+  "n_uji": 10000,
+  "bentuk": [
+   1,
+   28,
+   28
+  ],
+  "kelas": 10,
+  "mean": [
+   0.1918
+  ],
+  "std": [
+   0.3483
+  ],
+  "kelas_minoritas_latih": 5369,
+  "kelas_mayoritas_latih": 5430,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 108918
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 112870
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 112874
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108186
+   }
+  }
+ },
+ "svhn": {
+  "n_latih": 66257,
+  "n_val": 7000,
+  "n_uji": 26032,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 10,
+  "mean": [
+   0.438,
+   0.4441,
+   0.473
+  ],
+  "std": [
+   0.198,
+   0.201,
+   0.1972
+  ],
+  "kelas_minoritas_latih": 4194,
+  "kelas_mayoritas_latih": 12519,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 109260
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 113230
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 113162
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108762
+   }
+  }
+ },
+ "eurosat": {
+  "n_latih": 19440,
+  "n_val": 2160,
+  "n_uji": 5400,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 10,
+  "mean": [
+   0.3463,
+   0.3824,
+   0.4099
+  ],
+  "std": [
+   0.2002,
+   0.1342,
+   0.1126
+  ],
+  "kelas_minoritas_latih": 1439,
+  "kelas_mayoritas_latih": 2168,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 109260
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 113230
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 113162
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108762
+   }
+  }
+ },
+ "gtsrb": {
+  "n_latih": 23976,
+  "n_val": 2664,
+  "n_uji": 12630,
+  "bentuk": [
+   3,
+   32,
+   32
+  ],
+  "kelas": 43,
+  "mean": [
+   0.3574,
+   0.316,
+   0.3326
+  ],
+  "std": [
+   0.2757,
+   0.2582,
+   0.2675
+  ],
+  "kelas_minoritas_latih": 132,
+  "kelas_mayoritas_latih": 1361,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 111801
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 115903
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 115307
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 113019
+   }
+  }
+ },
+ "bloodmnist": {
+  "n_latih": 11959,
+  "n_val": 1712,
+  "n_uji": 3421,
+  "bentuk": [
+   3,
+   28,
+   28
+  ],
+  "kelas": 8,
+  "mean": [
+   0.7944,
+   0.6597,
+   0.6962
+  ],
+  "std": [
+   0.2156,
+   0.2415,
+   0.1179
+  ],
+  "kelas_minoritas_latih": 844,
+  "kelas_mayoritas_latih": 2340,
+  "modelos": {
+   "ResNet-tiny": {
+    "ok": true,
+    "par_inferencia": 109106
+   },
+   "RepNet": {
+    "ok": true,
+    "par_inferencia": 113068
+   },
+   "PLS-Net v1": {
+    "ok": true,
+    "par_inferencia": 113032
+   },
+   "ECN b5 32/7/8": {
+    "ok": true,
+    "par_inferencia": 108504
+   }
+  }
+ }
+}

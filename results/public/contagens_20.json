@@ -1,0 +1,156 @@
+{
+ "PLS-Net v2028|PLS-Net v1": {
+  "unggul": 9,
+  "kalah": 0,
+  "seri": 11,
+  "n1": 0,
+  "dif_media": 1.0529599999999983
+ },
+ "PLS-Net v2028|ResNet-tiny": {
+  "unggul": 8,
+  "kalah": 0,
+  "seri": 12,
+  "n1": 0,
+  "dif_media": 0.6385749999999998
+ },
+ "PLS-Net v2028|RepNet": {
+  "unggul": 7,
+  "kalah": 0,
+  "seri": 13,
+  "n1": 0,
+  "dif_media": 0.6844000000000001
+ },
+ "PLS-Net v2028|ResNet-8": {
+  "unggul": 11,
+  "kalah": 0,
+  "seri": 9,
+  "n1": 0,
+  "dif_media": 1.5040666666666678
+ },
+ "PLS-Net v2028|MobileNetV3-small": {
+  "unggul": 17,
+  "kalah": 0,
+  "seri": 3,
+  "n1": 0,
+  "dif_media": 3.6050166666666668
+ },
+ "PLS-Net v2028|MobileNetV2": {
+  "unggul": 10,
+  "kalah": 0,
+  "seri": 10,
+  "n1": 0,
+  "dif_media": 1.9570166666666668
+ },
+ "PLS-Net v2028|ShuffleNetV2": {
+  "unggul": 13,
+  "kalah": 0,
+  "seri": 7,
+  "n1": 0,
+  "dif_media": 2.122499999999998
+ },
+ "PLS-Net v2028|GhostNet": {
+  "unggul": 16,
+  "kalah": 0,
+  "seri": 4,
+  "n1": 0,
+  "dif_media": 2.7828333333333326
+ },
+ "PLS-Net v2028|ECN b5 32/7/8": {
+  "unggul": 1,
+  "kalah": 2,
+  "seri": 13,
+  "n1": 4,
+  "dif_media": 0.26555000000000073
+ },
+ "PLS-Net v2028|PLS-Net v2002": {
+  "unggul": 8,
+  "kalah": 0,
+  "seri": 12,
+  "n1": 0,
+  "dif_media": 0.955266666666666
+ },
+ "PLS-Net v2028|PLS-Net v2006": {
+  "unggul": 5,
+  "kalah": 0,
+  "seri": 15,
+  "n1": 0,
+  "dif_media": 0.7215166666666661
+ },
+ "PLS-Net v2002|PLS-Net v2028": {
+  "unggul": 0,
+  "kalah": 8,
+  "seri": 12,
+  "n1": 0,
+  "dif_media": -0.955266666666666
+ },
+ "PLS-Net v2002|PLS-Net v1": {
+  "unggul": 0,
+  "kalah": 5,
+  "seri": 15,
+  "n1": 0,
+  "dif_media": 0.09769333333333244
+ },
+ "PLS-Net v2002|ResNet-tiny": {
+  "unggul": 4,
+  "kalah": 4,
+  "seri": 12,
+  "n1": 0,
+  "dif_media": -0.3166916666666662
+ },
+ "PLS-Net v2002|RepNet": {
+  "unggul": 3,
+  "kalah": 3,
+  "seri": 14,
+  "n1": 0,
+  "dif_media": -0.27086666666666587
+ },
+ "PLS-Net v2002|ResNet-8": {
+  "unggul": 7,
+  "kalah": 1,
+  "seri": 12,
+  "n1": 0,
+  "dif_media": 0.5488000000000017
+ },
+ "PLS-Net v2002|MobileNetV3-small": {
+  "unggul": 16,
+  "kalah": 0,
+  "seri": 4,
+  "n1": 0,
+  "dif_media": 2.649750000000001
+ },
+ "PLS-Net v2002|MobileNetV2": {
+  "unggul": 4,
+  "kalah": 0,
+  "seri": 16,
+  "n1": 0,
+  "dif_media": 1.0017500000000008
+ },
+ "PLS-Net v2002|ShuffleNetV2": {
+  "unggul": 7,
+  "kalah": 3,
+  "seri": 10,
+  "n1": 0,
+  "dif_media": 1.1672333333333316
+ },
+ "PLS-Net v2002|GhostNet": {
+  "unggul": 11,
+  "kalah": 0,
+  "seri": 9,
+  "n1": 0,
+  "dif_media": 1.8275666666666666
+ },
+ "PLS-Net v2002|ECN b5 32/7/8": {
+  "unggul": 1,
+  "kalah": 7,
+  "seri": 8,
+  "n1": 4,
+  "dif_media": -0.6897166666666653
+ },
+ "PLS-Net v2002|PLS-Net v2006": {
+  "unggul": 0,
+  "kalah": 5,
+  "seri": 15,
+  "n1": 0,
+  "dif_media": -0.23374999999999985
+ }
+}

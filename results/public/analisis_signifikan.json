@@ -1,0 +1,1854 @@
+{
+ "tests": [
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.3166916666666662,
+   "pos": 8,
+   "p": 0.24548721313476562,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.395979962126288,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.7911344911875987,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.27086666666666587,
+   "pos": 9,
+   "p": 0.6407152270059902,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.40091099823273957,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.8216361698736014,
+   "pos": 19,
+   "p": 0.0001049041748046875,
+   "pls_melhor": true,
+   "p_holm": 0.0043010711669921875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 0.5488000000000017,
+   "pos": 13,
+   "p": 0.058258056640625,
+   "pls_melhor": true,
+   "p_holm": 0.990386962890625,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.942088013787011,
+   "pos": 18,
+   "p": 0.001209259033203125,
+   "pls_melhor": true,
+   "p_holm": 0.042324066162109375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.8714922466176144,
+   "pos": 19,
+   "p": 0.000209808349609375,
+   "pls_melhor": true,
+   "p_holm": 0.007762908935546875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 2.649750000000001,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.5040081174946096,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.8825606777200597,
+   "pos": 17,
+   "p": 0.0003223419189453125,
+   "pls_melhor": true,
+   "p_holm": 0.01160430908203125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.0017500000000008,
+   "pos": 15,
+   "p": 0.04862480166721016,
+   "pls_melhor": true,
+   "p_holm": 0.9688186645507812,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.22255062927126762,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.7306599630186035,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.1672333333333316,
+   "pos": 15,
+   "p": 0.0758514404296875,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.39558414950075055,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9283286261899155,
+   "pos": 18,
+   "p": 0.00365447998046875,
+   "pls_melhor": true,
+   "p_holm": 0.12059783935546875,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.8275666666666666,
+   "pos": 19,
+   "p": 2.6702880859375e-05,
+   "pls_melhor": true,
+   "p_holm": 0.00122833251953125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.1783485016358391,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9458603808469241,
+   "pos": 14,
+   "p": 0.03623390197753906,
+   "pls_melhor": true,
+   "p_holm": 0.7609119415283203,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.6897166666666653,
+   "pos": 3,
+   "p": 0.014097354120504295,
+   "pls_melhor": false,
+   "p_holm": 0.3947259153741203,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.029610012605932788,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.7892213108565101,
+   "pos": 18,
+   "p": 4.76837158203125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.0021457672119140625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.08294166666666633,
+   "pos": 11,
+   "p": 1.0,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.7547160193899612,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9226011574559273,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.03711666666666602,
+   "pos": 15,
+   "p": 0.16495704650878906,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.7641143028832619,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9581714484412334,
+   "pos": 10,
+   "p": 0.14290618896484375,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 0.7825500000000016,
+   "pos": 15,
+   "p": 0.026641845703125,
+   "pls_melhor": true,
+   "p_holm": 0.666046142578125,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 1.7955679167764789,
+   "pos": 0,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0163123519444919,
+   "pos": 9,
+   "p": 0.9854354858398438,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 2.8835000000000006,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.9606117393749481,
+   "pos": 8,
+   "p": 0.8983173370361328,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0292200780771348,
+   "pos": 7,
+   "p": 0.38837623596191406,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.2355000000000007,
+   "pos": 16,
+   "p": 0.0023250579833984375,
+   "pls_melhor": true,
+   "p_holm": 0.07905197143554688,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.42416925375323566,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.8520772828090742,
+   "pos": 18,
+   "p": 8.20159912109375e-05,
+   "pls_melhor": true,
+   "p_holm": 0.003444671630859375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.4009833333333315,
+   "pos": 14,
+   "p": 0.03276824951171875,
+   "pls_melhor": true,
+   "p_holm": 0.7536697387695312,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.753961622304902,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0825935091473515,
+   "pos": 6,
+   "p": 0.026641845703125,
+   "pls_melhor": false,
+   "p_holm": 0.666046142578125,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 2.0613166666666665,
+   "pos": 19,
+   "p": 0.000133514404296875,
+   "pls_melhor": true,
+   "p_holm": 0.005207061767578125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.3399224306603584,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.1030386007455055,
+   "pos": 5,
+   "p": 0.005580902099609375,
+   "pls_melhor": false,
+   "p_holm": 0.1785888671875,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.4559666666666654,
+   "pos": 3,
+   "p": 0.02508084098587284,
+   "pls_melhor": false,
+   "p_holm": 0.6521018656326938,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.05643505476398096,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9203700546440216,
+   "pos": 14,
+   "p": 0.05316925048828125,
+   "pls_melhor": true,
+   "p_holm": 0.9688186645507812,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 0.6385749999999998,
+   "pos": 15,
+   "p": 0.01923370361328125,
+   "pls_melhor": true,
+   "p_holm": 0.5193099975585938,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.9640910297340302,
+   "pos": 12,
+   "p": 0.14290618896484375,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9148625374793633,
+   "pos": 18,
+   "p": 1.9073486328125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.000896453857421875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 0.6844000000000001,
+   "pos": 17,
+   "p": 0.006389617919921875,
+   "pls_melhor": true,
+   "p_holm": 0.19168853759765625,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.9760966061071306,
+   "pos": 15,
+   "p": 0.005580902099609375,
+   "pls_melhor": true,
+   "p_holm": 0.1785888671875,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9501344709759902,
+   "pos": 14,
+   "p": 0.082550048828125,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.5040666666666678,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 2.293698394320115,
+   "pos": 0,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.007787698571117,
+   "pos": 9,
+   "p": 0.956329345703125,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 3.6050166666666668,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "n": 20,
+   "efek": 1.2271068020222684,
+   "pos": 4,
+   "p": 0.0072956085205078125,
+   "pls_melhor": false,
+   "p_holm": 0.21157264709472656,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0205871569149165,
+   "pos": 8,
+   "p": 0.7285060882568359,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 1.9570166666666668,
+   "pos": 19,
+   "p": 0.000133514404296875,
+   "pls_melhor": true,
+   "p_holm": 0.005207061767578125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.5418432392133633,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.8449302049748069,
+   "pos": 19,
+   "p": 4.76837158203125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.0021457672119140625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 2.122499999999998,
+   "pos": 18,
+   "p": 6.29425048828125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.0027065277099609375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.963127346118104,
+   "pos": 14,
+   "p": 0.082550048828125,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0735129008165665,
+   "pos": 6,
+   "p": 0.14290618896484375,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 2.7828333333333326,
+   "pos": 19,
+   "p": 0.0001049041748046875,
+   "pls_melhor": true,
+   "p_holm": 0.0043010711669921875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.43422447355752847,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0937865024995113,
+   "pos": 4,
+   "p": 0.03276824951171875,
+   "pls_melhor": false,
+   "p_holm": 0.7536697387695312,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": 0.26555000000000073,
+   "pos": 9,
+   "p": 0.7088811060457012,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 0.07209139419682827,
+   "pos": 20,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 0.9126501487744696,
+   "pos": 14,
+   "p": 0.04844093322753906,
+   "pls_melhor": true,
+   "p_holm": 0.9688186645507812,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  }
+ ],
+ "placar": {
+  "total": {
+   "n": 72,
+   "sig": 54,
+   "menang": 46,
+   "kalah": 8,
+   "ns": 18,
+   "menang_holm": 36,
+   "kalah_holm": 2
+  },
+  "PLS-Net v2002": {
+   "total": {
+    "n": 24,
+    "sig": 20,
+    "menang": 19,
+    "kalah": 1,
+    "ns": 4,
+    "menang_holm": 16,
+    "kalah_holm": 0
+   },
+   "acc": {
+    "n": 8,
+    "sig": 4,
+    "menang": 3,
+    "kalah": 1,
+    "ns": 4,
+    "menang_holm": 2,
+    "kalah_holm": 0
+   },
+   "min": {
+    "n": 8,
+    "sig": 8,
+    "menang": 8,
+    "kalah": 0,
+    "ns": 0,
+    "menang_holm": 8,
+    "kalah_holm": 0
+   },
+   "mem": {
+    "n": 8,
+    "sig": 8,
+    "menang": 8,
+    "kalah": 0,
+    "ns": 0,
+    "menang_holm": 6,
+    "kalah_holm": 0
+   }
+  },
+  "PLS-Net v2006": {
+   "total": {
+    "n": 24,
+    "sig": 17,
+    "menang": 13,
+    "kalah": 4,
+    "ns": 7,
+    "menang_holm": 10,
+    "kalah_holm": 1
+   },
+   "acc": {
+    "n": 8,
+    "sig": 6,
+    "menang": 5,
+    "kalah": 1,
+    "ns": 2,
+    "menang_holm": 2,
+    "kalah_holm": 0
+   },
+   "min": {
+    "n": 8,
+    "sig": 7,
+    "menang": 6,
+    "kalah": 1,
+    "ns": 1,
+    "menang_holm": 6,
+    "kalah_holm": 1
+   },
+   "mem": {
+    "n": 8,
+    "sig": 4,
+    "menang": 2,
+    "kalah": 2,
+    "ns": 4,
+    "menang_holm": 2,
+    "kalah_holm": 0
+   }
+  },
+  "PLS-Net v2028": {
+   "total": {
+    "n": 24,
+    "sig": 17,
+    "menang": 14,
+    "kalah": 3,
+    "ns": 7,
+    "menang_holm": 10,
+    "kalah_holm": 1
+   },
+   "acc": {
+    "n": 8,
+    "sig": 7,
+    "menang": 7,
+    "kalah": 0,
+    "ns": 1,
+    "menang_holm": 5,
+    "kalah_holm": 0
+   },
+   "min": {
+    "n": 8,
+    "sig": 6,
+    "menang": 4,
+    "kalah": 2,
+    "ns": 2,
+    "menang_holm": 3,
+    "kalah_holm": 1
+   },
+   "mem": {
+    "n": 8,
+    "sig": 4,
+    "menang": 3,
+    "kalah": 1,
+    "ns": 4,
+    "menang_holm": 2,
+    "kalah_holm": 0
+   }
+  },
+  "acc": {
+   "n": 24,
+   "sig": 17,
+   "menang": 15,
+   "kalah": 2,
+   "ns": 7,
+   "menang_holm": 9,
+   "kalah_holm": 0
+  },
+  "min": {
+   "n": 24,
+   "sig": 21,
+   "menang": 18,
+   "kalah": 3,
+   "ns": 3,
+   "menang_holm": 17,
+   "kalah_holm": 2
+  },
+  "mem": {
+   "n": 24,
+   "sig": 16,
+   "menang": 13,
+   "kalah": 3,
+   "ns": 8,
+   "menang_holm": 10,
+   "kalah_holm": 0
+  },
+  "vs ResNet-tiny": {
+   "n": 9,
+   "sig": 6,
+   "menang": 6,
+   "kalah": 0,
+   "ns": 3,
+   "menang_holm": 5,
+   "kalah_holm": 0
+  },
+  "vs RepNet": {
+   "n": 9,
+   "sig": 5,
+   "menang": 5,
+   "kalah": 0,
+   "ns": 4,
+   "menang_holm": 3,
+   "kalah_holm": 0
+  },
+  "vs ResNet-8": {
+   "n": 9,
+   "sig": 6,
+   "menang": 4,
+   "kalah": 2,
+   "ns": 3,
+   "menang_holm": 3,
+   "kalah_holm": 2
+  },
+  "vs MobileNetV3-small": {
+   "n": 9,
+   "sig": 6,
+   "menang": 5,
+   "kalah": 1,
+   "ns": 3,
+   "menang_holm": 5,
+   "kalah_holm": 0
+  },
+  "vs MobileNetV2": {
+   "n": 9,
+   "sig": 9,
+   "menang": 9,
+   "kalah": 0,
+   "ns": 0,
+   "menang_holm": 7,
+   "kalah_holm": 0
+  },
+  "vs ShuffleNetV2": {
+   "n": 9,
+   "sig": 6,
+   "menang": 5,
+   "kalah": 1,
+   "ns": 3,
+   "menang_holm": 3,
+   "kalah_holm": 0
+  },
+  "vs GhostNet": {
+   "n": 9,
+   "sig": 9,
+   "menang": 7,
+   "kalah": 2,
+   "ns": 0,
+   "menang_holm": 6,
+   "kalah_holm": 0
+  },
+  "vs ECN b5 32/7/8": {
+   "n": 9,
+   "sig": 7,
+   "menang": 5,
+   "kalah": 2,
+   "ns": 2,
+   "menang_holm": 4,
+   "kalah_holm": 0
+  }
+ },
+ "welch": {
+  "PLS-Net v2002|ResNet-tiny": {
+   "unggul": 4,
+   "kalah": 4,
+   "seri": 12,
+   "n1": 0
+  },
+  "PLS-Net v2002|RepNet": {
+   "unggul": 3,
+   "kalah": 3,
+   "seri": 14,
+   "n1": 0
+  },
+  "PLS-Net v2002|ResNet-8": {
+   "unggul": 7,
+   "kalah": 1,
+   "seri": 12,
+   "n1": 0
+  },
+  "PLS-Net v2002|MobileNetV3-small": {
+   "unggul": 16,
+   "kalah": 0,
+   "seri": 4,
+   "n1": 0
+  },
+  "PLS-Net v2002|MobileNetV2": {
+   "unggul": 4,
+   "kalah": 0,
+   "seri": 16,
+   "n1": 0
+  },
+  "PLS-Net v2002|ShuffleNetV2": {
+   "unggul": 7,
+   "kalah": 3,
+   "seri": 10,
+   "n1": 0
+  },
+  "PLS-Net v2002|GhostNet": {
+   "unggul": 11,
+   "kalah": 0,
+   "seri": 9,
+   "n1": 0
+  },
+  "PLS-Net v2002|ECN b5 32/7/8": {
+   "unggul": 1,
+   "kalah": 7,
+   "seri": 8,
+   "n1": 4
+  },
+  "PLS-Net v2006|ResNet-tiny": {
+   "unggul": 6,
+   "kalah": 0,
+   "seri": 14,
+   "n1": 0
+  },
+  "PLS-Net v2006|RepNet": {
+   "unggul": 5,
+   "kalah": 3,
+   "seri": 12,
+   "n1": 0
+  },
+  "PLS-Net v2006|ResNet-8": {
+   "unggul": 7,
+   "kalah": 0,
+   "seri": 13,
+   "n1": 0
+  },
+  "PLS-Net v2006|MobileNetV3-small": {
+   "unggul": 14,
+   "kalah": 0,
+   "seri": 6,
+   "n1": 0
+  },
+  "PLS-Net v2006|MobileNetV2": {
+   "unggul": 6,
+   "kalah": 0,
+   "seri": 14,
+   "n1": 0
+  },
+  "PLS-Net v2006|ShuffleNetV2": {
+   "unggul": 7,
+   "kalah": 1,
+   "seri": 12,
+   "n1": 0
+  },
+  "PLS-Net v2006|GhostNet": {
+   "unggul": 11,
+   "kalah": 1,
+   "seri": 8,
+   "n1": 0
+  },
+  "PLS-Net v2006|ECN b5 32/7/8": {
+   "unggul": 1,
+   "kalah": 5,
+   "seri": 10,
+   "n1": 4
+  },
+  "PLS-Net v2028|ResNet-tiny": {
+   "unggul": 8,
+   "kalah": 0,
+   "seri": 12,
+   "n1": 0
+  },
+  "PLS-Net v2028|RepNet": {
+   "unggul": 7,
+   "kalah": 0,
+   "seri": 13,
+   "n1": 0
+  },
+  "PLS-Net v2028|ResNet-8": {
+   "unggul": 11,
+   "kalah": 0,
+   "seri": 9,
+   "n1": 0
+  },
+  "PLS-Net v2028|MobileNetV3-small": {
+   "unggul": 17,
+   "kalah": 0,
+   "seri": 3,
+   "n1": 0
+  },
+  "PLS-Net v2028|MobileNetV2": {
+   "unggul": 10,
+   "kalah": 0,
+   "seri": 10,
+   "n1": 0
+  },
+  "PLS-Net v2028|ShuffleNetV2": {
+   "unggul": 13,
+   "kalah": 0,
+   "seri": 7,
+   "n1": 0
+  },
+  "PLS-Net v2028|GhostNet": {
+   "unggul": 16,
+   "kalah": 0,
+   "seri": 4,
+   "n1": 0
+  },
+  "PLS-Net v2028|ECN b5 32/7/8": {
+   "unggul": 1,
+   "kalah": 2,
+   "seri": 13,
+   "n1": 4
+  }
+ },
+ "welch_nao_ecn": {
+  "PLS-Net v2002": {
+   "unggul": 52,
+   "kalah": 11,
+   "seri": 77,
+   "n1": 0
+  },
+  "PLS-Net v2006": {
+   "unggul": 56,
+   "kalah": 5,
+   "seri": 79,
+   "n1": 0
+  },
+  "PLS-Net v2028": {
+   "unggul": 82,
+   "kalah": 0,
+   "seri": 58,
+   "n1": 0
+  }
+ },
+ "V1_pool": {
+  "pct_menang": 85.18518518518519,
+  "n_sig": 54,
+  "ok": true
+ },
+ "V1": {
+  "PLS-Net v2002": {
+   "pct_menang": 95.0,
+   "menang_holm": 16,
+   "n_sig": 20,
+   "ok": true
+  },
+  "PLS-Net v2006": {
+   "pct_menang": 76.47058823529412,
+   "menang_holm": 10,
+   "n_sig": 17,
+   "ok": false
+  },
+  "PLS-Net v2028": {
+   "pct_menang": 82.3529411764706,
+   "menang_holm": 10,
+   "n_sig": 17,
+   "ok": true
+  }
+ },
+ "V2": {
+  "PLS-Net v2002": {
+   "menang_semua_acc_tempo": false,
+   "sem_kalah_sig": false,
+   "ok": false
+  },
+  "PLS-Net v2006": {
+   "menang_semua_acc_tempo": false,
+   "sem_kalah_sig": false,
+   "ok": false
+  },
+  "PLS-Net v2028": {
+   "menang_semua_acc_tempo": false,
+   "sem_kalah_sig": false,
+   "ok": false
+  }
+ },
+ "kalah": [
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.6897166666666653,
+   "pos": 3,
+   "p": 0.014097354120504295,
+   "pls_melhor": false,
+   "p_holm": 0.3947259153741203,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 1.7955679167764789,
+   "pos": 0,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0825935091473515,
+   "pos": 6,
+   "p": 0.026641845703125,
+   "pls_melhor": false,
+   "p_holm": 0.666046142578125,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.1030386007455055,
+   "pos": 5,
+   "p": 0.005580902099609375,
+   "pls_melhor": false,
+   "p_holm": 0.1785888671875,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "n": 20,
+   "efek": -0.4559666666666654,
+   "pos": 3,
+   "p": 0.02508084098587284,
+   "pls_melhor": false,
+   "p_holm": 0.6521018656326938,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "n": 20,
+   "efek": 2.293698394320115,
+   "pos": 0,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "n": 20,
+   "efek": 1.2271068020222684,
+   "pos": 4,
+   "p": 0.0072956085205078125,
+   "pls_melhor": false,
+   "p_holm": 0.21157264709472656,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "n": 20,
+   "efek": 1.0937865024995113,
+   "pos": 4,
+   "p": 0.03276824951171875,
+   "pls_melhor": false,
+   "p_holm": 0.7536697387695312,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  }
+ ],
+ "perkiraan": [
+  {
+   "id": "Q1",
+   "isi": "di antara uji nominal signifikan, PLS-Net menang ≥ 80%",
+   "ok": true,
+   "nilai": "85.2% dari 54 uji",
+   "peluang": 80
+  },
+  {
+   "id": "Q2",
+   "isi": "ada ≥ 1 kekalahan nominal signifikan di luar akurasi v2002 vs ECN",
+   "ok": true,
+   "nilai": "8 kekalahan total",
+   "peluang": 65
+  },
+  {
+   "id": "Q3",
+   "isi": "v2028 tanpa kekalahan nominal signifikan pada akurasi atas 8 pesaing",
+   "ok": true,
+   "nilai": "0 kekalahan akurasi",
+   "peluang": 80
+  },
+  {
+   "id": "Q4",
+   "isi": "tidak ada varian yang memenuhi V2 (pemenang tunggal)",
+   "ok": true,
+   "nilai": "PLS-Net v2002: False; PLS-Net v2006: False; PLS-Net v2028: False",
+   "peluang": 85
+  },
+  {
+   "id": "Q5",
+   "isi": "kemenangan yang bertahan Holm (72 uji) ≥ 10",
+   "ok": true,
+   "nilai": "36 bertahan",
+   "peluang": 60
+  },
+  {
+   "id": "Q6",
+   "isi": "≥ 1 kekalahan memori nominal signifikan",
+   "ok": true,
+   "nilai": "3 kekalahan memori",
+   "peluang": 75
+  }
+ ],
+ "sem_teste": {
+  "gpu_ms": {
+   "label": "Latensi GPU (ms)",
+   "peringkat": {
+    "PLS-Net v2028": 7,
+    "PLS-Net v1": 6,
+    "ResNet-tiny": 2,
+    "RepNet": 1,
+    "ResNet-8": 3,
+    "MobileNetV3-small": 9,
+    "MobileNetV2": 8,
+    "ShuffleNetV2": 10,
+    "GhostNet": 11,
+    "ECN b5 32/7/8": 12,
+    "PLS-Net v2002": 4,
+    "PLS-Net v2006": 5
+   },
+   "nilai": {
+    "PLS-Net v2028": 1.7287519574165344,
+    "PLS-Net v1": 1.4846880435943604,
+    "ResNet-tiny": 0.7626560032367706,
+    "RepNet": 0.6348320245742798,
+    "ResNet-8": 0.8729120194911957,
+    "MobileNetV3-small": 4.234783887863159,
+    "MobileNetV2": 3.7077760696411133,
+    "ShuffleNetV2": 4.712912082672119,
+    "GhostNet": 7.546528100967407,
+    "ECN b5 32/7/8": 9.358320236206055,
+    "PLS-Net v2002": 1.4480800032615662,
+    "PLS-Net v2006": 1.4668640494346619
+   },
+   "terbaik": "RepNet",
+   "peringkat_pls": {
+    "PLS-Net v2002": 4,
+    "PLS-Net v2006": 5,
+    "PLS-Net v2028": 7,
+    "PLS-Net v1": 6
+   }
+  },
+  "cpu_ms": {
+   "label": "Latensi CPU 1 utas (ms)",
+   "peringkat": {
+    "PLS-Net v2028": 6,
+    "PLS-Net v1": 5,
+    "ResNet-tiny": 4,
+    "RepNet": 2,
+    "ResNet-8": 1,
+    "MobileNetV3-small": 8,
+    "MobileNetV2": 9,
+    "ShuffleNetV2": 10,
+    "GhostNet": 11,
+    "ECN b5 32/7/8": 12,
+    "PLS-Net v2002": 3,
+    "PLS-Net v2006": 7
+   },
+   "nilai": {
+    "PLS-Net v2028": 1.6221499972743914,
+    "PLS-Net v1": 1.5158499882090837,
+    "ResNet-tiny": 1.210899994475767,
+    "RepNet": 0.9292999893659726,
+    "ResNet-8": 0.7967499986989424,
+    "MobileNetV3-small": 2.1110500092618167,
+    "MobileNetV2": 2.4792499898467213,
+    "ShuffleNetV2": 3.032300010090694,
+    "GhostNet": 5.485649991896935,
+    "ECN b5 32/7/8": 9.28514999395702,
+    "PLS-Net v2002": 1.077399996574968,
+    "PLS-Net v2006": 1.7668000218691304
+   },
+   "terbaik": "ResNet-8",
+   "peringkat_pls": {
+    "PLS-Net v2002": 3,
+    "PLS-Net v2006": 7,
+    "PLS-Net v2028": 6,
+    "PLS-Net v1": 5
+   }
+  },
+  "macs": {
+   "label": "MAC",
+   "peringkat": {
+    "PLS-Net v2028": 9,
+    "PLS-Net v1": 10,
+    "ResNet-tiny": 7,
+    "RepNet": 6,
+    "ResNet-8": 5,
+    "MobileNetV3-small": 1,
+    "MobileNetV2": 4,
+    "ShuffleNetV2": 3,
+    "GhostNet": 2,
+    "ECN b5 32/7/8": 12,
+    "PLS-Net v2002": 8,
+    "PLS-Net v2006": 11
+   },
+   "nilai": {
+    "PLS-Net v2028": 22713120.0,
+    "PLS-Net v1": 24167040.0,
+    "ResNet-tiny": 17530616.0,
+    "RepNet": 15299360.0,
+    "ResNet-8": 12239488.0,
+    "MobileNetV3-small": 1678112.0,
+    "MobileNetV2": 6558968.0,
+    "ShuffleNetV2": 4226512.0,
+    "GhostNet": 1802776.0,
+    "ECN b5 32/7/8": 52755440.0,
+    "PLS-Net v2002": 19448448.0,
+    "PLS-Net v2006": 29123200.0
+   },
+   "terbaik": "MobileNetV3-small",
+   "peringkat_pls": {
+    "PLS-Net v2002": 8,
+    "PLS-Net v2006": 11,
+    "PLS-Net v2028": 9,
+    "PLS-Net v1": 10
+   }
+  },
+  "params": {
+   "label": "Parameter",
+   "peringkat": {
+    "PLS-Net v2028": 10,
+    "PLS-Net v1": 8,
+    "ResNet-tiny": 5,
+    "RepNet": 9,
+    "ResNet-8": 1,
+    "MobileNetV3-small": 2,
+    "MobileNetV2": 12,
+    "ShuffleNetV2": 11,
+    "GhostNet": 7,
+    "ECN b5 32/7/8": 4,
+    "PLS-Net v2002": 3,
+    "PLS-Net v2006": 6
+   },
+   "nilai": {
+    "PLS-Net v2028": 114098,
+    "PLS-Net v1": 113162,
+    "ResNet-tiny": 109260,
+    "RepNet": 113230,
+    "ResNet-8": 75050,
+    "MobileNetV3-small": 87274,
+    "MobileNetV2": 116074,
+    "ShuffleNetV2": 115420,
+    "GhostNet": 112486,
+    "ECN b5 32/7/8": 108762,
+    "PLS-Net v2002": 108522,
+    "PLS-Net v2006": 111138
+   },
+   "terbaik": "ResNet-8",
+   "peringkat_pls": {
+    "PLS-Net v2002": 3,
+    "PLS-Net v2006": 6,
+    "PLS-Net v2028": 10,
+    "PLS-Net v1": 8
+   }
+  }
+ },
+ "ringkas_ov": {
+  "PLS-Net v2028": {
+   "acc_media": 80.81028333333333,
+   "tempo_geo_v2002": 2.434696504735149,
+   "gpu_ms": 1.7287519574165344,
+   "cpu_ms": 1.6221499972743914,
+   "macs": 22713120.0,
+   "params": 114098
+  },
+  "PLS-Net v1": {
+   "acc_media": 79.75732333333333,
+   "tempo_geo_v2002": 1.502276876619356,
+   "gpu_ms": 1.4846880435943604,
+   "cpu_ms": 1.5158499882090837,
+   "macs": 24167040.0,
+   "params": 113162
+  },
+  "ResNet-tiny": {
+   "acc_media": 80.17170833333333,
+   "tempo_geo_v2002": 2.5253803112417965,
+   "gpu_ms": 0.7626560032367706,
+   "cpu_ms": 1.210899994475767,
+   "macs": 17530616.0,
+   "params": 109260
+  },
+  "RepNet": {
+   "acc_media": 80.12588333333333,
+   "tempo_geo_v2002": 2.4943191990444555,
+   "gpu_ms": 0.6348320245742798,
+   "cpu_ms": 0.9292999893659726,
+   "macs": 15299360.0,
+   "params": 113230
+  },
+  "ResNet-8": {
+   "acc_media": 79.30621666666667,
+   "tempo_geo_v2002": 1.0614719488683377,
+   "gpu_ms": 0.8729120194911957,
+   "cpu_ms": 0.7967499986989424,
+   "macs": 12239488.0,
+   "params": 75050
+  },
+  "MobileNetV3-small": {
+   "acc_media": 77.20526666666666,
+   "tempo_geo_v2002": 1.9840950280144944,
+   "gpu_ms": 4.234783887863159,
+   "cpu_ms": 2.1110500092618167,
+   "macs": 1678112.0,
+   "params": 87274
+  },
+  "MobileNetV2": {
+   "acc_media": 78.85326666666667,
+   "tempo_geo_v2002": 4.493359570693898,
+   "gpu_ms": 3.7077760696411133,
+   "cpu_ms": 2.4792499898467213,
+   "macs": 6558968.0,
+   "params": 116074
+  },
+  "ShuffleNetV2": {
+   "acc_media": 78.68778333333333,
+   "tempo_geo_v2002": 2.527907150127366,
+   "gpu_ms": 4.712912082672119,
+   "cpu_ms": 3.032300010090694,
+   "macs": 4226512.0,
+   "params": 115420
+  },
+  "GhostNet": {
+   "acc_media": 78.02745,
+   "tempo_geo_v2002": 5.606999727095269,
+   "gpu_ms": 7.546528100967407,
+   "cpu_ms": 5.485649991896935,
+   "macs": 1802776.0,
+   "params": 112486
+  },
+  "ECN b5 32/7/8": {
+   "acc_media": 80.54473333333333,
+   "tempo_geo_v2002": 33.77235981992239,
+   "gpu_ms": 9.358320236206055,
+   "cpu_ms": 9.28514999395702,
+   "macs": 52755440.0,
+   "params": 108762
+  },
+  "PLS-Net v2002": {
+   "acc_media": 79.85501666666667,
+   "tempo_geo_v2002": 1.0,
+   "gpu_ms": 1.4480800032615662,
+   "cpu_ms": 1.077399996574968,
+   "macs": 19448448.0,
+   "params": 108522
+  },
+  "PLS-Net v2006": {
+   "acc_media": 80.08876666666667,
+   "tempo_geo_v2002": 1.9059449759461902,
+   "gpu_ms": 1.4668640494346619,
+   "cpu_ms": 1.7668000218691304,
+   "macs": 29123200.0,
+   "params": 111138
+  }
+ }
+}

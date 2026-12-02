@@ -1,0 +1,524 @@
+{
+ "cifar10": {
+  "cap": 117450,
+  "canais": 3,
+  "kelas": 10,
+  "lado": 32,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 109260,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 113230,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 113162,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107442,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 75050,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87274,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 116074,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115420,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112486,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108762,
+    "ok": true
+   }
+  }
+ },
+ "bloodmnist": {
+  "cap": 117450,
+  "canais": 3,
+  "kelas": 8,
+  "lado": 28,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 109106,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 113068,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 113032,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107328,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 74920,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 86856,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 115536,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 114826,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112076,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108504,
+    "ok": true
+   }
+  }
+ },
+ "eurosat": {
+  "cap": 117450,
+  "canais": 3,
+  "kelas": 10,
+  "lado": 32,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 109260,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 113230,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 113162,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107442,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 75050,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87274,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 116074,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115420,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112486,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108762,
+    "ok": true
+   }
+  }
+ },
+ "gtsrb": {
+  "cap": 117450,
+  "canais": 3,
+  "kelas": 43,
+  "lado": 32,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 111801,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 115903,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 115307,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 109323,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 77195,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 94171,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 20,
+    "params": 115363,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 28,
+    "params": 114187,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 15,
+    "params": 106067,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 113019,
+    "ok": true
+   }
+  }
+ },
+ "mnist": {
+  "cap": 117450,
+  "canais": 1,
+  "kelas": 10,
+  "lado": 28,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 108918,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 112870,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 112874,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107154,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 74762,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87130,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 115930,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115276,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112414,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108186,
+    "ok": true
+   }
+  }
+ },
+ "kmnist": {
+  "cap": 117450,
+  "canais": 1,
+  "kelas": 10,
+  "lado": 28,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 108918,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 112870,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 112874,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107154,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 74762,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87130,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 115930,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115276,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112414,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108186,
+    "ok": true
+   }
+  }
+ },
+ "fmnist": {
+  "cap": 117450,
+  "canais": 1,
+  "kelas": 10,
+  "lado": 28,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 108918,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 112870,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 112874,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107154,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 74762,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87130,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 115930,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115276,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112414,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108186,
+    "ok": true
+   }
+  }
+ },
+ "cifar100": {
+  "cap": 129060,
+  "canais": 3,
+  "kelas": 100,
+  "lado": 32,
+  "modelos": {
+   "resnettiny": {
+    "size": 20,
+    "params": 128260,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 120520,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 119012,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 112572,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 80900,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 106084,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 19,
+    "params": 126284,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 27,
+    "params": 124690,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 15,
+    "params": 117068,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 120372,
+    "ok": true
+   }
+  }
+ },
+ "svhn": {
+  "cap": 117450,
+  "canais": 3,
+  "kelas": 10,
+  "lado": 32,
+  "modelos": {
+   "resnettiny": {
+    "size": 19,
+    "params": 109260,
+    "ok": true
+   },
+   "repnet": {
+    "size": 20,
+    "params": 113230,
+    "ok": true
+   },
+   "pls1": {
+    "size": 1,
+    "params": 113162,
+    "ok": true
+   },
+   "pls12": {
+    "size": 12,
+    "params": 107442,
+    "ok": true
+   },
+   "resnet8": {
+    "size": 8,
+    "params": 75050,
+    "ok": true
+   },
+   "mbv3small": {
+    "size": 0.2,
+    "params": 87274,
+    "ok": true
+   },
+   "mbv2": {
+    "size": 21,
+    "params": 116074,
+    "ok": true
+   },
+   "shufflenetv2": {
+    "size": 29,
+    "params": 115420,
+    "ok": true
+   },
+   "ghostnet": {
+    "size": 16,
+    "params": 112486,
+    "ok": true
+   },
+   "ecn": {
+    "size": 32,
+    "params": 108762,
+    "ok": true
+   }
+  }
+ }
+}

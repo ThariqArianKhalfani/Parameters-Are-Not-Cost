@@ -1,0 +1,6366 @@
+{
+ "cifar10": {
+  "sama_resep": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.146,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "lat": 0.229,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "lat": 0.297,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "lat": 0.06046400032937527,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "lat": 0.0664959978312254,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "lat": 0.06784000247716904,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "lat": 0.0711359977722168,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "lat": 0.07619199901819229,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "lat": 0.08630400151014328,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "lat": 0.09174399822950363,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "lat": 0.09437599964439869,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "lat": 0.09724799916148186,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "lat": 0.11,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "lat": 0.11511199735105038,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "lat": 0.1358640007674694,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "lat": 0.1409520022571087,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "lat": 0.28272799402475357,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "lat": 0.29048799723386765,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "lat": 0.3077839985489845,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "lat": 0.316,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "lat": 0.43,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "lat": 0.502240002155304,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "lat": 0.5043999925255775,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "lat": 0.5062639936804771,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "lat": 0.5122399926185608,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "lat": 0.527648001909256,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "lat": 1.0238800048828125,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "lat": 1.032440036535263,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "lat": 1.053712010383606,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "lat": 1.243,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "lat": 1.4579520225524902,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "lat": 1.606335997581482,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "lat": 1.6238239705562592,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "lat": 1.695,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G1]",
+      "macs": 15.080152,
+      "acc": 89.27,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "macs": 30.437504,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "macs": 97.2,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "resnettiny [S5]",
+     "repnet [S10]",
+     "resnettiny [S10]",
+     "repnet [S15]",
+     "resnettiny [S15]",
+     "repnet 8 [G1]",
+     "repnet 10 [G1]",
+     "resnettiny 10 [G1]",
+     "ResNet-tiny",
+     "repnet 15 [G1]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "macs": 2.501912,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny [S15]",
+       "macs": 2.5,
+       "acc": 83.25,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "macs": 9.620016,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G1]",
+       "macs": 8.70972,
+       "acc": 88.96,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "macs": 16.24,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "macs": 17.530616,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "macs": 20.08,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "macs": 29.46,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "macs": 35.39,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "macs": 35.8,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "macs": 44.76,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "macs": 56.02,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "macs": 66.29,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "macs": 71.299448,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "macs": 71.54,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "macs": 86.62,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "macs": 100.84,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "macs": 123.889972,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "macs": 143.19,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "macs": 150.8,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "macs": 189.4,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "macs": 283.1,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "macs": 411.1,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn_b6 [S5]",
+      "params": 4384,
+      "acc": 80.40666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S5]",
+      "params": 5136,
+      "acc": 82.04,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5_paper [S10]",
+      "params": 9066,
+      "acc": 85.48,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S10]",
+      "params": 9972,
+      "acc": 85.83666666666666,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S15]",
+      "params": 15102,
+      "acc": 87.71666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn b5 16/3/4 [G1]",
+      "params": 17090,
+      "acc": 88.18,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G1]",
+      "params": 19514,
+      "acc": 88.71,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G1]",
+      "params": 28362,
+      "acc": 89.7,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 16/3/4",
+      "params": 35370,
+      "acc": 89.9,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "params": 55418,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 32/1/2 [G1]",
+      "params": 64106,
+      "acc": 91.44,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/7/8 [G1]",
+      "params": 108762,
+      "acc": 92.06,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "params": 269034,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "params": 463018,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "params": 657002,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "ThriftyRes T=30"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "params": 4798,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "params": 4909,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "params": 4970,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "params": 4996,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "params": 5130,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "params": 5190,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "params": 7390,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "params": 7900,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "params": 9989,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "params": 10136,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "params": 10150,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "params": 10390,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "params": 14248,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "params": 15101,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "params": 15228,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "params": 15228,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "params": 15349,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "params": 15544,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "params": 15590,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "params": 18514,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "params": 19284,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "params": 28720,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "params": 30690,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "params": 32696,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "params": 37036,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4",
+       "params": 35370,
+       "acc": 89.9,
+       "n": 3
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "params": 38822,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4",
+       "params": 35370,
+       "acc": 89.9,
+       "n": 3
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "params": 39524,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "params": 39869,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "params": 59650,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "params": 64000,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "params": 109260,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1]",
+       "params": 108762,
+       "acc": 92.06,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "params": 113230,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1]",
+       "params": 108762,
+       "acc": 92.06,
+       "n": 1
+      }
+     }
+    ]
+   }
+  },
+  "dengan_jalur_akhir": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.146,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "lat": 0.229,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "lat": 0.297,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "lat": 0.06046400032937527,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "lat": 0.0664959978312254,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "lat": 0.06784000247716904,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "lat": 0.0711359977722168,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "lat": 0.07619199901819229,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "lat": 0.08630400151014328,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "lat": 0.09174399822950363,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "lat": 0.09437599964439869,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "lat": 0.09724799916148186,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "lat": 0.11,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "lat": 0.11511199735105038,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "lat": 0.1358640007674694,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "lat": 0.1409520022571087,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "lat": 0.28272799402475357,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "lat": 0.29048799723386765,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "lat": 0.3077839985489845,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "lat": 0.316,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "lat": 0.43,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "lat": 0.502240002155304,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "lat": 0.5043999925255775,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "lat": 0.5062639936804771,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "lat": 0.5122399926185608,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "lat": 0.527648001909256,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "lat": 1.0238800048828125,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "lat": 1.032440036535263,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "lat": 1.053712010383606,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "lat": 1.243,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "lat": 1.4579520225524902,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "lat": 1.606335997581482,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "lat": 1.6238239705562592,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "lat": 1.695,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G1]",
+      "macs": 15.080152,
+      "acc": 89.27,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "macs": 30.437504,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "macs": 97.2,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "resnettiny [S5]",
+     "repnet [S10]",
+     "resnettiny [S10]",
+     "repnet [S15]",
+     "resnettiny [S15]",
+     "repnet 8 [G1]",
+     "repnet 10 [G1]",
+     "resnettiny 10 [G1]",
+     "ResNet-tiny",
+     "repnet 15 [G1]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "macs": 2.501912,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny [S15]",
+       "macs": 2.5,
+       "acc": 83.25,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "macs": 9.620016,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G1]",
+       "macs": 8.70972,
+       "acc": 88.96,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "macs": 16.24,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "macs": 17.530616,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "macs": 20.08,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "macs": 29.46,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "macs": 35.39,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "macs": 35.8,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "macs": 44.76,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "macs": 56.02,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "macs": 66.29,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "macs": 71.299448,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "macs": 71.54,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "macs": 86.62,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "macs": 100.84,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "macs": 123.889972,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "macs": 143.19,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "macs": 150.8,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "macs": 189.4,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "macs": 283.1,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "macs": 411.1,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn_b6 [S5]",
+      "params": 4384,
+      "acc": 80.40666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S5]",
+      "params": 5136,
+      "acc": 82.04,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5_paper [S10]",
+      "params": 9066,
+      "acc": 85.48,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S10]",
+      "params": 9972,
+      "acc": 85.83666666666666,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S15]",
+      "params": 15102,
+      "acc": 87.71666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn b5 16/3/4 [G1]",
+      "params": 17090,
+      "acc": 88.18,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G1]",
+      "params": 19514,
+      "acc": 88.71,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G1]",
+      "params": 28362,
+      "acc": 89.7,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 16/3/4",
+      "params": 35370,
+      "acc": 89.9,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "params": 55418,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 32/1/2 [G1]",
+      "params": 64106,
+      "acc": 91.44,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/7/8 [G1]",
+      "params": 108762,
+      "acc": 92.06,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "params": 269034,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "params": 463018,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "params": 657002,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "ThriftyRes T=30"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "params": 4798,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "params": 4909,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "params": 4970,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "params": 4996,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "params": 5130,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "params": 5190,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "params": 7390,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "params": 7900,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "params": 9989,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "params": 10136,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "params": 10150,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "params": 10390,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "params": 14248,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "params": 15101,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "params": 15228,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "params": 15228,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "params": 15349,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "params": 15544,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "params": 15590,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "params": 18514,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "params": 19284,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "params": 28720,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "params": 30690,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "params": 32696,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1]",
+       "params": 28362,
+       "acc": 89.7,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "params": 37036,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4",
+       "params": 35370,
+       "acc": 89.9,
+       "n": 3
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "params": 38822,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4",
+       "params": 35370,
+       "acc": 89.9,
+       "n": 3
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "params": 39524,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "params": 39869,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "params": 59650,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "params": 64000,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "params": 109260,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1]",
+       "params": 108762,
+       "acc": 92.06,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "params": 113230,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1]",
+       "params": 108762,
+       "acc": 92.06,
+       "n": 1
+      }
+     }
+    ]
+   }
+  },
+  "dengan_klaim_ECN": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.146,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "lat": 0.229,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "lat": 0.297,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "lat": 0.048127999529242516,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "lat": 0.05948000028729439,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "lat": 0.06046400032937527,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "lat": 0.0664959978312254,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "lat": 0.06784000247716904,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "lat": 0.0711359977722168,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "lat": 0.07619199901819229,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "lat": 0.08630400151014328,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "lat": 0.09174399822950363,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "lat": 0.09437599964439869,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "lat": 0.09724799916148186,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "lat": 0.11,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "lat": 0.11511199735105038,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "lat": 0.1358640007674694,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "lat": 0.1409520022571087,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "lat": 0.05948000028729439,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "lat": 0.28272799402475357,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "lat": 0.29048799723386765,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "lat": 0.229,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "lat": 0.3077839985489845,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "lat": 0.316,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "lat": 0.43,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "lat": 0.502240002155304,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "lat": 0.5043999925255775,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "lat": 0.5062639936804771,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "lat": 0.5122399926185608,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "lat": 0.527648001909256,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "lat": 1.0238800048828125,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "lat": 1.032440036535263,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "lat": 1.053712010383606,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "lat": 1.243,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "lat": 1.4579520225524902,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "lat": 1.606335997581482,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "lat": 1.6238239705562592,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "lat": 1.695,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "lat": 0.297,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G1] (klaim)",
+      "macs": 15.080152,
+      "acc": 89.35,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "macs": 30.437504,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 92.42,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn b5 32/7/8 [G1] (klaim)",
+      "macs": 52.75544,
+      "acc": 92.64,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "macs": 97.2,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet [S5]",
+     "resnettiny [S5]",
+     "repnet [S10]",
+     "resnettiny [S10]",
+     "repnet [S15]",
+     "resnettiny [S15]",
+     "repnet 8 [G1]",
+     "repnet 10 [G1]",
+     "resnettiny 10 [G1]",
+     "ResNet-tiny",
+     "repnet 15 [G1]",
+     "repnet 20 [G1]"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "macs": 0.7,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S5]",
+      "macs": 0.86,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S10]",
+      "macs": 1.06,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S10]",
+      "macs": 1.32,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet [S15]",
+      "macs": 2.0,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny [S15]",
+      "macs": 2.5,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "macs": 2.501912,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny [S15]",
+       "macs": 2.5,
+       "acc": 83.25,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "macs": 2.5808,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "macs": 3.96328,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "macs": 4.98728,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny",
+      "macs": 6.0,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "macs": 8.70972,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "macs": 9.620016,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G1]",
+       "macs": 8.70972,
+       "acc": 88.96,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "macs": 15.29936,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "macs": 16.24,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "macs": 17.530616,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "macs": 20.08,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "macs": 29.46,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G1]",
+       "macs": 15.29936,
+       "acc": 90.59,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "macs": 35.39,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "macs": 35.8,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "macs": 30.437504,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "macs": 44.76,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-20",
+       "macs": 40.6,
+       "acc": 92.42,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "macs": 56.02,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1] (klaim)",
+       "macs": 52.75544,
+       "acc": 92.64,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "macs": 66.29,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1] (klaim)",
+       "macs": 52.75544,
+       "acc": 92.64,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "macs": 71.299448,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "macs": 71.54,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "macs": 86.62,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-32",
+       "macs": 68.9,
+       "acc": 93.27,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "macs": 100.84,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "macs": 123.889972,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "macs": 143.19,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "macs": 150.8,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "macs": 189.4,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "macs": 283.1,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "macs": 411.1,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-44",
+       "macs": 97.2,
+       "acc": 93.9,
+       "n": 2
+      }
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn_b6 [S5]",
+      "params": 4384,
+      "acc": 80.40666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S5]",
+      "params": 5136,
+      "acc": 82.04,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5_paper [S10]",
+      "params": 9066,
+      "acc": 85.48,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S10]",
+      "params": 9972,
+      "acc": 85.83666666666666,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn_b5 [S15]",
+      "params": 15102,
+      "acc": 87.71666666666667,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ecn b5 16/3/4 [G1]",
+      "params": 17090,
+      "acc": 88.18,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G1]",
+      "params": 19514,
+      "acc": 88.71,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G1] (klaim)",
+      "params": 28362,
+      "acc": 89.78,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 16/3/4 (klaim)",
+      "params": 35370,
+      "acc": 89.92,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G1]",
+      "params": 55418,
+      "acc": 91.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 32/1/2 [G1] (klaim)",
+      "params": 64106,
+      "acc": 91.47,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/7/8 [G1] (klaim)",
+      "params": 108762,
+      "acc": 92.64,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-32",
+      "params": 463018,
+      "acc": 93.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-44",
+      "params": 657002,
+      "acc": 93.9,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "ThriftyRes T=30"
+    ],
+    "ours": [
+     {
+      "name": "repnet [S5]",
+      "params": 4798,
+      "acc": 75.09,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S5]",
+      "params": 4909,
+      "acc": 78.76,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S5]",
+      "params": 4970,
+      "acc": 76.33,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S5]",
+      "params": 4996,
+      "acc": 78.34333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S5]",
+      "params": 5130,
+      "acc": 75.43,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b6 [S5]",
+       "params": 4384,
+       "acc": 80.40666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S5]",
+      "params": 5190,
+      "acc": 79.16333333333333,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S10]",
+      "params": 7390,
+      "acc": 78.46,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S10]",
+      "params": 7900,
+      "acc": 78.86,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S5]",
+       "params": 5136,
+       "acc": 82.04,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S10]",
+      "params": 9989,
+      "acc": 83.03666666666666,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S10]",
+      "params": 10136,
+      "acc": 83.45,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S10]",
+      "params": 10150,
+      "acc": 81.47,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S10]",
+      "params": 10390,
+      "acc": 84.15,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet [S15]",
+      "params": 14248,
+      "acc": 82.08,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T30 [S15]",
+      "params": 15101,
+      "acc": 85.78999999999999,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S10]",
+       "params": 9972,
+       "acc": 85.83666666666666,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny [S15]",
+      "params": 15228,
+      "acc": 83.25,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "resnettiny 7 [G1]",
+      "params": 15228,
+      "acc": 82.67,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T15 [S15]",
+      "params": 15349,
+      "acc": 85.48,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thriftyres_T45 [S15]",
+      "params": 15544,
+      "acc": 85.90333333333334,
+      "n": 3,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "thrifty_lama [S15]",
+      "params": 15590,
+      "acc": 84.64,
+      "n": 1,
+      "grup": "Q 5060",
+      "didominasi_oleh": {
+       "name": "ecn_b5 [S15]",
+       "params": 15102,
+       "acc": 87.71666666666667,
+       "n": 3
+      }
+     },
+     {
+      "name": "repnet 8 [G1]",
+      "params": 18514,
+      "acc": 84.11,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 44 [G1]",
+      "params": 19284,
+      "acc": 87.2,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/3/4 [G1]",
+       "params": 17090,
+       "acc": 88.18,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 10 [G1]",
+      "params": 28720,
+      "acc": 85.94,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1] (klaim)",
+       "params": 28362,
+       "acc": 89.78,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 10 [G1]",
+      "params": 30690,
+      "acc": 86.07,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1] (klaim)",
+       "params": 28362,
+       "acc": 89.78,
+       "n": 1
+      }
+     },
+     {
+      "name": "thriftyres 58 [G1]",
+      "params": 32696,
+      "acc": 88.7,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G1] (klaim)",
+       "params": 28362,
+       "acc": 89.78,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny",
+      "params": 37036,
+      "acc": 87.01,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4 (klaim)",
+       "params": 35370,
+       "acc": 89.92,
+       "n": 1
+      }
+     },
+     {
+      "name": "ThriftyStyle lama",
+      "params": 38822,
+      "acc": 88.77,
+      "n": 5,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 16/3/4 (klaim)",
+       "params": 35370,
+       "acc": 89.92,
+       "n": 1
+      }
+     },
+     {
+      "name": "ThriftyRes T=30",
+      "params": 39126,
+      "acc": 90.17,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ThriftyRes T=15",
+      "params": 39524,
+      "acc": 89.55,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "ThriftyRes T=45",
+      "params": 39869,
+      "acc": 89.75,
+      "n": 1,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ThriftyRes T=30",
+       "params": 39126,
+       "acc": 90.17,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 14 [G1]",
+      "params": 59650,
+      "acc": 88.32,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G1]",
+      "params": 64000,
+      "acc": 88.96,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G1]",
+       "params": 55418,
+       "acc": 91.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 19 [G1]",
+      "params": 109260,
+      "acc": 90.4,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1] (klaim)",
+       "params": 108762,
+       "acc": 92.64,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G1]",
+      "params": 113230,
+      "acc": 90.59,
+      "n": 1,
+      "grup": "G1 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/7/8 [G1] (klaim)",
+       "params": 108762,
+       "acc": 92.64,
+       "n": 1
+      }
+     }
+    ]
+   }
+  },
+  "literatur_MAC": {
+   "MAC_15jt": {
+    "batas_macs": 15.0,
+    "terbaik_kami": {
+     "name": "repnet 20 [G1]",
+     "macs": 15.29936,
+     "acc": 90.59,
+     "n": 1
+    },
+    "terbaik_semua_terukur": {
+     "name": "repnet 20 [G1]",
+     "macs": 15.29936,
+     "acc": 90.59,
+     "n": 1
+    },
+    "literatur": {
+     "name": "DeepTraverse-ringan (literatur, tak terverifikasi)",
+     "acc": 93.25
+    },
+    "selisih_literatur_vs_kami": 2.66
+   },
+   "MAC_30jt": {
+    "batas_macs": 30.0,
+    "terbaik_kami": {
+     "name": "repnet 20 [G1]",
+     "macs": 15.29936,
+     "acc": 90.59,
+     "n": 1
+    },
+    "terbaik_semua_terukur": {
+     "name": "ecn b5 32/3/4 [G1]",
+     "macs": 30.437504,
+     "acc": 91.13,
+     "n": 1
+    },
+    "literatur": {
+     "name": "DeepTraverse-ringan (literatur, tak terverifikasi)",
+     "acc": 93.25
+    },
+    "selisih_literatur_vs_kami": 2.66
+   }
+  }
+ },
+ "cifar100": {
+  "sama_resep": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.149,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "lat": 0.202,
+      "acc": 71.54,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ResNet-56",
+      "lat": 0.373,
+      "acc": 72.48,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 64/3/4",
+      "lat": 0.745,
+      "acc": 73.22,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny (R0)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "lat": 0.07680799998342991,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G2]",
+       "lat": 0.07635200023651123,
+       "acc": 61.39,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "lat": 0.09771199896931648,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G2]",
+       "lat": 0.0782880000770092,
+       "acc": 65.19,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "lat": 0.11768000200390816,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny 20 [G2]",
+       "lat": 0.10212799906730652,
+       "acc": 65.44,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "lat": 0.202,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2]",
+      "macs": 15.085912,
+      "acc": 63.1,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2]",
+      "macs": 30.449024,
+      "acc": 66.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 70.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "macs": 86.9,
+      "acc": 71.54,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ResNet-56",
+      "macs": 125.5,
+      "acc": 72.48,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 64/3/4",
+      "macs": 250.8,
+      "acc": 73.22,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 11 [G2]",
+     "resnettiny 11 [G2]",
+     "repnet 15 [G2]",
+     "resnettiny 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny (R0)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "macs": 86.9,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": null
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn b5 16/1/2 [G2]",
+      "params": 14916,
+      "acc": 54.76,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/3/4 [G2]",
+      "params": 22940,
+      "acc": 59.85,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G2]",
+      "params": 25364,
+      "acc": 61.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2]",
+      "params": 38796,
+      "acc": 63.1,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G2]",
+      "params": 39972,
+      "acc": 64.02,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2]",
+      "params": 67028,
+      "acc": 66.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "params": 274884,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ECN blok 6 64/3/4",
+      "params": 444900,
+      "acc": 73.22,
+      "ours": false,
+      "n": 2
+     }
+    ],
+    "ours_on_front": [],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "params": 21484,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2]",
+       "params": 14916,
+       "acc": 54.76,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "params": 22756,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2]",
+       "params": 14916,
+       "acc": 54.76,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "params": 38710,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b6 16/1/2 [G2]",
+       "params": 25364,
+       "acc": 61.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "params": 41086,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G2]",
+       "params": 39972,
+       "acc": 64.02,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "params": 69490,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "params": 73870,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "params": 120520,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "params": 128260,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "params": 582014,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN blok 6 64/3/4",
+       "params": 444900,
+       "acc": 73.22,
+       "n": 2
+      }
+     }
+    ]
+   }
+  },
+  "dengan_jalur_akhir": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.149,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "lat": 0.2019919976592064,
+      "acc": 74.97,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "lat": 0.39316000044345856,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "lat": 0.7453439980745316,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny final (KD+CutMix)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "lat": 0.07680799998342991,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G2]",
+       "lat": 0.07635200023651123,
+       "acc": 61.39,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "lat": 0.09771199896931648,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G2]",
+       "lat": 0.0782880000770092,
+       "acc": 65.19,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "lat": 0.11768000200390816,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny 20 [G2]",
+       "lat": 0.10212799906730652,
+       "acc": 65.44,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "lat": 0.2019919976592064,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "lat": 0.202,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-tiny final (KD+CutMix)",
+       "lat": 0.2019919976592064,
+       "acc": 74.97,
+       "n": 3
+      }
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2]",
+      "macs": 15.085912,
+      "acc": 63.1,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2]",
+      "macs": 30.449024,
+      "acc": 66.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 70.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "macs": 86.9,
+      "acc": 74.97,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "macs": 111.893248,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "macs": 250.819072,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 11 [G2]",
+     "resnettiny 11 [G2]",
+     "repnet 15 [G2]",
+     "resnettiny 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny final (KD+CutMix)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "macs": 86.9,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-tiny final (KD+CutMix)",
+       "macs": 86.9,
+       "acc": 74.97,
+       "n": 3
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "macs": 86.9,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": null
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn b5 16/1/2 [G2]",
+      "params": 14916,
+      "acc": 54.76,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/3/4 [G2]",
+      "params": 22940,
+      "acc": 59.85,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G2]",
+      "params": 25364,
+      "acc": 61.13,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2]",
+      "params": 38796,
+      "acc": 63.1,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G2]",
+      "params": 39972,
+      "acc": 64.02,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2]",
+      "params": 67028,
+      "acc": 66.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "params": 218948,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "params": 444900,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "params": 21484,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2]",
+       "params": 14916,
+       "acc": 54.76,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "params": 22756,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2]",
+       "params": 14916,
+       "acc": 54.76,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "params": 38710,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b6 16/1/2 [G2]",
+       "params": 25364,
+       "acc": 61.13,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "params": 41086,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G2]",
+       "params": 39972,
+       "acc": 64.02,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "params": 69490,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "params": 73870,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "params": 120520,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "params": 128260,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2]",
+       "params": 67028,
+       "acc": 66.56,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "params": 582014,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN 64/3/4 + jalur kami (K2)",
+       "params": 444900,
+       "acc": 77.48333333333333,
+       "n": 3
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "params": 582014,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": {
+       "name": "ECN 64/3/4 + jalur kami (K2)",
+       "params": 444900,
+       "acc": 77.48333333333333,
+       "n": 3
+      }
+     }
+    ]
+   }
+  },
+  "dengan_klaim_ECN": {
+   "latensi_ms": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "lat": 0.149,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "lat": 0.2019919976592064,
+      "acc": 74.97,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "lat": 0.39316000044345856,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 64/3/4 (klaim)",
+      "lat": 0.745,
+      "acc": 76.8,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "lat": 0.7453439980745316,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny final (KD+CutMix)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "lat": 0.046088000759482384,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "lat": 0.06813599728047848,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "lat": 0.07635200023651123,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "lat": 0.07680799998342991,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 15 [G2]",
+       "lat": 0.07635200023651123,
+       "acc": 61.39,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "lat": 0.0782880000770092,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "lat": 0.09771199896931648,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "repnet 20 [G2]",
+       "lat": 0.0782880000770092,
+       "acc": 65.19,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "lat": 0.10212799906730652,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "lat": 0.11768000200390816,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "resnettiny 20 [G2]",
+       "lat": 0.10212799906730652,
+       "acc": 65.44,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "lat": 0.2019919976592064,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "lat": 0.202,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-tiny final (KD+CutMix)",
+       "lat": 0.2019919976592064,
+       "acc": 74.97,
+       "n": 3
+      }
+     }
+    ]
+   },
+   "MAC_juta": {
+    "front": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2] (klaim)",
+      "macs": 15.085912,
+      "acc": 63.21,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "ours": true,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2] (klaim)",
+      "macs": 30.449024,
+      "acc": 67.61,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ResNet-20",
+      "macs": 40.6,
+      "acc": 68.45,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-32",
+      "macs": 68.9,
+      "acc": 70.27,
+      "ours": false,
+      "n": 3
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "macs": 86.9,
+      "acc": 74.97,
+      "ours": true,
+      "n": 3
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "macs": 111.893248,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN blok 6 64/3/4 (klaim)",
+      "macs": 250.8,
+      "acc": 76.8,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "macs": 250.819072,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [
+     "repnet 8 [G2]",
+     "resnettiny 8 [G2]",
+     "repnet 11 [G2]",
+     "resnettiny 11 [G2]",
+     "repnet 15 [G2]",
+     "resnettiny 15 [G2]",
+     "repnet 20 [G2]",
+     "resnettiny 20 [G2]",
+     "ResNet-tiny final (KD+CutMix)"
+    ],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "macs": 2.58368,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "macs": 3.23904,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "macs": 4.769072,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "macs": 6.008112,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "macs": 8.71512,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "macs": 11.01912,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "macs": 15.30656,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "macs": 19.40256,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": null
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "macs": 86.9,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ResNet-tiny final (KD+CutMix)",
+       "macs": 86.9,
+       "acc": 74.97,
+       "n": 3
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "macs": 86.9,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": null
+     }
+    ]
+   },
+   "parameter": {
+    "front": [
+     {
+      "name": "ecn b5 16/1/2 [G2] (klaim)",
+      "params": 14916,
+      "acc": 54.88,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/3/4 [G2] (klaim)",
+      "params": 22940,
+      "acc": 59.96,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/1/2 [G2] (klaim)",
+      "params": 25364,
+      "acc": 61.95,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 16/7/8 [G2] (klaim)",
+      "params": 38796,
+      "acc": 63.21,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/1/2 [G2] (klaim)",
+      "params": 39972,
+      "acc": 64.85,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b6 16/3/4 [G2] (klaim)",
+      "params": 41220,
+      "acc": 64.86,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ecn b5 32/3/4 [G2] (klaim)",
+      "params": 67028,
+      "acc": 67.61,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 219 rb + jalur kami (K3)",
+      "params": 218948,
+      "acc": 75.56,
+      "ours": false,
+      "n": 1
+     },
+     {
+      "name": "ECN 64/3/4 + jalur kami (K2)",
+      "params": 444900,
+      "acc": 77.48333333333333,
+      "ours": false,
+      "n": 3
+     }
+    ],
+    "ours_on_front": [],
+    "ours": [
+     {
+      "name": "repnet 8 [G2]",
+      "params": 21484,
+      "acc": 50.09,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2] (klaim)",
+       "params": 14916,
+       "acc": 54.88,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 8 [G2]",
+      "params": 22756,
+      "acc": 50.85,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 16/1/2 [G2] (klaim)",
+       "params": 14916,
+       "acc": 54.88,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 11 [G2]",
+      "params": 38710,
+      "acc": 56.61,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b6 16/1/2 [G2] (klaim)",
+       "params": 25364,
+       "acc": 61.95,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 11 [G2]",
+      "params": 41086,
+      "acc": 57.53,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/1/2 [G2] (klaim)",
+       "params": 39972,
+       "acc": 64.85,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 15 [G2]",
+      "params": 69490,
+      "acc": 61.39,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2] (klaim)",
+       "params": 67028,
+       "acc": 67.61,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 15 [G2]",
+      "params": 73870,
+      "acc": 62.14,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2] (klaim)",
+       "params": 67028,
+       "acc": 67.61,
+       "n": 1
+      }
+     },
+     {
+      "name": "repnet 20 [G2]",
+      "params": 120520,
+      "acc": 65.19,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2] (klaim)",
+       "params": 67028,
+       "acc": 67.61,
+       "n": 1
+      }
+     },
+     {
+      "name": "resnettiny 20 [G2]",
+      "params": 128260,
+      "acc": 65.44,
+      "n": 1,
+      "grup": "G2 1650-fp32",
+      "didominasi_oleh": {
+       "name": "ecn b5 32/3/4 [G2] (klaim)",
+       "params": 67028,
+       "acc": 67.61,
+       "n": 1
+      }
+     },
+     {
+      "name": "ResNet-tiny (R0)",
+      "params": 582014,
+      "acc": 71.54,
+      "n": 3,
+      "grup": "B 5060",
+      "didominasi_oleh": {
+       "name": "ECN 64/3/4 + jalur kami (K2)",
+       "params": 444900,
+       "acc": 77.48333333333333,
+       "n": 3
+      }
+     },
+     {
+      "name": "ResNet-tiny final (KD+CutMix)",
+      "params": 582014,
+      "acc": 74.97,
+      "n": 3,
+      "grup": "jalur akhir",
+      "didominasi_oleh": {
+       "name": "ECN 64/3/4 + jalur kami (K2)",
+       "params": 444900,
+       "acc": 77.48333333333333,
+       "n": 3
+      }
+     }
+    ]
+   }
+  },
+  "literatur_MAC": {
+   "MAC_15jt": {
+    "batas_macs": 15.0,
+    "terbaik_kami": {
+     "name": "resnettiny 15 [G2]",
+     "macs": 11.01912,
+     "acc": 62.14,
+     "n": 1
+    },
+    "terbaik_semua_terukur": {
+     "name": "ecn b5 16/7/8 [G2] (klaim)",
+     "macs": 15.085912,
+     "acc": 63.21,
+     "n": 1
+    },
+    "literatur": {
+     "name": "DeepTraverse-ringan (literatur, tak terverifikasi)",
+     "acc": 73.84
+    },
+    "selisih_literatur_vs_kami": 11.7
+   },
+   "MAC_30jt": {
+    "batas_macs": 30.0,
+    "terbaik_kami": {
+     "name": "resnettiny 20 [G2]",
+     "macs": 19.40256,
+     "acc": 65.44,
+     "n": 1
+    },
+    "terbaik_semua_terukur": {
+     "name": "ecn b5 32/3/4 [G2] (klaim)",
+     "macs": 30.449024,
+     "acc": 67.61,
+     "n": 1
+    },
+    "literatur": {
+     "name": "DeepTraverse-ringan (literatur, tak terverifikasi)",
+     "acc": 73.84
+    },
+    "selisih_literatur_vs_kami": 8.4
+   }
+  }
+ }
+}

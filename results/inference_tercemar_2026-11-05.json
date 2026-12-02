@@ -1,0 +1,712 @@
+{
+ "S3_mbv3small_w1.0_R0_cifar10_mbv3small_e30_s0": {
+  "run_id": "S3|mbv3small_w1.0|R0|cifar10|mbv3small|e30|s0",
+  "dataset": "cifar10",
+  "model": "mbv3small",
+  "tag": "mbv3small_w1.0|R0",
+  "stage": "S3",
+  "params_train": 1528106,
+  "params_deploy": 1522050,
+  "macs": 17507328.0,
+  "test_acc_train_fp32": 91.13999605178833,
+  "test_acc_deploy_fp32": 91.15999937057495,
+  "prediksi_sama_persen": 99.98,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 10.591360092163086,
+    "p95_ms": 37.10230255126953
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.3299039900302887,
+    "p95_ms": 0.8288959860801697
+   },
+   "fp32|CL|eager": {
+    "median_ms": 13.955408096313477,
+    "p95_ms": 37.96876907348633
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.3659199923276901,
+    "p95_ms": 1.0934079885482788
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 16.233872413635254,
+    "p95_ms": 31.819232940673828
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.3291040062904358,
+    "p95_ms": 0.857312023639679
+   },
+   "fp16|CL|eager": {
+    "median_ms": 12.78216028213501,
+    "p95_ms": 39.6827507019043
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.34671999514102936,
+    "p95_ms": 0.9556480050086975
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 13.431600093841553,
+    "p95_ms": 32.271263122558594
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.35182400047779083,
+    "p95_ms": 0.8587520122528076
+   },
+   "bf16|CL|eager": {
+    "median_ms": 12.177840232849121,
+    "p95_ms": 41.626625061035156
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.35334399342536926,
+    "p95_ms": 0.9390400052070618
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 23254.90152083341,
+    "fp16": 31189.266128335592
+   },
+   "peak_mem_mib_b1_fp32": 273.34521484375
+  }
+ },
+ "S3_repnet_R0_cifar10_repnet_e30_s0": {
+  "run_id": "S3|repnet|R0|cifar10|repnet|e30|s0",
+  "dataset": "cifar10",
+  "model": "repnet",
+  "tag": "repnet|R0",
+  "stage": "S3",
+  "params_train": 39060,
+  "params_deploy": 34660,
+  "macs": 4765112.0,
+  "test_acc_train_fp32": 83.85999798774719,
+  "test_acc_deploy_fp32": 83.8699996471405,
+  "prediksi_sama_persen": 99.97,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 1.039471983909607,
+    "p95_ms": 8.093759536743164
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.08209599927067757,
+    "p95_ms": 0.1064319983124733
+   },
+   "fp32|CL|eager": {
+    "median_ms": 0.8014400005340576,
+    "p95_ms": 6.4008002281188965
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.10619200021028519,
+    "p95_ms": 0.1329919993877411
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 1.4757120013237,
+    "p95_ms": 5.400735855102539
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.10480000078678131,
+    "p95_ms": 0.12707200646400452
+   },
+   "fp16|CL|eager": {
+    "median_ms": 1.907472014427185,
+    "p95_ms": 8.587679862976074
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.08620800077915192,
+    "p95_ms": 0.10076799988746643
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 1.260591983795166,
+    "p95_ms": 5.413919925689697
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.10463999956846237,
+    "p95_ms": 0.32287999987602234
+   },
+   "bf16|CL|eager": {
+    "median_ms": 1.6071999669075012,
+    "p95_ms": 9.150655746459961
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.08448000252246857,
+    "p95_ms": 0.09875199943780899
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 47009.18703323736,
+    "fp16": 224930.76693491504
+   },
+   "peak_mem_mib_b1_fp32": 309.24853515625
+  }
+ },
+ "S3_resnettiny_R0_cifar10_resnettiny_e30_s0": {
+  "run_id": "S3|resnettiny|R0|cifar10|resnettiny|e30|s0",
+  "dataset": "cifar10",
+  "model": "resnettiny",
+  "tag": "resnettiny|R0",
+  "stage": "S3",
+  "params_train": 37267,
+  "params_deploy": 37036,
+  "macs": 6004152.0,
+  "test_acc_train_fp32": 84.34999585151672,
+  "test_acc_deploy_fp32": 84.35999751091003,
+  "prediksi_sama_persen": 99.99,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 1.454912006855011,
+    "p95_ms": 5.973087787628174
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.10627199709415436,
+    "p95_ms": 0.32207998633384705
+   },
+   "fp32|CL|eager": {
+    "median_ms": 1.4702240228652954,
+    "p95_ms": 6.044191837310791
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.13091200590133667,
+    "p95_ms": 0.32896000146865845
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 2.01857590675354,
+    "p95_ms": 9.48476791381836
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.14510399848222733,
+    "p95_ms": 0.373088002204895
+   },
+   "fp16|CL|eager": {
+    "median_ms": 2.3494399785995483,
+    "p95_ms": 10.820416450500488
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.12694400548934937,
+    "p95_ms": 0.14508800208568573
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 1.9739199876785278,
+    "p95_ms": 9.31158447265625
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.13732799887657166,
+    "p95_ms": 0.15824000537395477
+   },
+   "bf16|CL|eager": {
+    "median_ms": 2.4770240783691406,
+    "p95_ms": 11.04691219329834
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.12535999715328217,
+    "p95_ms": 0.31753599643707275
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 41376.92128621915,
+    "fp16": 142535.16724447222
+   },
+   "peak_mem_mib_b1_fp32": 364.0205078125
+  }
+ },
+ "S3_thrifty_R0_cifar10_thrifty_e30_s0": {
+  "run_id": "S3|thrifty|R0|cifar10|thrifty|e30|s0",
+  "dataset": "cifar10",
+  "model": "thrifty",
+  "tag": "thrifty|R0",
+  "stage": "S3",
+  "params_train": 38884,
+  "params_deploy": 38822,
+  "macs": 189363500.0,
+  "test_acc_train_fp32": 86.08999848365784,
+  "test_acc_deploy_fp32": 86.08999848365784,
+  "prediksi_sama_persen": 100.0,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 6.95633602142334,
+    "p95_ms": 25.95699119567871
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.40142399072647095,
+    "p95_ms": 0.7938560247421265
+   },
+   "fp32|CL|eager": {
+    "median_ms": 9.137775897979736,
+    "p95_ms": 27.919456481933594
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.38144001364707947,
+    "p95_ms": 0.800383985042572
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 12.496432304382324,
+    "p95_ms": 35.2674560546875
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.44472000002861023,
+    "p95_ms": 0.9984639883041382
+   },
+   "fp16|CL|eager": {
+    "median_ms": 15.563215732574463,
+    "p95_ms": 31.155136108398438
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.36631999909877777,
+    "p95_ms": 2.5997118949890137
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 11.490335941314697,
+    "p95_ms": 34.358463287353516
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.42718400061130524,
+    "p95_ms": 0.9831039905548096
+   },
+   "bf16|CL|eager": {
+    "median_ms": 13.115888118743896,
+    "p95_ms": 40.41459274291992
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.3752800077199936,
+    "p95_ms": 1.3189120292663574
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 7146.238843463199,
+    "fp16": 11672.75670139288
+   },
+   "peak_mem_mib_b1_fp32": 418.90966796875
+  }
+ },
+ "S4_mbv3small_R0_cifar100_mbv3small_e30_s0": {
+  "run_id": "S4|mbv3small|R0|cifar100|mbv3small|e30|s0",
+  "dataset": "cifar100",
+  "model": "mbv3small",
+  "tag": "mbv3small|R0",
+  "stage": "S4",
+  "params_train": 554588,
+  "params_deploy": 551188,
+  "macs": 6338112.0,
+  "test_acc_train_fp32": 66.32999777793884,
+  "test_acc_deploy_fp32": 66.32999777793884,
+  "prediksi_sama_persen": 99.96000000000001,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 16.23151969909668,
+    "p95_ms": 31.045440673828125
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.3091520071029663,
+    "p95_ms": 1.121440052986145
+   },
+   "fp32|CL|eager": {
+    "median_ms": 9.828735828399658,
+    "p95_ms": 47.756126403808594
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.32816000282764435,
+    "p95_ms": 1.3403520584106445
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 9.81774377822876,
+    "p95_ms": 31.511871337890625
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.29465600848197937,
+    "p95_ms": 0.9583039879798889
+   },
+   "fp16|CL|eager": {
+    "median_ms": 14.636784076690674,
+    "p95_ms": 34.434974670410156
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.3192320019006729,
+    "p95_ms": 0.6307520270347595
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 12.108976364135742,
+    "p95_ms": 31.79033660888672
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.30694401264190674,
+    "p95_ms": 0.8071039915084839
+   },
+   "bf16|CL|eager": {
+    "median_ms": 16.094319820404053,
+    "p95_ms": 35.1426887512207
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.3135039955377579,
+    "p95_ms": 0.6328319907188416
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 21706.9822356589,
+    "fp16": 30076.149721571866
+   },
+   "peak_mem_mib_b1_fp32": 655.41064453125
+  }
+ },
+ "S4_mbv3small_w1.0_R0_cifar100_mbv3small_e30_s0": {
+  "run_id": "S4|mbv3small_w1.0|R0|cifar100|mbv3small|e30|s0",
+  "dataset": "cifar100",
+  "model": "mbv3small",
+  "tag": "mbv3small_w1.0|R0",
+  "stage": "S4",
+  "params_train": 1620356,
+  "params_deploy": 1614300,
+  "macs": 17599488.0,
+  "test_acc_train_fp32": 69.37999725341797,
+  "test_acc_deploy_fp32": 69.40000057220459,
+  "prediksi_sama_persen": 99.95,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 14.182271957397461,
+    "p95_ms": 33.49760055541992
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.3239839971065521,
+    "p95_ms": 0.818015992641449
+   },
+   "fp32|CL|eager": {
+    "median_ms": 14.101056098937988,
+    "p95_ms": 39.141056060791016
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.3481760025024414,
+    "p95_ms": 1.049504041671753
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 15.784895896911621,
+    "p95_ms": 31.904895782470703
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.31164801120758057,
+    "p95_ms": 1.1418559551239014
+   },
+   "fp16|CL|eager": {
+    "median_ms": 14.65342378616333,
+    "p95_ms": 32.897953033447266
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.3662880063056946,
+    "p95_ms": 0.7427840232849121
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 14.205904006958008,
+    "p95_ms": 29.840991973876953
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.328031986951828,
+    "p95_ms": 1.0096960067749023
+   },
+   "bf16|CL|eager": {
+    "median_ms": 16.159327507019043,
+    "p95_ms": 31.76950454711914
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.3586080074310303,
+    "p95_ms": 0.7125440239906311
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 24721.649353513872,
+    "fp16": 34995.85551397594
+   },
+   "peak_mem_mib_b1_fp32": 679.03564453125
+  }
+ },
+ "S4_repnet_R0_cifar100_repnet_e30_s0": {
+  "run_id": "S4|repnet|R0|cifar100|repnet|e30|s0",
+  "dataset": "cifar100",
+  "model": "repnet",
+  "tag": "repnet|R0",
+  "stage": "S4",
+  "params_train": 650350,
+  "params_deploy": 584920,
+  "macs": 75911760.0,
+  "test_acc_train_fp32": 68.6299979686737,
+  "test_acc_deploy_fp32": 68.63999962806702,
+  "prediksi_sama_persen": 99.97,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 2.0648000240325928,
+    "p95_ms": 8.52563190460205
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.18187200278043747,
+    "p95_ms": 0.1929280012845993
+   },
+   "fp32|CL|eager": {
+    "median_ms": 1.8405759930610657,
+    "p95_ms": 8.852352142333984
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.1685279980301857,
+    "p95_ms": 0.18083199858665466
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 1.7882879972457886,
+    "p95_ms": 7.900512218475342
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.2455039992928505,
+    "p95_ms": 0.6107519865036011
+   },
+   "fp16|CL|eager": {
+    "median_ms": 1.8817279934883118,
+    "p95_ms": 8.95462417602539
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.1167840026319027,
+    "p95_ms": 0.13283200562000275
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 1.7013119459152222,
+    "p95_ms": 8.582143783569336
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.2478720024228096,
+    "p95_ms": 0.5797759890556335
+   },
+   "bf16|CL|eager": {
+    "median_ms": 1.8853440284729004,
+    "p95_ms": 8.980064392089844
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.11468800157308578,
+    "p95_ms": 0.1289920061826706
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 18787.633714728847,
+    "fp16": 32236.941447390996
+   },
+   "peak_mem_mib_b1_fp32": 665.75439453125
+  }
+ },
+ "S4_resnettiny_R0_cifar100_resnettiny_e30_s0": {
+  "run_id": "S4|resnettiny|R0|cifar100|resnettiny|e30|s0",
+  "dataset": "cifar100",
+  "model": "resnettiny",
+  "tag": "resnettiny|R0",
+  "stage": "S4",
+  "params_train": 583029,
+  "params_deploy": 582014,
+  "macs": 86931792.0,
+  "test_acc_train_fp32": 69.90000009536743,
+  "test_acc_deploy_fp32": 69.90000009536743,
+  "prediksi_sama_persen": 99.97,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 4.506368160247803,
+    "p95_ms": 27.313440322875977
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.3423359990119934,
+    "p95_ms": 0.710207998752594
+   },
+   "fp32|CL|eager": {
+    "median_ms": 4.753536224365234,
+    "p95_ms": 18.956832885742188
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.3365280032157898,
+    "p95_ms": 0.6969280242919922
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 5.9255359172821045,
+    "p95_ms": 22.497695922851562
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.3983680009841919,
+    "p95_ms": 0.7702080011367798
+   },
+   "fp16|CL|eager": {
+    "median_ms": 6.060368061065674,
+    "p95_ms": 22.49273681640625
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.22139199823141098,
+    "p95_ms": 0.7054719924926758
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 7.590847969055176,
+    "p95_ms": 21.27667236328125
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.40556800365448,
+    "p95_ms": 0.742143988609314
+   },
+   "bf16|CL|eager": {
+    "median_ms": 4.958256006240845,
+    "p95_ms": 30.036352157592773
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.22918399423360825,
+    "p95_ms": 0.5677760243415833
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 12117.778640496203,
+    "fp16": 26995.789705835545
+   },
+   "peak_mem_mib_b1_fp32": 667.83349609375
+  }
+ },
+ "S6_resnettiny_R0_cifar100_resnettiny_e200_s0": {
+  "run_id": "S6|resnettiny|R0|cifar100|resnettiny|e200|s0",
+  "dataset": "cifar100",
+  "model": "resnettiny",
+  "tag": "resnettiny|R0",
+  "stage": "S6",
+  "params_train": 583029,
+  "params_deploy": 582014,
+  "macs": 86931792.0,
+  "test_acc_train_fp32": 71.7199981212616,
+  "test_acc_deploy_fp32": 71.70999646186829,
+  "prediksi_sama_persen": 99.98,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 5.710416078567505,
+    "p95_ms": 19.6494083404541
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.36003200709819794,
+    "p95_ms": 0.7195839881896973
+   },
+   "fp32|CL|eager": {
+    "median_ms": 4.794384002685547,
+    "p95_ms": 21.53104019165039
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.32784000039100647,
+    "p95_ms": 0.6643840074539185
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 4.938256025314331,
+    "p95_ms": 26.048608779907227
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.39771200716495514,
+    "p95_ms": 0.7891200184822083
+   },
+   "fp16|CL|eager": {
+    "median_ms": 7.125151872634888,
+    "p95_ms": 21.56051254272461
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.2255840003490448,
+    "p95_ms": 0.5242239832878113
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 5.45195198059082,
+    "p95_ms": 26.173503875732422
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.4113920032978058,
+    "p95_ms": 0.8447679877281189
+   },
+   "bf16|CL|eager": {
+    "median_ms": 5.183775901794434,
+    "p95_ms": 23.098432540893555
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.2316799983382225,
+    "p95_ms": 0.5663999915122986
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 13148.82295861362,
+    "fp16": 29536.588347462402
+   },
+   "peak_mem_mib_b1_fp32": 667.83349609375
+  }
+ },
+ "S6_thrifty_R0_cifar10_thrifty_e200_s0": {
+  "run_id": "S6|thrifty|R0|cifar10|thrifty|e200|s0",
+  "dataset": "cifar10",
+  "model": "thrifty",
+  "tag": "thrifty|R0",
+  "stage": "S6",
+  "params_train": 38884,
+  "params_deploy": 38822,
+  "macs": 189363500.0,
+  "test_acc_train_fp32": 88.80999684333801,
+  "test_acc_deploy_fp32": 88.7999951839447,
+  "prediksi_sama_persen": 99.99,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "vram_cap_gb": 4.0,
+  "torch": "2.11.0+cu128",
+  "bench": {
+   "fp32|NCHW|eager": {
+    "median_ms": 9.972608089447021,
+    "p95_ms": 23.230016708374023
+   },
+   "fp32|NCHW|graph": {
+    "median_ms": 0.4112800061702728,
+    "p95_ms": 0.8160319924354553
+   },
+   "fp32|CL|eager": {
+    "median_ms": 9.546144008636475,
+    "p95_ms": 27.991968154907227
+   },
+   "fp32|CL|graph": {
+    "median_ms": 0.37854400277137756,
+    "p95_ms": 0.7789440155029297
+   },
+   "fp16|NCHW|eager": {
+    "median_ms": 9.03001594543457,
+    "p95_ms": 40.33871841430664
+   },
+   "fp16|NCHW|graph": {
+    "median_ms": 0.4216479957103729,
+    "p95_ms": 1.3729599714279175
+   },
+   "fp16|CL|eager": {
+    "median_ms": 10.533791542053223,
+    "p95_ms": 33.781246185302734
+   },
+   "fp16|CL|graph": {
+    "median_ms": 0.35443198680877686,
+    "p95_ms": 1.2972160577774048
+   },
+   "bf16|NCHW|eager": {
+    "median_ms": 13.762335777282715,
+    "p95_ms": 31.606496810913086
+   },
+   "bf16|NCHW|graph": {
+    "median_ms": 0.43644799292087555,
+    "p95_ms": 1.0625280141830444
+   },
+   "bf16|CL|eager": {
+    "median_ms": 10.882528305053711,
+    "p95_ms": 36.940223693847656
+   },
+   "bf16|CL|graph": {
+    "median_ms": 0.3519680052995682,
+    "p95_ms": 2.3972480297088623
+   },
+   "throughput_img_per_s_b256_CL": {
+    "fp32": 6329.60193948851,
+    "fp16": 13722.951093803254
+   },
+   "peak_mem_mib_b1_fp32": 659.18994140625
+  }
+ }
+}
