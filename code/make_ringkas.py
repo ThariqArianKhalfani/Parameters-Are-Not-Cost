@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FULL = (ROOT / "docs" / "08_MANUSKRIP_JURNAL_EN.md").read_text(encoding="utf-8")
 MAIN = (ROOT / "docs" / "_ringkas_main_en.md").read_text(encoding="utf-8")
 OUT = ROOT / "docs" / "09_NASKAH_RINGKAS_EN.md"
-assert "draft v1.4" in FULL
+assert re.search(r"draft v1\.\d+", FULL), "manuscrito completo sem linha STATUS de versao"
 
 # ------------------------------------------------------------------ separar o manuscrito completo em secoes
 lines = FULL.split("\n")
@@ -89,6 +89,10 @@ for letter, name, keys in PLAN:
     for n, key in enumerate(keys, 1):
         body = strip_moved(sec[key])
         if key == "5":          # v2.4: limites da secao principal (movidos do corpo) ficam aqui, na numeracao do manuscrito completo
+            if "**Contributions.**" in body:          # v1.5 do manuscrito completo: a lista de contribuicoes (8 itens) abre a Secao 5; no condensado as contribuicoes (4) ficam na Secao 5 do corpo, entao aqui sai
+                a, b = body.index("**Contributions.**"), body.index("**Summary of the evidence.**")
+                assert a < b
+                body = body[:a] + body[b:]
             body = LIMS + chr(10) * 2 + body
         if key == "4.11":
             body = body.replace("(contribution 1; rule K4)", "(rule K4)").replace("(contribution 5; rules K1 and K2)", "(rules K1 and K2)")

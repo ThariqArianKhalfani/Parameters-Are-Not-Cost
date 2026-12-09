@@ -1,7 +1,7 @@
 # Study guide
 
 A step-by-step explanation of the study *Parameters Are Not Cost*, for a reader who knows what a neural network is but has not followed this work. No statistics background is assumed; every technical term is explained where it first appears and again in the [glossary](#8-glossary).
-The numbers here are the manuscript's numbers (condensed version v2.6). The manuscript is the authority; this guide only explains it.
+The numbers here are the manuscript's numbers (condensed version v2.7). The manuscript is the authority; this guide only explains it.
 
 **Contents:** [1. The question](#1-the-question) · [2. Background in five minutes](#2-background-in-five-minutes) · [3. What was compared](#3-what-was-compared) · [4. How the study was run](#4-how-the-study-was-run) · [5. Findings, one by one](#5-findings-one-by-one) · [6. How strong is the evidence](#6-how-strong-is-the-evidence) · [7. Limitations](#7-limitations) · [8. Glossary](#8-glossary) · [9. Questions a reader may ask](#9-questions-a-reader-may-ask) · [10. Where to find things](#10-where-to-find-things)
 
@@ -68,7 +68,7 @@ ECN has 16.5 times the activation volume of ResNet-tiny with only 3.0 times its 
 
 ## 5. Findings, one by one
 
-Section numbers refer to the condensed manuscript v2.6; the appendices contain the complete protocol and tables.
+Section numbers refer to the condensed manuscript v2.7; the appendices contain the complete protocol and tables.
 
 **Finding 1: parameters are not cost** (Section 4.1; Appendix B). Take pairs of ECN and dense networks whose accuracy differs by at most one point. The dense networks train 3.4 to 9.7 times faster and answer 4.6 to 6.1 times faster at batch 1, while having 2.15 times more parameters. Of 8 ECN configurations on CIFAR-10, 4 are beaten by a dense network on both accuracy and training time; on CIFAR-100, 7 of 9. The penalty belongs to ECN's design, not to efficient networks in general: ResNet-8 and MobileNetV3-small do not pay it. Where parameters are extremely scarce (about 10 000), ECN's recursion does buy accuracy (7.5 points more than ResNet-tiny) at 6.6 times the training time. *Status: pre-specified rules met.* See [Figure 1](../README.md#1-the-same-accuracy-costs-far-more-training-time-with-weight-sharing).
 
@@ -168,7 +168,7 @@ The manuscript lists every claim with its evidence and status in one table (Appe
 
 ## 10. Where to find things
 
-| Topic | Condensed manuscript (v2.6) | Full manuscript (v1.4) | Repository |
+| Topic | Condensed manuscript (v2.7) | Full manuscript (v1.5) | Repository |
 |---|---|---|---|
 | Question and contributions | Section 1 | Section 1 | — |
 | Related work | Section 2; Appendix A | Section 2 | `docs/` |
@@ -177,7 +177,7 @@ The manuscript lists every claim with its evidence and status in one table (Appe
 | PLS-Net (finding 3) | Section 4.3; Appendix D | Sections 4.10–4.21 | `code/models_extra.py` |
 | Twenty datasets and tests (findings 4 and 5) | Sections 4.4, 4.5; Appendix E | Sections 4.22–4.24 | `results/public/analisis_signifikan.json`, `code/analisis_signifikan.py`, `code/analyze_20.py` |
 | Recipe and Optuna (finding 6) | Section 4.6; Appendices C and E | Sections 4.6–4.9, 4.25 | `code/optuna_pls.py`, `results/runs_OPT*_w0.jsonl` |
-| Contributions | Section 5 | Section 1 | this guide, Section 5 |
+| Contributions | Section 5 | Section 5 | this guide, Section 5 |
 | Claims table and limits | Appendix E.6 (Table A44) | Section 5 | this guide, Sections 6 and 7 |
 | Decision log | — | — | [`PROJECT_LOG_id.md`](PROJECT_LOG_id.md) (Indonesian) |
 

@@ -3,9 +3,9 @@
 | File | What it is | Language |
 |---|---|---|
 | [`STUDY_GUIDE.md`](STUDY_GUIDE.md) | **Start here.** The study explained step by step, with a glossary, how to read each result, and what is and is not supported | English |
-| [`09_NASKAH_RINGKAS_EN.md`](09_NASKAH_RINGKAS_EN.md) | Source of the condensed manuscript v2.6 (main text plus Appendices A–E), as assembled by `code/make_ringkas.py` | English |
+| [`09_NASKAH_RINGKAS_EN.md`](09_NASKAH_RINGKAS_EN.md) | Source of the condensed manuscript v2.7 (main text plus Appendices A–E), as assembled by `code/make_ringkas.py` | English |
 | [`_ringkas_main_en.md`](_ringkas_main_en.md) | The hand-written main text of the condensed manuscript (the appendices are taken from the full manuscript) | English |
-| [`08_MANUSKRIP_JURNAL_EN.md`](08_MANUSKRIP_JURNAL_EN.md) | Source of the full manuscript v1.4 | English |
+| [`08_MANUSKRIP_JURNAL_EN.md`](08_MANUSKRIP_JURNAL_EN.md) | Source of the full manuscript v1.5 | English |
 | [`_tabelas_20_en.md`](_tabelas_20_en.md), [`_tabelas_sig_en.md`](_tabelas_sig_en.md) | Generated tables of the twenty-dataset benchmark and of the 72 paired tests | English |
 | [`PROJECT_LOG_id.md`](PROJECT_LOG_id.md) | The dated project log: protocols, decision rules, predictions and results, appended in order | Indonesian |
 | `figures_paper/` | Figures of the main text (PNG and PDF) | — |

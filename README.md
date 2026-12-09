@@ -3,7 +3,7 @@
 **Where to share weights in tiny convolutional networks, evaluated on twenty datasets.**
 
 Author: Thariq Arian Khalfani, Master's Program in Informatics Engineering, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia.
-Status: preprint, **not peer reviewed**. Manuscript **v2.6** (condensed: main text plus Appendices A–E) and **v1.4** (full), both in [`manuscripts/`](manuscripts/).
+Status: preprint, **not peer reviewed**. Manuscript **v2.7** (condensed: main text plus Appendices A–E) and **v1.5** (full), both in [`manuscripts/`](manuscripts/).
 
 This repository contains the manuscripts, the code, every training run, the analysis outputs and the figures of one study. It is organised so that a reader can follow the argument from the question to the evidence without running anything, and can re-run the statistics if they want to check them.
 
@@ -100,7 +100,7 @@ The manuscripts report these as results, not as footnotes.
 |---|---|---|
 | 5 minutes | this page: [Summary](#summary-in-plain-language), [Key results](#key-results), [Figures](#the-main-figures) | the question, the answer, the limits |
 | 30 minutes | [`docs/STUDY_GUIDE.md`](docs/STUDY_GUIDE.md) | the study step by step, a glossary, how to read each figure, what is solid and what is not |
-| 1–2 hours | [`manuscripts/Parameters-Are-Not-Cost_v2.6_condensed.pdf`](manuscripts/Parameters-Are-Not-Cost_v2.6_condensed.pdf) | the paper: the main text, then Appendices A–E with the complete protocol and results |
+| 1–2 hours | [`manuscripts/Parameters-Are-Not-Cost_v2.7_condensed.pdf`](manuscripts/Parameters-Are-Not-Cost_v2.7_condensed.pdf) | the paper: the main text, then Appendices A–E with the complete protocol and results |
 | to check a claim | [`REPRODUCING.md`](REPRODUCING.md) and [Check the numbers](#check-the-numbers) | which analyses re-run, and what they give |
 | to see how decisions were made | [`docs/PROJECT_LOG_id.md`](docs/PROJECT_LOG_id.md) | the dated project log (in Indonesian) |
 
@@ -108,7 +108,7 @@ The manuscripts report these as results, not as footnotes.
 
 ```
 README.md             this page
-manuscripts/          v2.6 condensed (.docx, .pdf) and v1.4 full (.docx, .pdf)
+manuscripts/          v2.7 condensed (.docx, .pdf) and v1.5 full (.docx, .pdf)
 docs/                 STUDY_GUIDE.md (start here for details), manuscript sources in Markdown, figures, PROJECT_LOG_id.md
 code/                 models, training, measurements, analyses, table and figure builders; code/README.md is an index
 results/              one record per training run (runs_*.jsonl), analysis outputs (public/*.json), latency and
@@ -156,6 +156,6 @@ Re-running the **training** needs an NVIDIA GPU, PyTorch (`requirements-train.tx
 
 Cite the preprint (see [`CITATION.cff`](CITATION.cff)); update this when a published version exists:
 
-> Khalfani, T. A. (2026). *Parameters Are Not Cost: Where to Share Weights in Tiny Convolutional Networks, Evaluated on Twenty Datasets.* Preprint, v2.6, not peer reviewed.
+> Khalfani, T. A. (2026). *Parameters Are Not Cost: Where to Share Weights in Tiny Convolutional Networks, Evaluated on Twenty Datasets.* Preprint, v2.7, not peer reviewed.
 
 **Code:** MIT License ([`LICENSE`](LICENSE)). **Manuscripts, documentation text and figures** (`manuscripts/`, `docs/`, `results/figures_pls/`) are copyright of the author, all rights reserved, until publication. The datasets are public and keep their own licences (`DATA.md`).
