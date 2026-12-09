@@ -1,7 +1,7 @@
 # Study guide
 
 A step-by-step explanation of the study *Parameters Are Not Cost*, for a reader who knows what a neural network is but has not followed this work. No statistics background is assumed; every technical term is explained where it first appears and again in the [glossary](#8-glossary).
-The numbers here are the manuscript's numbers (condensed version v2.1). The manuscript is the authority; this guide only explains it.
+The numbers here are the manuscript's numbers (condensed version v2.5). The manuscript is the authority; this guide only explains it.
 
 **Contents:** [1. The question](#1-the-question) · [2. Background in five minutes](#2-background-in-five-minutes) · [3. What was compared](#3-what-was-compared) · [4. How the study was run](#4-how-the-study-was-run) · [5. Findings, one by one](#5-findings-one-by-one) · [6. How strong is the evidence](#6-how-strong-is-the-evidence) · [7. Limitations](#7-limitations) · [8. Glossary](#8-glossary) · [9. Questions a reader may ask](#9-questions-a-reader-may-ask) · [10. Where to find things](#10-where-to-find-things)
 
@@ -68,7 +68,7 @@ ECN has 16.5 times the activation volume of ResNet-tiny with only 3.0 times its 
 
 ## 5. Findings, one by one
 
-Section numbers refer to the condensed manuscript v2.1; the appendices contain the complete protocol and tables.
+Section numbers refer to the condensed manuscript v2.5; the appendices contain the complete protocol and tables.
 
 **Finding 1: parameters are not cost** (Section 4.1; Appendix B). Take pairs of ECN and dense networks whose accuracy differs by at most one point. The dense networks train 3.4 to 9.7 times faster and answer 4.6 to 6.1 times faster at batch 1, while having 2.15 times more parameters. Of 8 ECN configurations on CIFAR-10, 4 are beaten by a dense network on both accuracy and training time; on CIFAR-100, 7 of 9. The penalty belongs to ECN's design, not to efficient networks in general: ResNet-8 and MobileNetV3-small do not pay it. Where parameters are extremely scarce (about 10 000), ECN's recursion does buy accuracy (7.5 points more than ResNet-tiny) at 6.6 times the training time. *Status: pre-specified rules met.* See [Figure 1](../README.md#1-the-same-accuracy-costs-far-more-training-time-with-weight-sharing).
 
@@ -84,25 +84,27 @@ Section numbers refer to the condensed manuscript v2.1; the appendices contain t
 
 ## 6. How strong is the evidence
 
-The manuscript ends its discussion with a claims table (reproduced from Section 5, Table 9 of the condensed version). **Seven claims are supported and six are not.**
+The manuscript lists every claim with its evidence and status in one table (Appendix E.6, Table A44 of the condensed version, copied below as built). **7 of its 15 claims are supported and 8 are not.**
 
 | Claim | Evidence | Status |
 |---|---|---|
-| Parameter count does not predict the cost of weight-shared designs | 3.4–9.7× training time and 4.6–6.1× GPU latency at equal accuracy | Supported (pre-specified rules) |
-| The penalty is design-specific | ResNet-8 and MobileNetV3-small do not pay it | Supported (descriptive) |
-| Step time follows activation volume, not MACs | R² 0.89 and 0.97 against 0.34 and 0.45 | Supported (exploratory) |
-| PLS-Net trains much faster than ECN | 24–34× per step; faster on 20 of 20 datasets | Supported (design post hoc) |
-| v2028 is more accurate than seven non-ECN baselines | +0.64 to +3.61 points; no loss in 140 comparisons | Supported (post hoc tests) |
-| v2002 is the cheapest to train and to hold in memory | lower than all eight baselines; 6 % over ResNet-8 in time | Supported (small margin over ResNet-8) |
-| The recipe helps networks of 219 k parameters and more | CIFAR-100, ECN and ResNet-tiny | Supported (one family per size) |
-| v2028 is more accurate than ECN | +0.27 points, p = 0.71; ECN best on 11 datasets, v2028 on 5 | **Not supported** |
-| v2028 is cheap to train | 2.29× the time of ResNet-8 | **Not supported** |
-| PLS-Net leads the rankings or dominates other networks | five axes yes, four axes no; dominates at most one model | **Not supported** |
-| PLS-Net is faster at inference | slower than ResNet-tiny, RepNet and ResNet-8 | **Not supported** |
-| A design inside the cost box of ResNet-8 beats it | none of 64 designs at 200 epochs | **Not supported** |
-| Automatic tuning improves v2028 | −0.16 points on new seeds | **Not supported** |
+| Parameter count does not predict the training time or latency of weight-shared designs | ECN needs 3.4 to 9.7 times the training time and 4.6 to 6.1 times the batch-1 GPU latency of dense CNNs at equal accuracy (Sections B.1 to B.4) | Supported (pre-specified; two GPUs) |
+| The penalty belongs to particular designs, not to efficient networks in general | ResNet-8 and MobileNetV3-small do not pay it (Sections B.1 to B.4) | Supported (descriptive) |
+| Training-step time follows activation volume rather than MACs | R² 0.89 and 0.97 against 0.34 and 0.45 (Section B.5) | Supported as exploratory; the relation is known for regular CNNs [6] |
+| Distillation with CutMix helps networks of 219 k parameters and more, not smaller ones | Sections C.1 and C.3 | Supported (one family per size) |
+| PLS-Net trains much faster than ECN at equal parameters | 24 to 34 times per step on CIFAR-10; faster on 20 of 20 datasets (ratio 0.072 for v2028, 0.030 for v2002; p < 0.0001; Sections D.1 and E.3) | Supported (design post hoc) |
+| v2028 is more accurate than the seven non-ECN rivals | Significant across datasets against each (+0.64 to +3.61 points; five of seven after Holm); 82 ahead, 58 tied, none behind in 140 pairs (Sections E.2 and E.3) | Supported (post hoc test; small effects against ResNet-tiny and RepNet) |
+| PLS-Net v2028 is the most accurate model on most datasets | ECN is the most accurate on 11 of twenty datasets, v2028 on five (Section E.2) | Not supported |
+| v2028 is more accurate than ECN | +0.27 points over twenty datasets, p = 0.71; ahead on 1, tied on 13, behind on 2 of 16 datasets; below ECN trained with the final recipe (Sections D.10, D.11 and E.2) | Not supported |
+| v2002 is the cheapest to train and to hold in memory | Significantly lower training time than all eight rivals and lower peak memory than all eight (six after Holm); the margin over ResNet-8 is 6 % in time (Section E.3) | Supported (small margin over ResNet-8) |
+| v2028 is cheap to train | Significantly slower than ResNet-8 (2.29 times) and MobileNetV3-small (1.23 times); about equal to ResNet-tiny and RepNet (Section E.3) | Not supported |
+| A PLS-Net design leads the five- and four-axis ranking | Margin +0.77 on five axes and −0.125 on four (twenty datasets; Sections E.1 and E.2) | Not supported (pre-specified rule failed) |
+| A PLS-Net design dominates other networks | No variant dominates more than one other model on seven axes (Section E.2); the accuracy and training-time front consists of three PLS-Net variants (Section E.3) | Not supported (the front is post hoc, two axes) |
+| PLS-Net is faster at inference | Slower than ResNet-tiny, RepNet and ResNet-8 (1.1 to 2.4 times on the GTX 1650); GPU rank 4 to 7 of 12 (Sections D.7 and E.3) | Not supported |
+| A design inside the cost box of ResNet-8 beats ResNet-8 | None of 64 designs at 200 epochs (Section D.12) | Not supported |
+| Automatic tuning improves PLS-Net v2028 beyond R0 | Optuna, 31 trials at 50 epochs; confirmation at 200 epochs on seeds 3 to 5: −0.16 points (95 % CI −0.60 to +0.29; Section E.4) | Not supported |
 
-(The table lists thirteen rows. "Supported" is a statement about the evidence that exists, with its stated limits; it is not a claim that the result would hold on any hardware, image size or dataset.)
+("Supported" is a statement about the evidence that exists, with its stated limits; it is not a claim that the result would hold on any hardware, image size or dataset. Section references in the table use the appendix numbering of the condensed manuscript.)
 
 **A fair one-sentence summary.** *Weight sharing at full resolution is expensive in training time and latency, whatever its parameter count says; sharing at the lowest resolution keeps most of the idea at a fraction of the cost, giving accuracy comparable to ECN's at about one fourteenth of the training time; but it is not a general winner, and ordinary small networks remain faster at inference and, in the case of ResNet-8, cheaper to train.*
 
@@ -166,7 +168,7 @@ The manuscript ends its discussion with a claims table (reproduced from Section 
 
 ## 10. Where to find things
 
-| Topic | Condensed manuscript (v2.1) | Full manuscript (v1.4) | Repository |
+| Topic | Condensed manuscript (v2.5) | Full manuscript (v1.4) | Repository |
 |---|---|---|---|
 | Question and contributions | Section 1 | Section 1 | — |
 | Related work | Section 2; Appendix A | Section 2 | `docs/` |
@@ -175,7 +177,8 @@ The manuscript ends its discussion with a claims table (reproduced from Section 
 | PLS-Net (finding 3) | Section 4.3; Appendix D | Sections 4.10–4.21 | `code/models_extra.py` |
 | Twenty datasets and tests (findings 4 and 5) | Sections 4.4, 4.5; Appendix E | Sections 4.22–4.24 | `results/public/analisis_signifikan.json`, `code/analisis_signifikan.py`, `code/analyze_20.py` |
 | Recipe and Optuna (finding 6) | Section 4.6; Appendices C and E | Sections 4.6–4.9, 4.25 | `code/optuna_pls.py`, `results/runs_OPT*_w0.jsonl` |
-| Claims and limits | Section 5 | Section 5 | this guide, Sections 6 and 7 |
+| Contributions | Section 5 | Section 1 | this guide, Section 5 |
+| Claims table and limits | Appendix E.6 (Table A44) | Section 5 | this guide, Sections 6 and 7 |
 | Decision log | — | — | [`PROJECT_LOG_id.md`](PROJECT_LOG_id.md) (Indonesian) |
 
 Appendices of the condensed manuscript: **A** protocol and related work in full; **B** cost and mechanism; **C** recipe, reproduction, Tiny-ImageNet and negative results; **D** PLS-Net; **E** twenty datasets, tests, Optuna, predictions and the full discussion.

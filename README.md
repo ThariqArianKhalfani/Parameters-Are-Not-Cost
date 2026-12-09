@@ -3,7 +3,7 @@
 **Where to share weights in tiny convolutional networks, evaluated on twenty datasets.**
 
 Author: Thariq Arian Khalfani, Master's Program in Informatics Engineering, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia.
-Status: preprint, **not peer reviewed**. Manuscript **v2.1** (condensed: 18-page main text plus appendices) and **v1.4** (full), both in [`manuscripts/`](manuscripts/).
+Status: preprint, **not peer reviewed**. Manuscript **v2.5** (condensed: main text plus Appendices A–E) and **v1.4** (full), both in [`manuscripts/`](manuscripts/).
 
 This repository contains the manuscripts, the code, every training run, the analysis outputs and the figures of one study. It is organised so that a reader can follow the argument from the question to the evidence without running anything, and can re-run the statistics if they want to check them.
 
@@ -92,7 +92,7 @@ The manuscripts report these as results, not as footnotes.
 - **Optuna tuning of v2028 did not improve it** on new seeds (−0.16 points, 95 % CI −0.60 to +0.29).
 - The final training recipe helps networks of about 219 000 parameters and more, and **lowers the accuracy of small ones**.
 - Of the 120 predictions scored in the later stages of the project, **54 were met**.
-- The manuscript's claims table lists 13 claims: **7 supported, 6 not supported**.
+- The manuscript's table of claims (Appendix E.6) lists 15 claims: **7 supported, 8 not supported**.
 
 ## How to read this repository
 
@@ -100,7 +100,7 @@ The manuscripts report these as results, not as footnotes.
 |---|---|---|
 | 5 minutes | this page: [Summary](#summary-in-plain-language), [Key results](#key-results), [Figures](#the-main-figures) | the question, the answer, the limits |
 | 30 minutes | [`docs/STUDY_GUIDE.md`](docs/STUDY_GUIDE.md) | the study step by step, a glossary, how to read each figure, what is solid and what is not |
-| 1–2 hours | [`manuscripts/Parameters-Are-Not-Cost_v2.1_condensed.pdf`](manuscripts/Parameters-Are-Not-Cost_v2.1_condensed.pdf) | the paper: 18 pages of main text, then Appendices A–E with the complete protocol and results |
+| 1–2 hours | [`manuscripts/Parameters-Are-Not-Cost_v2.5_condensed.pdf`](manuscripts/Parameters-Are-Not-Cost_v2.5_condensed.pdf) | the paper: the main text, then Appendices A–E with the complete protocol and results |
 | to check a claim | [`REPRODUCING.md`](REPRODUCING.md) and [Check the numbers](#check-the-numbers) | which analyses re-run, and what they give |
 | to see how decisions were made | [`docs/PROJECT_LOG_id.md`](docs/PROJECT_LOG_id.md) | the dated project log (in Indonesian) |
 
@@ -108,7 +108,7 @@ The manuscripts report these as results, not as footnotes.
 
 ```
 README.md             this page
-manuscripts/          v2.1 condensed (.docx, .pdf) and v1.4 full (.docx, .pdf)
+manuscripts/          v2.5 condensed (.docx, .pdf) and v1.4 full (.docx, .pdf)
 docs/                 STUDY_GUIDE.md (start here for details), manuscript sources in Markdown, figures, PROJECT_LOG_id.md
 code/                 models, training, measurements, analyses, table and figure builders; code/README.md is an index
 results/              one record per training run (runs_*.jsonl), analysis outputs (public/*.json), latency and
@@ -122,7 +122,7 @@ LOCAL_DATA_SHA256.txt SHA-256 of every file in the local-only bundle (see below)
 LICENSE, CITATION.cff, requirements*.txt
 ```
 
-**Local-only bundle.** The author's working folder also holds the data a full re-run needs, about 2.8 GB, which is **not** in this GitHub repository (see `.gitignore`): the twenty prepared datasets (`data/<name>_png.npz`, 2.0 GB), trained checkpoints and teacher weights (`results/ckpt/`, `results/teachers/`, 607 MB), per-sample predictions (`results/preds/`, 32 MB) and a few small state folders. `LOCAL_DATA_SHA256.txt` lists the SHA-256 of each of those files, so a re-prepared dataset can be compared with the one used here.
+**Local-only bundle.** The author's working folder also holds the data a full re-run needs, about 4.0 GB, which is **not** in this GitHub repository (see `.gitignore`): the prepared datasets (`data/<name>_png.npz`, 3.2 GB: the twenty datasets of the study plus the 64×64 array of the pilot), trained checkpoints and teacher weights (`results/ckpt/`, `results/teachers/`, 607 MB), per-sample predictions (`results/preds/`, 32 MB) and a few small state folders. `LOCAL_DATA_SHA256.txt` lists the SHA-256 of each of those files, so a re-prepared dataset can be compared with the one used here.
 
 ## Check the numbers
 
@@ -147,6 +147,7 @@ Re-running the **training** needs an NVIDIA GPU, PyTorch (`requirements-train.tx
 **The repository.**
 - Code comments and docstrings are mostly in Portuguese and Indonesian; the manuscripts are in English.
 - The protocol log (`docs/PROJECT_LOG_id.md`) is a file kept by the author, not a third-party registry. Its dates can be checked against file metadata and run records, but not independently, and the history of this repository starts when it was first committed.
+- **Exploratory work that is not in the manuscript:** stage `XS64A` trains PLS-Net and two dense networks on Tiny-ImageNet at its native 64×64 resolution (one seed, 50 epochs; see `DATA.md`, `results/runs_XS64A_w0.jsonl` and entries 30.165 and 30.166 of the project log). The protocol and five predictions were written before the data; three of the five were met. It is a pilot, not a claim.
 - The scripts that operated the two machines (launchers, monitors, remote synchronisation) are left out.
 - The PDFs were produced with Microsoft Word. The `.docx` can be rebuilt from the Markdown sources with `code/make_ringkas.py` and `code/report_progress/md2paper.js` (Node.js and the `docx` package).
 - **AI assistance** in the preparation of the manuscript and code is declared in the manuscripts (section "Declaration of generative AI and AI-assisted technologies").
@@ -155,6 +156,6 @@ Re-running the **training** needs an NVIDIA GPU, PyTorch (`requirements-train.tx
 
 Cite the preprint (see [`CITATION.cff`](CITATION.cff)); update this when a published version exists:
 
-> Khalfani, T. A. (2026). *Parameters Are Not Cost: Where to Share Weights in Tiny Convolutional Networks, Evaluated on Twenty Datasets.* Preprint, v2.1, not peer reviewed.
+> Khalfani, T. A. (2026). *Parameters Are Not Cost: Where to Share Weights in Tiny Convolutional Networks, Evaluated on Twenty Datasets.* Preprint, v2.5, not peer reviewed.
 
 **Code:** MIT License ([`LICENSE`](LICENSE)). **Manuscripts, documentation text and figures** (`manuscripts/`, `docs/`, `results/figures_pls/`) are copyright of the author, all rights reserved, until publication. The datasets are public and keep their own licences (`DATA.md`).

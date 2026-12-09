@@ -3,7 +3,7 @@
 This file says what you can re-run, what you get, and what you cannot re-run. There are two settings, and the answer differs:
 
 - **A clone from GitHub**: the code, per-run results and manuscripts, without the datasets, checkpoints, teacher weights and per-sample predictions.
-- **The author's full local folder**: the same files plus that 2.8 GB local-only bundle (listed in `README.md` and `LOCAL_DATA_SHA256.txt`).
+- **The author's full local folder**: the same files plus that 4.0 GB local-only bundle (listed in `README.md` and `LOCAL_DATA_SHA256.txt`).
 
 Both were checked on 2026-12-02 with `python code/verify_repo.py` (Windows, Python 3.11, NumPy 2.4.6, SciPy 1.17.1, Matplotlib 3.11.2).
 

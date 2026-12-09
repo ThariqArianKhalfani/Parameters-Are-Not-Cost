@@ -32,6 +32,8 @@ IN_CH = {"cifar10": 3, "cifar100": 3, "fmnist": 1, "tin32": 3, "mnist": 1, "kmni
 SIZE = {"cifar10": 32, "cifar100": 32, "fmnist": 28, "tin32": 32, "mnist": 28, "kmnist": 28, "svhn": 32, "eurosat": 32, "gtsrb": 32, "bloodmnist": 28, "retinamnist": 28, "dermamnist": 28, "organcmnist": 28, "organsmnist": 28, "octmnist": 28, "pathmnist": 28, "tissuemnist": 28, "imagenette": 32, "pets": 32, "stl10": 32}      # tin32 = Tiny-ImageNet 32x32 (README 30.2; prepare_tin32.py)
 # dataset tambahan (README 30.45): data/<nama>_png.npz dibuat oleh prepare_datasets.py (eurosat 64->32 px; gtsrb dipotong ROI lalu 32 px; bloodmnist 28 px RGB)
 NEW_NPZ = ("mnist", "kmnist", "svhn", "eurosat", "gtsrb", "bloodmnist", "retinamnist", "dermamnist", "organcmnist", "organsmnist", "octmnist", "pathmnist", "tissuemnist", "imagenette", "pets", "stl10")
+# XS64 (README 30.165): Tiny-ImageNet em resolucao NATIVA 64x64 ("tin64"; data/tin64_png.npz criado por prepare_tin64.py); mesma divisao de tin32 (10.000 de validacao, benih 2026); os registros antigos nao mudam
+N_VAL["tin64"], NUM_CLASSES["tin64"], IN_CH["tin64"], SIZE["tin64"] = 10000, 200, 3, 64
 
 
 def set_seed(seed: int) -> None:
@@ -46,9 +48,11 @@ def _raw(name: str):
     """Muat data mentah lewat torchvision dengan download=False: torchvision memeriksa md5 berkas CIFAR sebelum memuat."""
     if name == "tin32" and not (DATA / "tin32_png.npz").exists():
         raise FileNotFoundError("data/tin32_png.npz tidak ada; jalankan prepare_tin32.py")
+    if name == "tin64" and not (DATA / "tin64_png.npz").exists():
+        raise FileNotFoundError("data/tin64_png.npz tidak ada; jalankan prepare_tin64.py")
     if name in NEW_NPZ and not (DATA / f"{name}_png.npz").exists():
         raise FileNotFoundError(f"data/{name}_png.npz tidak ada; jalankan prepare_datasets.py")
-    if name in ("cifar10", "cifar100", "tin32") + NEW_NPZ and (DATA / f"{name}_png.npz").exists():
+    if name in ("cifar10", "cifar100", "tin32", "tin64") + NEW_NPZ and (DATA / f"{name}_png.npz").exists():
         z = np.load(DATA / f"{name}_png.npz")          # mirror fast.ai (PNG lossless); lihat prepare_data.py dan README 12.2
         return (torch.from_numpy(z["xtr"]).permute(0, 3, 1, 2).contiguous(), torch.from_numpy(z["ytr"]).long(),
                 torch.from_numpy(z["xte"]).permute(0, 3, 1, 2).contiguous(), torch.from_numpy(z["yte"]).long())

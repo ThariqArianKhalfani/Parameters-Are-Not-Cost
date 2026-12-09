@@ -43,8 +43,8 @@ def table_block(n):
     return lines[a], "\n".join(lines[b:c])
 
 
-MOVED_T = {"1", "2", "3", "4", "18", "38", "45", "46"}
-MOVED_F = {"1", "3", "6", "9", "10", "14", "15", "16"}
+MOVED_T = {"1", "2", "3", "4", "18", "38", "46"}            # v2.3: a tabela 45 (ranking de cinco eixos) fica no apendice
+MOVED_F = {"1", "3", "6", "10", "14", "15", "16"}            # v2.3: a figura 9 (tamanhos de modelo) fica no apendice
 
 
 def strip_moved(body):
@@ -68,6 +68,8 @@ def strip_moved(body):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip("\n")
 
 
+LIMS = "**The limits of the main-text findings, in one place.** ECN is the most accurate network on more datasets than PLS-Net (11 against five for v2028, and at every model size tested; Sections 4.17, 4.18 and 4.23), and the mean advantage of v2028 over ECN is small, depends on two datasets (RetinaMNIST and Oxford-IIIT Pets; without them it is −0.17 points) and is not statistically significant (+0.27 points, p = 0.71; Section 4.24); at about 10 k parameters ECN is 7.5 points more accurate than ResNet-tiny (Sections 4.1 to 4.8). PLS-Net is not faster than dense networks at inference, v2028 needs 2.29 times the training time of ResNet-8 (v2006 1.80 times; these are the two losses that survive Holm's correction), and most of the speed advantage over dense networks comes from channel alignment and needs a GPU with tensor cores (on the GTX 1650 it disappears, ratio 1.00, while v1 remains 11.7 times faster than ECN and 1.57 points less accurate; Sections 4.12 and 4.20). v2002 is less accurate than ECN (−0.69 points, p = 0.014). Two rules fixed in advance failed: a PLS-Net design leads the mean rank on five axes (v2002: 3.23 against 4.00 for ResNet-8, margin 0.77; Table 45) but not on four axes without memory (margin −0.125), and no variant dominates more than one other network on seven axes (Section 4.23). The final recipe lowers the accuracy of small networks (5 k to 128 k parameters on CIFAR, and on Tiny-ImageNet) and remains below ECN trained with the same recipe (one seed), and automatic tuning with Optuna did not improve v2028 on new seeds (−0.16 points, 95 % CI −0.60 to 0.29; Sections 4.6 to 4.8, 4.19 and 4.25). PLS-Net was designed after the first results and is exploratory; images are 28×28 or 32×32, and there is no ImageNet-scale or edge-device test; cost was measured on two consumer GPUs and two CPUs; ECN is our reconstruction; most cells have three seeds (one for ECN on four datasets) and only the training seed varies, so the intervals understate the total variance [54]; the tests across datasets are post hoc; and baselines share one recipe and were not tuned individually. Of the 120 predictions scored in the later stages of the project, 54 were met (Section 4.26). The table of claims below lists every claim with its evidence and status, including those that are not supported."
+
 PLAN = [("A", "Extended protocol and related work", ["3.1", "3.2", "3.3", "3.4", "3.5", "2"]),
         ("B", "Cost of tiny networks and its mechanism", ["4.1", "4.2", "4.3", "4.4", "4.5"]),
         ("C", "Training recipe, reproduction, replication and negative results", ["4.6", "4.7", "4.8", "4.9"]),
@@ -86,6 +88,8 @@ for letter, name, keys in PLAN:
         app.append("The appendices contain the complete protocol, all results and all tables and figures of the study; the main text summarises them. Numbers of sections, tables and figures with a letter refer to the appendices.")
     for n, key in enumerate(keys, 1):
         body = strip_moved(sec[key])
+        if key == "5":          # v2.4: limites da secao principal (movidos do corpo) ficam aqui, na numeracao do manuscrito completo
+            body = LIMS + chr(10) * 2 + body
         if key == "4.11":
             body = body.replace("(contribution 1; rule K4)", "(rule K4)").replace("(contribution 5; rules K1 and K2)", "(rules K1 and K2)")
         app.append(f"### {letter}.{n}. {TITLES.get(key, title[key])}\n\n{body}")
@@ -93,9 +97,9 @@ APP = "\n\n".join(app)
 assert "contribution " not in APP.replace("contributions", ""), re.findall(r".{60}contribution \d.{30}", APP)
 
 # ------------------------------------------------------------------ numeracao de tabelas, figuras e secoes
-TMAIN = {"1": "1", "2": "2", "3": "2", "4": "3", "18": "4", "46": "5", "SEL": "6", "45": "7", "38": "8", "CL": "9"}
-FMAIN = {"AR": "1", "1": "2", "3": "3", "6": "4", "9": "5", "15": "6", "14": "7", "16": "8", "10": "9"}
-NT_MAIN, NF_MAIN = 9, 9
+TMAIN = {"1": "1", "2": "2", "3": "2", "4": "3", "18": "4", "46": "5", "SEL": "6", "38": "7"}
+FMAIN = {"AR": "1", "1": "2", "3": "3", "6": "4", "15": "5", "14": "6", "16": "7", "10": "8"}
+NT_MAIN, NF_MAIN = 7, 8
 tmap, fmap = dict(TMAIN), dict(FMAIN)
 for n, m in enumerate([x for x in re.findall(r"^Table (\d+)\. ", APP, flags=re.M)], 1):
     assert m not in tmap, m
@@ -166,6 +170,32 @@ def param_txt():
             f"ECN is more accurate than PLS-Net at every size, by {f1(gap_ecn['5 k'])}, {f1(gap_ecn['10 k'])}, {f1(gap_ecn['15 k'])} and {f1(gap_ecn['117 k'])} points, and PLS-Net has higher inference latency than the dense networks, so its niche is cheap training at a given accuracy and not the highest accuracy or the fastest inference.")
 
 
+def param_short():
+    """v2.3: so a parte favoravel da frase sobre tamanhos (a figura e o resto ficam no apendice D.9), calculada do MESMO CSV e com as mesmas verificacoes de param_txt()."""
+    import csv
+    rows = list(csv.reader(open(ROOT / "results" / "figures_pls" / "en" / "fig1_parametros_5sumbu.csv", encoding="utf-8")))[1:]
+    D = {}
+    for ser, key, par, val in rows:
+        D.setdefault((ser, key), []).append((int(float(par)), float(val)))
+
+    def at(ser, key, lo, hi):
+        v = [x for p_, x in D[(ser, key)] if lo <= p_ < hi]
+        assert v, (ser, key, lo, hi)
+        return v
+    cls = [("5 k", 0, 6500), ("10 k", 9000, 12000), ("15 k", 12000, 20000), ("117 k", 100000, 200000)]
+    dense = lambda lo, hi: at("rt", "acc", lo, hi) + at("rp", "acc", lo, hi)
+    gaps = {c: (at("pls", "acc", lo, hi)[0] - max(dense(lo, hi)), at("pls", "acc", lo, hi)[0] - min(dense(lo, hi))) for c, lo, hi in cls}
+    assert all(gaps[c][0] > 0 for c in ("10 k", "15 k", "117 k")), gaps                    # mais acurado que os dois densos nesses tres tamanhos
+    tr = [at("ecn", "min", lo, hi)[0] / at("pls", "min", lo, hi)[0] for _, lo, hi in cls]
+    pls_t, dense_t = [at("pls", "min", lo, hi)[0] for _, lo, hi in cls], [max(at("rt", "min", lo, hi) + at("rp", "min", lo, hi)) for _, lo, hi in cls]
+    assert all(a <= 1.3 * b for a, b in zip(pls_t, dense_t)), (pls_t, dense_t)             # "about their training time"
+    f1 = lambda x: f"{x:.1f}"
+    lo_g = min(gaps[c][0] for c in ("10 k", "15 k", "117 k"))
+    hi_g = max(gaps[c][1] for c in ("10 k", "15 k", "117 k"))
+    return (f"At 10 k, 15 k and 117 k parameters the best PLS-Net variant is {f1(lo_g)} to {f1(hi_g)} points more accurate than ResNet-tiny and RepNet (means of three seeds) at about their training time, "
+            f"and at the four sizes tested its training time is {f1(min(tr))} to {f1(max(tr))} times shorter than that of ECN (indicative at 5 k to 15 k; Appendices {{{{S:4.17}}}} and {{{{S:4.18}}}}).")
+
+
 def sel_table():
     """Tabela por dataset com 6 modelos, montada das Tabelas 42 e 43 do manuscrito completo (celulas copiadas, sem redigitar)."""
     def parse(n):
@@ -182,10 +212,11 @@ def sel_table():
 
 m_txt = m_txt.replace("{{ROWS:SEL}}", fix_sec(sel_table()))
 m_txt = m_txt.replace("{{PARAM_TXT}}", param_txt())
-for n in ("38", "45"):
+m_txt = m_txt.replace("{{PARAM_SHORT}}", param_short())
+for n in ("38",):
     capn, rowsn = table_block(n)
     m_txt = m_txt.replace("{{TAB:%s}}" % n, fix_sec(capn.replace(f"Table {n}.", "Table {{T:%s}}." % n, 1)) + chr(10) * 2 + fix_sec(rowsn))
-for n in ("14", "10", "9"):
+for n in ("14", "10"):
     fl = [ln for ln in lines if ln.startswith(f"![Fig. {n}.")]
     assert len(fl) == 1, n
     m_txt = m_txt.replace("{{FIG:%s}}" % n, fix_sec(fl[0].replace(f"![Fig. {n}.", "![Fig. {{F:%s}}." % n, 1)))

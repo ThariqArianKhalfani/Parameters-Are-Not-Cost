@@ -260,13 +260,16 @@ class PLSNet(nn.Module):
         from models import BasicBlock, RepBlock
 
         c1, c2, c3 = c
+        stem_stride = 1
         if stem == "s1":
             self.unshuffle, st_in, s3 = None, in_ch, 2
         elif stem == "s2d":
             self.unshuffle, st_in, s3 = nn.PixelUnshuffle(2), in_ch * 4, 1
+        elif stem == "s2c":      # XS64 (README 30.165): entradas 64x64; conv 3x3 de passo 2 no stem, depois identico a "s1" em 32x32 (mesmos parametros; o bloco compartilhado fica em 8x8)
+            self.unshuffle, st_in, s3, stem_stride = None, in_ch, 2, 2
         else:
             raise ValueError(stem)
-        self.stem = nn.Sequential(nn.Conv2d(st_in, c1, 3, 1, 1, bias=False), nn.BatchNorm2d(c1), nn.ReLU(inplace=True))
+        self.stem = nn.Sequential(nn.Conv2d(st_in, c1, 3, stem_stride, 1, bias=False), nn.BatchNorm2d(c1), nn.ReLU(inplace=True))
         # share1 > 0 (ablasi de posicao XP, README 30.48): o bloco do estagio 1 (32x32) vira um bloco compartilhado repetido share1 vezes (BN por iteracao); share1 = 0 mantem o comportamento anterior
         self.stage1 = _SharedRes(c1, share1, "basic") if share1 > 0 else nn.Sequential(*[BasicBlock(c1, c1, 1) for _ in range(n1)])
         self.stage2 = BasicBlock(c1, c2, 2)
@@ -552,6 +555,9 @@ PLS_VARIANTS = {
     2423: dict(c=(12, 40, 56), stem="s2d", share=3, n1=0, kind="sfast"),     # XL caixa ResNet-8 rapida: 69,862 par., 8.3 M MAC
     2424: dict(c=(20, 48, 48), stem="s2d", share=3, n1=0, kind="sfast"),     # XL caixa ResNet-8 rapida: 74,862 par., 7.8 M MAC
     # XA (README 30.124): profundidade variavel ("anytime"): 2501 = v2028 com largura final 76 e 6 iteracoes, treino com k ~ U{1..6} por lote; 2502 = MESMO desenho com 6 iteracoes FIXAS (controle); 2503 = Lite (v2309: ir e1, 24/32/96) com 6 iteracoes, anytime
+    # XS64 (README 30.165): as mesmas redes v2028 e v2002 para entradas de 64x64 com stem de passo 2 (bloco compartilhado em 8x8); mesmos parametros de 2028 e 2002
+    3028: dict(c=(16, 40, 80), stem="s2c", share=3, n1=1, kind="ir", ir_e=4),
+    3002: dict(c=(16, 32, 64), stem="s2c", share=3, n1=0, kind="basic"),
     2501: dict(c=(16, 40, 76), stem="s1", share=6, n1=1, kind="ir", ir_e=4, anytime=True),     # XA: 111,366 par.
     2502: dict(c=(16, 40, 76), stem="s1", share=6, n1=1, kind="ir", ir_e=4),     # XA controle: 6 iteracoes fixas, 111,366 par.
     2503: dict(c=(24, 32, 96), stem="s1", share=6, n1=0, kind="ir", ir_e=1, anytime=True),     # XA Lite: 69,130 par.

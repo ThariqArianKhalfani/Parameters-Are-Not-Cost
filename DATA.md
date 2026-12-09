@@ -1,7 +1,7 @@
 # Data
 
 No dataset is committed to git. All twenty are public; this file says where each one comes from and how the code expects it.
-The author's local folder holds the twenty prepared arrays (`data/<name>_png.npz`, 2.0 GB) and `LOCAL_DATA_SHA256.txt` (in git) lists their SHA-256, so you can check
+The author's local folder holds the prepared arrays (`data/<name>_png.npz`, 2.0 GB for the twenty datasets and 1.2 GB for the 64×64 pilot array) and `LOCAL_DATA_SHA256.txt` (in git) lists their SHA-256, so you can check
 that the arrays you prepare are the same. Identical hashes are not guaranteed if a source file changed after November 2026, or if a library resizes images differently.
 Counts below are read from the data files used in the runs (Table 1 of the full manuscript).
 
@@ -52,6 +52,10 @@ Counts below are read from the data files used in the runs (Table 1 of the full 
 - Pets, STL-10, Imagenette: 10 % of the official training pool held out for validation; Pets and Imagenette centre-cropped to a square, all three resized to 32×32 with a Lanczos filter.
 - EuroSAT: no official split, stratified 80/20 with seed 2026; 64×64 reduced by 2×2 averaging. GTSRB: cropped to the annotated sign region, then 32×32.
 - Normalisation uses training images only. Augmentation: random crop (reflection padding 4) and, where flip is "yes", a horizontal flip.
+
+## One extra dataset (exploratory pilot, not one of the twenty)
+
+`tin64` is Tiny-ImageNet at its native 64×64 resolution: the same 100,000 training images, the same labels and order and the same test set as `tin32`, without the 2×2 reduction. It is prepared by `code/prepare_tin64.py` from the same `tiny-imagenet-200.zip` and is used only by stage `XS64A`. The SHA-256 of its contents (xtr, ytr, xte, yte) is `ce0cd1ef20a488b76a47db9d10865264e5eeffd27723082ea6dced07057029f3`.
 
 ## Expected layout
 

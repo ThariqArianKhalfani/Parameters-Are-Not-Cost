@@ -976,7 +976,7 @@ Q_STAGES["XN5"] = stage_XN5
 # Resep R0 PERSIS seperti XT (PROTO_B + Q_RECIPE: SGD Nesterov lr 0,4, wd 5e-4, batch 256, pemanasan 15 % + kosinus, bf16, channels_last, CUDA graph, bobot epoch terakhir, RTX 5060 kosong), tanpa penyetelan per dataset.
 XW_DATASETS = ("bloodmnist", "eurosat", "gtsrb", "mnist", "kmnist", "fmnist", "cifar100", "svhn")      # kecil dulu: dataset lengkap lebih awal; CIFAR-10 = XT dan XN; Tiny-ImageNet = XD
 XW_NOFLIP = ("mnist", "kmnist", "svhn", "gtsrb", "organsmnist", "organcmnist")      # flip horizontal mengubah makna angka, huruf dan rambu: aug "crop" (hanya crop acak, padding refleksi 4)
-XW_CAP = {"cifar100": Q1_C100_CAP, "tin32": 133272}                    # CIFAR-100: anggaran yang sama dengan ablasi XA (129.060); selain itu 117.450
+XW_CAP = {"cifar100": Q1_C100_CAP, "tin32": 133272, "tin64": 133272}                    # CIFAR-100: anggaran yang sama dengan ablasi XA (129.060); selain itu 117.450; tin64 = mesmo orcamento de tin32 (200 classes)
 XW_CORE = (("resnettiny", "resnettiny", None, (1, 1, 1)), ("repnet", "repnet", None, None), ("pls1", "pls", 1, None), ("pls12", "pls", 12, None),
            ("resnet8", "cifarresnet", 8, None), ("mbv3small", "mbv3small", 0.2, None))
 XW_DWISE = (("mbv2", "mbv2", None, None), ("shufflenetv2", "shufflenetv2", None, None), ("ghostnet", "ghostnet", None, None))
@@ -1032,6 +1032,21 @@ Q_STAGES["XW1"] = stage_XW1
 Q_STAGES["XW1E"] = stage_XW1E
 Q_STAGES["XW2"] = stage_XW2
 Q_STAGES["XW3"] = stage_XW3
+
+
+# ------------------------------------------------------------------------------------------------ XS64 (README 30.165; DIKUNCI SEBELUM os dados): Tiny-ImageNet em 64x64 nativo, exploratorio
+# Braco A: o mesmo codigo, entrada 64x64 (bloco compartilhado em 16x16). Braco B: stem de passo 2 (bloco compartilhado em 8x8, volume de ativacao de 32x32). Densas como em 32x32 (ResNet-tiny e ResNet-8), sem stem de passo 2.
+# Resep R0 persis seperti XW (PROTO_B + Q_RECIPE, 50 epoch), orcamento 133.272 par. (200 classes), seed 0 (fase 1, 1 seed), aug cropflip.
+XS64_ARMS = (("pls2028A", "pls", 2028, None), ("pls2002A", "pls", 2002, None), ("pls2028B", "pls", 3028, None), ("pls2002B", "pls", 3002, None),
+             ("resnettiny", "resnettiny", None, (1, 1, 1)), ("resnet8", "cifarresnet", 8, None))
+
+
+def stage_XS64A(a, st):
+    """XS64A (README 30.165): fase 1, 6 redes x seed 0 x 50 epocas em tin64, resep R0; exploratorio, sem selecao pelo teste."""
+    return [xw_cfg("XS64A", "tin64", tag, model, size, blocks, 0, 50) for tag, model, size, blocks in XS64_ARMS]
+
+
+Q_STAGES["XS64A"] = stage_XS64A
 
 
 # ------------------------------------------------------------------------------------------------ Programa de penguatan (README 30.48; dikunci SEBELUM data): XW4, XP, XC, XS, XK, XQ
