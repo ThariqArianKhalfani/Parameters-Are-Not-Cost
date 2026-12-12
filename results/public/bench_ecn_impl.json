@@ -1,0 +1,185 @@
+{
+ "inicio": "2026-12-09 20:29:13",
+ "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+ "gpu_antes": "45, 180 MHz, 405 MHz, 0 %, 5 MiB",
+ "largura_banda_gbs": 263.52716898691614,
+ "batch": 256,
+ "res": 32,
+ "passos_por_repeticao": 200,
+ "repeticoes": 5,
+ "modelos": {
+  "ECN b5 32/7/8": {
+   "volume_ativacao_elem_por_imagem": 5451038.5,
+   "operacoes_maju": 427,
+   "bytes_minimos_por_etapa": 5581863424.0,
+   "tempo_limite_roofline_ms": 21.181358436242046,
+   "variantes": {
+    "eager_cl": {
+     "ms_step": 147.937880859375,
+     "reps": [
+      148.899462890625,
+      149.4172265625,
+      145.600556640625,
+      147.937880859375,
+      146.566298828125
+     ],
+     "min": 145.600556640625,
+     "max": 149.4172265625,
+     "fracao_roofline": 0.14317738170371905
+    },
+    "graph_cl": {
+     "ms_step": 142.92046875,
+     "reps": [
+      144.003583984375,
+      142.84275390625,
+      142.784091796875,
+      146.18115234375,
+      142.92046875
+     ],
+     "min": 142.784091796875,
+     "max": 146.18115234375,
+     "fracao_roofline": 0.1482038130821765
+    },
+    "graph_nchw": {
+     "ms_step": 161.232880859375,
+     "reps": [
+      161.232880859375,
+      160.13439453125,
+      160.875078125,
+      164.33685546875,
+      161.8143359375
+     ],
+     "min": 160.13439453125,
+     "max": 164.33685546875,
+     "fracao_roofline": 0.13137120867247992
+    },
+    "compile_cl": {
+     "erro": "TritonMissing: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at: https://github.com/triton-lang/triton\n\nSet TORCH"
+    }
+   }
+  },
+  "ResNet-tiny": {
+   "volume_ativacao_elem_por_imagem": 326377.5,
+   "operacoes_maju": 48,
+   "bytes_minimos_por_etapa": 334210560.0,
+   "tempo_limite_roofline_ms": 1.2682205075279855,
+   "variantes": {
+    "eager_cl": {
+     "ms_step": 12.063951416015625,
+     "reps": [
+      12.147554931640625,
+      12.031568603515625,
+      12.726092529296874,
+      12.063951416015625,
+      11.8182958984375
+     ],
+     "min": 11.8182958984375,
+     "max": 12.726092529296874,
+     "fracao_roofline": 0.1051248022968947
+    },
+    "graph_cl": {
+     "ms_step": 10.85191650390625,
+     "reps": [
+      10.818272705078124,
+      10.81714111328125,
+      11.06438232421875,
+      11.012252197265624,
+      10.85191650390625
+     ],
+     "min": 10.81714111328125,
+     "max": 11.06438232421875,
+     "fracao_roofline": 0.11686603993603135
+    },
+    "graph_nchw": {
+     "ms_step": 9.983515625,
+     "reps": [
+      10.009395751953125,
+      9.9865234375,
+      9.855170288085937,
+      9.7623681640625,
+      9.983515625
+     ],
+     "min": 9.7623681640625,
+     "max": 10.009395751953125,
+     "fracao_roofline": 0.12703145416552453
+    },
+    "compile_cl": {
+     "erro": "TritonMissing: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at: https://github.com/triton-lang/triton\n\nSet TORCH"
+    }
+   }
+  },
+  "PLS-Net v2028": {
+   "volume_ativacao_elem_por_imagem": 703946.0,
+   "operacoes_maju": 86,
+   "bytes_minimos_por_etapa": 720840704.0,
+   "tempo_limite_roofline_ms": 2.7353563079326713,
+   "variantes": {
+    "eager_cl": {
+     "ms_step": 10.88261474609375,
+     "reps": [
+      9.703622436523437,
+      11.805675048828125,
+      10.88261474609375,
+      11.17244140625,
+      9.663778076171875
+     ],
+     "min": 9.663778076171875,
+     "max": 11.805675048828125,
+     "fracao_roofline": 0.2513510191945838
+    },
+    "graph_cl": {
+     "ms_step": 8.924568481445313,
+     "reps": [
+      9.40513916015625,
+      9.623529052734375,
+      8.812324829101563,
+      8.777684326171874,
+      8.924568481445313
+     ],
+     "min": 8.777684326171874,
+     "max": 9.623529052734375,
+     "fracao_roofline": 0.3064973184551873
+    },
+    "graph_nchw": {
+     "ms_step": 16.3379736328125,
+     "reps": [
+      16.96509765625,
+      16.3379736328125,
+      16.172554931640626,
+      16.28537353515625,
+      17.347685546875
+     ],
+     "min": 16.172554931640626,
+     "max": 17.347685546875,
+     "fracao_roofline": 0.16742322942908272
+    },
+    "compile_cl": {
+     "erro": "TritonMissing: Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at: https://github.com/triton-lang/triton\n\nSet TORCH"
+    }
+   }
+  }
+ },
+ "razao_ecn_sobre_resnettiny": {
+  "eager_cl": {
+   "razao_mediana": 12.262804760882785,
+   "limite_inferior": 11.441104667865364
+  },
+  "graph_cl": {
+   "razao_mediana": 13.170067121190476,
+   "limite_inferior": 12.904840741478708
+  },
+  "graph_nchw": {
+   "razao_mediana": 16.149910203538646,
+   "limite_inferior": 15.998407746042323
+  }
+ },
+ "melhor_variante_ecn": "graph_cl",
+ "decisao_K1": {
+  "variante": "graph_cl",
+  "razao_mediana": 13.170067121190476,
+  "limite_inferior": 12.904840741478708,
+  "mantem_penalidade": true
+ },
+ "gpu_depois": "54, 180 MHz, 9001 MHz, 0 %, 434 MiB",
+ "fim": "2026-12-09 20:40:14"
+}

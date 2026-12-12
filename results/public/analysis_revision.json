@@ -1,0 +1,1451 @@
+{
+ "status": {
+  "PLS-Net v2028": "completo",
+  "ResNet-tiny": "completo",
+  "RepNet": "completo",
+  "ResNet-8": "completo",
+  "MobileNetV3-small": "completo",
+  "MobileNetV2": "completo",
+  "ShuffleNetV2": "completo",
+  "GhostNet": "completo",
+  "ECN b5 32/7/8": "R0 venceu (sem reavaliacao)",
+  "PLS-Net v2002": "R0 venceu (sem reavaliacao)",
+  "PLS-Net v2006": "R0 venceu (sem reavaliacao)"
+ },
+ "oficial": true,
+ "hp": {
+  "resnettiny": {
+   "hp": {
+    "lr": 0.5160822959365904,
+    "wd": 0.0004296328448829425,
+    "warmup_frac": 0.045509906296984766,
+    "momentum": 0.9308045213789709,
+    "ls": 0.19258858726346356
+   },
+   "is_r0": false,
+   "trial": 3,
+   "val3": 89.7,
+   "n_trials": 15
+  },
+  "repnet": {
+   "hp": {
+    "lr": 0.5591693227953181,
+    "wd": 0.00011561725011610772,
+    "warmup_frac": 0.03132804508206652,
+    "momentum": 0.9438158039356112,
+    "ls": 0.11310455990371301
+   },
+   "is_r0": false,
+   "trial": 12,
+   "val3": 90.12666666666667,
+   "n_trials": 15
+  },
+  "resnet8": {
+   "hp": {
+    "lr": 0.7551969336789287,
+    "wd": 0.00015591598767557318,
+    "warmup_frac": 0.05727169954187085,
+    "momentum": 0.9626967766002036,
+    "ls": 0.1575160157304117
+   },
+   "is_r0": false,
+   "trial": 10,
+   "val3": 88.49333333333334,
+   "n_trials": 15
+  },
+  "mbv3small": {
+   "hp": {
+    "lr": 0.3274332337648155,
+    "wd": 0.00030557006958793076,
+    "warmup_frac": 0.19926184681733333,
+    "momentum": 0.8848295876648494,
+    "ls": 0.018636031483929495
+   },
+   "is_r0": false,
+   "trial": 11,
+   "val3": 85.7,
+   "n_trials": 15
+  },
+  "mbv2": {
+   "hp": {
+    "lr": 0.33819710840014483,
+    "wd": 0.00023400492694536208,
+    "warmup_frac": 0.09213833401898461,
+    "momentum": 0.9140490078942901,
+    "ls": 0.11262183888407253
+   },
+   "is_r0": false,
+   "trial": 15,
+   "val3": 89.81333333333333,
+   "n_trials": 15
+  },
+  "shufflenetv2": {
+   "hp": {
+    "lr": 0.8443515977875956,
+    "wd": 0.0001664684542163784,
+    "warmup_frac": 0.020662506219370005,
+    "momentum": 0.8441565349814467,
+    "ls": 0.046424239325244754
+   },
+   "is_r0": false,
+   "trial": 11,
+   "val3": 88.58666666666666,
+   "n_trials": 15
+  },
+  "ghostnet": {
+   "hp": {
+    "lr": 0.5160822959365904,
+    "wd": 0.0004296328448829425,
+    "warmup_frac": 0.045509906296984766,
+    "momentum": 0.9308045213789709,
+    "ls": 0.19258858726346356
+   },
+   "is_r0": false,
+   "trial": 3,
+   "val3": 86.50666666666666,
+   "n_trials": 15
+  },
+  "pls2002": {
+   "hp": {
+    "lr": 0.4,
+    "wd": 0.0005,
+    "warmup_frac": 0.15,
+    "momentum": 0.9,
+    "ls": 0.0
+   },
+   "is_r0": true,
+   "trial": 0,
+   "val3": 89.39333333333333,
+   "n_trials": 15
+  },
+  "pls2006": {
+   "hp": {
+    "lr": 0.4,
+    "wd": 0.0005,
+    "warmup_frac": 0.15,
+    "momentum": 0.9,
+    "ls": 0.0
+   },
+   "is_r0": true,
+   "trial": 0,
+   "val3": 90.30666666666667,
+   "n_trials": 15
+  },
+  "pls2028": {
+   "hp": {
+    "lr": 0.0924657283122639,
+    "wd": 0.001536096694852776,
+    "warmup_frac": 0.19443260403310866,
+    "momentum": 0.9074935248353887,
+    "ls": 0.011213528626899172
+   },
+   "is_r0": false,
+   "trial": 7,
+   "val3": 90.75999999999999,
+   "n_trials": 15
+  },
+  "ecn": {
+   "hp": {
+    "lr": 0.4,
+    "wd": 0.0005,
+    "warmup_frac": 0.15,
+    "momentum": 0.9,
+    "ls": 0.0
+   },
+   "is_r0": true,
+   "trial": 0,
+   "val3": 91.72666666666667,
+   "n_trials": 10
+  }
+ },
+ "ganho_ajuste": {
+  "ResNet-tiny": {
+   "media": -0.04374166666666603,
+   "ic95": [
+    -0.5765062499999994,
+    0.40976708333333667
+   ],
+   "p": 0.5216732025146484,
+   "is_r0": false
+  },
+  "RepNet": {
+   "media": 0.10446666666666715,
+   "ic95": [
+    -0.3673816666666655,
+    0.4772524999999998
+   ],
+   "p": 0.069580078125,
+   "is_r0": false
+  },
+  "ResNet-8": {
+   "media": 0.04188333333333531,
+   "ic95": [
+    -0.5768191666666656,
+    0.6408833333333351
+   ],
+   "p": 0.39049158819249985,
+   "is_r0": false
+  },
+  "MobileNetV3-small": {
+   "media": -0.4595833333333331,
+   "ic95": [
+    -1.2973004166666668,
+    0.10631749999999966
+   ],
+   "p": 0.4523754119873047,
+   "is_r0": false
+  },
+  "MobileNetV2": {
+   "media": -0.18045000000000008,
+   "ic95": [
+    -0.6474470833333337,
+    0.2370024999999969
+   ],
+   "p": 0.8405336616716674,
+   "is_r0": false
+  },
+  "ShuffleNetV2": {
+   "media": -0.7307833333333351,
+   "ic95": [
+    -1.675162500000001,
+    0.0991204166666671
+   ],
+   "p": 0.03276824951171875,
+   "is_r0": false
+  },
+  "GhostNet": {
+   "media": 0.2505666666666652,
+   "ic95": [
+    -0.1526345833333344,
+    0.7080849999999983
+   ],
+   "p": 0.47490501403808594,
+   "is_r0": false
+  },
+  "PLS-Net v2002": {
+   "media": 0.0,
+   "ic95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "is_r0": true
+  },
+  "PLS-Net v2006": {
+   "media": 0.0,
+   "ic95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "is_r0": true
+  },
+  "PLS-Net v2028": {
+   "media": -0.28503333333333103,
+   "ic95": [
+    -0.6517004166666642,
+    0.01659416666667024
+   ],
+   "p": 0.2942523956298828,
+   "is_r0": false
+  },
+  "ECN b5 32/7/8": {
+   "media": 0.0,
+   "ic95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "is_r0": true
+  }
+ },
+ "testes72": [
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "efek": -0.27295000000000014,
+   "p": 0.26109886169433594,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "efek": 0.395979962126288,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "efek": 0.7911344911875987,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "efek": -0.375333333333333,
+   "p": 0.05316925048828125,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "min",
+   "efek": 0.40091099823273957,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "efek": 0.8216361698736014,
+   "p": 0.0001049041748046875,
+   "pls_melhor": true,
+   "p_holm": 0.004405975341796875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "efek": 0.5069166666666665,
+   "p": 0.04844093322753906,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "efek": 0.942088013787011,
+   "p": 0.001209259033203125,
+   "pls_melhor": true,
+   "p_holm": 0.042324066162109375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "efek": 0.8714922466176144,
+   "p": 0.000209808349609375,
+   "pls_melhor": true,
+   "p_holm": 0.008182525634765625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "efek": 3.1093333333333337,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "efek": 0.5040081174946096,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "efek": 0.8825606777200597,
+   "p": 0.0003223419189453125,
+   "pls_melhor": true,
+   "p_holm": 0.01160430908203125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "efek": 1.182200000000001,
+   "p": 0.17685317993164062,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "efek": 0.22255062927126762,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "efek": 0.7306599630186035,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "efek": 1.8980166666666667,
+   "p": 0.009435653686523438,
+   "pls_melhor": true,
+   "p_holm": 0.2736339569091797,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "efek": 0.39558414950075055,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "efek": 0.9283286261899155,
+   "p": 0.00365447998046875,
+   "pls_melhor": true,
+   "p_holm": 0.12059783935546875,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "efek": 1.5770000000000013,
+   "p": 0.0002613067626953125,
+   "pls_melhor": true,
+   "p_holm": 0.009668350219726562,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "efek": 0.1783485016358391,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "efek": 0.9458603808469241,
+   "p": 0.03623390197753906,
+   "pls_melhor": true,
+   "p_holm": 0.7971458435058594,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "efek": -0.6897166666666653,
+   "p": 0.014097354120504295,
+   "pls_melhor": false,
+   "p_holm": 0.3676471710205078,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "efek": 0.029610012605932788,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2002",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "efek": 0.7892213108565101,
+   "p": 4.76837158203125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.002193450927734375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "efek": -0.039200000000000304,
+   "p": 0.8694877624511719,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "efek": 0.7547160193899612,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "efek": 0.9226011574559273,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "efek": -0.14158333333333317,
+   "p": 0.11685576045191039,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "min",
+   "efek": 0.7641143028832619,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "efek": 0.9581714484412334,
+   "p": 0.14290618896484375,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "efek": 0.7406666666666663,
+   "p": 0.013616561889648438,
+   "pls_melhor": true,
+   "p_holm": 0.3676471710205078,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "efek": 1.7955679167764789,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "efek": 1.0163123519444919,
+   "p": 0.9854354858398438,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "efek": 3.343083333333334,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "efek": 0.9606117393749481,
+   "p": 0.8983173370361328,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "efek": 1.0292200780771348,
+   "p": 0.38837623596191406,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "efek": 1.415950000000001,
+   "p": 0.009435653686523438,
+   "pls_melhor": true,
+   "p_holm": 0.2736339569091797,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "efek": 0.42416925375323566,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "efek": 0.8520772828090742,
+   "p": 8.20159912109375e-05,
+   "pls_melhor": true,
+   "p_holm": 0.0035266876220703125,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "efek": 2.1317666666666666,
+   "p": 0.0031528472900390625,
+   "pls_melhor": true,
+   "p_holm": 0.10719680786132812,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "efek": 0.753961622304902,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "efek": 1.0825935091473515,
+   "p": 0.026641845703125,
+   "pls_melhor": false,
+   "p_holm": 0.639404296875,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "efek": 1.8107500000000012,
+   "p": 0.0001678466796875,
+   "pls_melhor": true,
+   "p_holm": 0.0067138671875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "efek": 0.3399224306603584,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "efek": 1.1030386007455055,
+   "p": 0.005580902099609375,
+   "pls_melhor": false,
+   "p_holm": 0.1785888671875,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "efek": -0.4559666666666654,
+   "p": 0.02508084098587284,
+   "pls_melhor": false,
+   "p_holm": 0.627021024646821,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "efek": 0.05643505476398096,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2006",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "efek": 0.9203700546440216,
+   "p": 0.05316925048828125,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "acc",
+   "efek": 0.3972833333333348,
+   "p": 0.20244979858398438,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "min",
+   "efek": 0.9640910297340302,
+   "p": 0.14290618896484375,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-tiny",
+   "eixo": "mem",
+   "efek": 0.9148625374793633,
+   "p": 1.9073486328125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.00091552734375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "acc",
+   "efek": 0.29490000000000194,
+   "p": 0.19771487587658687,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "min",
+   "efek": 0.9760966061071306,
+   "p": 0.005580902099609375,
+   "pls_melhor": true,
+   "p_holm": 0.1785888671875,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "RepNet",
+   "eixo": "mem",
+   "efek": 0.9501344709759902,
+   "p": 0.082550048828125,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "acc",
+   "efek": 1.1771500000000015,
+   "p": 0.000209808349609375,
+   "pls_melhor": true,
+   "p_holm": 0.008182525634765625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "min",
+   "efek": 2.293698394320115,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": false,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ResNet-8",
+   "eixo": "mem",
+   "efek": 1.007787698571117,
+   "p": 0.956329345703125,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "acc",
+   "efek": 3.779566666666669,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "min",
+   "efek": 1.2271068020222684,
+   "p": 0.0072956085205078125,
+   "pls_melhor": false,
+   "p_holm": 0.21886825561523438,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV3-small",
+   "eixo": "mem",
+   "efek": 1.0205871569149165,
+   "p": 0.7285060882568359,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "acc",
+   "efek": 1.852433333333336,
+   "p": 6.29425048828125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.00276947021484375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "min",
+   "efek": 0.5418432392133633,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "MobileNetV2",
+   "eixo": "mem",
+   "efek": 0.8449302049748069,
+   "p": 4.76837158203125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.002193450927734375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "acc",
+   "efek": 2.5682500000000017,
+   "p": 1.9073486328125e-05,
+   "pls_melhor": true,
+   "p_holm": 0.00091552734375,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "min",
+   "efek": 0.963127346118104,
+   "p": 0.082550048828125,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ShuffleNetV2",
+   "eixo": "mem",
+   "efek": 1.0735129008165665,
+   "p": 0.14290618896484375,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "acc",
+   "efek": 2.2472333333333365,
+   "p": 0.000133514404296875,
+   "pls_melhor": true,
+   "p_holm": 0.005474090576171875,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "min",
+   "efek": 0.43422447355752847,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "GhostNet",
+   "eixo": "mem",
+   "efek": 1.0937865024995113,
+   "p": 0.03276824951171875,
+   "pls_melhor": false,
+   "p_holm": 0.7536697387695312,
+   "sig": true,
+   "holm": false,
+   "resultado": "kalah"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "acc",
+   "efek": -0.01948333333333032,
+   "p": 0.26109886169433594,
+   "pls_melhor": false,
+   "p_holm": 1.0,
+   "sig": false,
+   "holm": false,
+   "resultado": "ns"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "min",
+   "efek": 0.07209139419682827,
+   "p": 1.9073486328125e-06,
+   "pls_melhor": true,
+   "p_holm": 0.0001373291015625,
+   "sig": true,
+   "holm": true,
+   "resultado": "menang"
+  },
+  {
+   "var": "PLS-Net v2028",
+   "rival": "ECN b5 32/7/8",
+   "eixo": "mem",
+   "efek": 0.9126501487744696,
+   "p": 0.04844093322753906,
+   "pls_melhor": true,
+   "p_holm": 1.0,
+   "sig": true,
+   "holm": false,
+   "resultado": "menang"
+  }
+ ],
+ "placar": {
+  "sig": 53,
+  "menang": 45,
+  "kalah": 8,
+  "menang_holm": 36,
+  "kalah_holm": 2
+ },
+ "v2028_contra": {
+  "D9": {
+   "ResNet-tiny": {
+    "media": 0.5422222222222248,
+    "ic95": [
+     0.1063694444444512,
+     1.1869824074074082
+    ],
+    "p": 0.02734375,
+    "a_frente": 7,
+    "atras": 2,
+    "p_holm": 0.08203125,
+    "holm_sig": false
+   },
+   "RepNet": {
+    "media": 0.32914814814815213,
+    "ic95": [
+     -0.06555833333332899,
+     0.9920925925925953
+    ],
+    "p": 0.65234375,
+    "a_frente": 4,
+    "atras": 5,
+    "p_holm": 0.65234375,
+    "holm_sig": false
+   },
+   "ResNet-8": {
+    "media": 1.1070000000000018,
+    "ic95": [
+     0.24933240740740897,
+     2.3801851851851876
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "MobileNetV3-small": {
+    "media": 2.145074074074079,
+    "ic95": [
+     0.8381462962963013,
+     3.840449074074076
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "media": 0.7297777777777823,
+    "ic95": [
+     0.2777583333333365,
+     1.3966685185185241
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "media": 1.1063703703703733,
+    "ic95": [
+     0.5023333333333366,
+     1.8387638888888953
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "media": 1.8986666666666707,
+    "ic95": [
+     0.6211777777777807,
+     3.639592592592597
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "media": -0.27355555555555117,
+    "ic95": [
+     -0.5493018518518494,
+     -0.019700925925920112
+    ],
+    "p": 0.09765625,
+    "a_frente": 2,
+    "atras": 7,
+    "p_holm": 0.1953125,
+    "holm_sig": false
+   }
+  },
+  "C11": {
+   "ResNet-tiny": {
+    "media": 0.2786969696969702,
+    "ic95": [
+     -0.8646962121212107,
+     1.3751045454545487
+    ],
+    "p": 0.7001953125,
+    "a_frente": 5,
+    "atras": 6,
+    "p_holm": 1.0,
+    "holm_sig": false
+   },
+   "RepNet": {
+    "media": 0.26687878787878816,
+    "ic95": [
+     -0.6404083333333328,
+     1.1007030303030338
+    ],
+    "p": 0.365234375,
+    "a_frente": 8,
+    "atras": 3,
+    "p_holm": 1.0,
+    "holm_sig": false
+   },
+   "ResNet-8": {
+    "media": 1.2345454545454557,
+    "ic95": [
+     0.35713106060606276,
+     2.3040325757575753
+    ],
+    "p": 0.0185546875,
+    "a_frente": 10,
+    "atras": 1,
+    "p_holm": 0.07421875,
+    "holm_sig": false
+   },
+   "MobileNetV3-small": {
+    "media": 5.116878787878788,
+    "ic95": [
+     2.91132272727273,
+     7.566200757575756
+    ],
+    "p": 0.0009765625,
+    "a_frente": 11,
+    "atras": 0,
+    "p_holm": 0.0078125,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "media": 2.770969696969698,
+    "ic95": [
+     0.9911992424242414,
+     5.101980303030306
+    ],
+    "p": 0.0068359375,
+    "a_frente": 10,
+    "atras": 1,
+    "p_holm": 0.041015625,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "media": 3.764333333333334,
+    "ic95": [
+     1.5044727272727263,
+     6.479684090909092
+    ],
+    "p": 0.0029296875,
+    "a_frente": 10,
+    "atras": 1,
+    "p_holm": 0.0205078125,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "media": 2.5324242424242445,
+    "ic95": [
+     1.1684833333333342,
+     3.8777901515151543
+    ],
+    "p": 0.009765625,
+    "a_frente": 10,
+    "atras": 1,
+    "p_holm": 0.048828125,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "media": 0.1883939393939413,
+    "ic95": [
+     -0.8965757575757529,
+     1.6072128787878812
+    ],
+    "p": 0.8310546875,
+    "a_frente": 5,
+    "atras": 6,
+    "p_holm": 1.0,
+    "holm_sig": false
+   }
+  },
+  "20": {
+   "ResNet-tiny": {
+    "media": 0.3972833333333348,
+    "ic95": [
+     -0.29773999999999806,
+     1.054353750000001
+    ],
+    "p": 0.20244979858398438,
+    "a_frente": 12,
+    "atras": 8,
+    "p_holm": 0.5931446276297606,
+    "holm_sig": false
+   },
+   "RepNet": {
+    "media": 0.29490000000000194,
+    "ic95": [
+     -0.27083749999999907,
+     0.8278541666666671
+    ],
+    "p": 0.19771487587658687,
+    "a_frente": 12,
+    "atras": 8,
+    "p_holm": 0.5931446276297606,
+    "holm_sig": false
+   },
+   "ResNet-8": {
+    "media": 1.1771500000000015,
+    "ic95": [
+     0.5024812500000001,
+     1.9772008333333329
+    ],
+    "p": 0.000209808349609375,
+    "a_frente": 19,
+    "atras": 1,
+    "p_holm": 0.0008392333984375,
+    "holm_sig": true
+   },
+   "MobileNetV3-small": {
+    "media": 3.779566666666669,
+    "ic95": [
+     2.313105833333336,
+     5.518231250000001
+    ],
+    "p": 1.9073486328125e-06,
+    "a_frente": 20,
+    "atras": 0,
+    "p_holm": 1.52587890625e-05,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "media": 1.852433333333336,
+    "ic95": [
+     0.7895416666666687,
+     3.2324625000000022
+    ],
+    "p": 6.29425048828125e-05,
+    "a_frente": 19,
+    "atras": 1,
+    "p_holm": 0.000377655029296875,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "media": 2.5682500000000017,
+    "ic95": [
+     1.241642916666669,
+     4.231585833333336
+    ],
+    "p": 1.9073486328125e-05,
+    "a_frente": 19,
+    "atras": 1,
+    "p_holm": 0.000133514404296875,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "media": 2.2472333333333365,
+    "ic95": [
+     1.2731683333333361,
+     3.305457083333336
+    ],
+    "p": 0.000133514404296875,
+    "a_frente": 19,
+    "atras": 1,
+    "p_holm": 0.000667572021484375,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "media": -0.01948333333333032,
+    "ic95": [
+     -0.6322424999999967,
+     0.787722500000003
+    ],
+    "p": 0.26109886169433594,
+    "a_frente": 7,
+    "atras": 13,
+    "p_holm": 0.5931446276297606,
+    "holm_sig": false
+   }
+  }
+ },
+ "previsoes": {
+  "T1_ganho_medio_baselines<=0,5": {
+   "valor": -0.14537738095238095,
+   "ok": true
+  },
+  "T2_ResNet-tiny_RepNet_sem_Holm": {
+   "ok": true
+  },
+  "T3_v2028_maior_media_nao_ECN": {
+   "melhor": "PLS-Net v2028",
+   "ok": true
+  },
+  "T4_ECN_ganho<=0,5_e_v2028-ECN_ns": {
+   "ganho_ecn": 0.0,
+   "p": 0.26109886169433594,
+   "ok": true
+  }
+ },
+ "linha_tabela_condicional": "v2028 lolos Holm lawan >= 5 baseline non-ECN yang disetel",
+ "n_holm_nao_ecn": 5
+}

@@ -69,22 +69,23 @@ def _raw(name: str):
     return xtr, torch.tensor(tr.targets, dtype=torch.long), xte, torch.tensor(te.targets, dtype=torch.long)
 
 
-def split_indices(name: str, n: int):
-    """Permutasi tetap (benih 2026); n_val pertama = validasi, sisanya = latih. Disimpan agar identik antar proses."""
+def split_indices(name: str, n: int, split_seed: int = 0):
+    """Permutasi tetap (benih 2026); n_val pertama = validasi, sisanya = latih. Disimpan agar identik antar proses.
+    split_seed > 0 (README 30.173, revisi R5): permutasi lain (benih 2026 + 1000 * split_seed), arsip terpisah; split_seed = 0 tidak berubah."""
     RESULTS.mkdir(parents=True, exist_ok=True)
-    f = RESULTS / f"split_{name}.npz"
+    f = RESULTS / (f"split_{name}.npz" if split_seed == 0 else f"split_{name}_ss{split_seed}.npz")
     if f.exists():
         z = np.load(f)
         return z["train"], z["val"]
-    perm = np.random.RandomState(SPLIT_SEED).permutation(n)
+    perm = np.random.RandomState(SPLIT_SEED + 1000 * split_seed).permutation(n)
     nv = N_VAL[name]
     np.savez(f, train=perm[nv:], val=perm[:nv])
     return perm[nv:], perm[:nv]
 
 
-def load_dataset(name: str, device) -> dict:
+def load_dataset(name: str, device, split_seed: int = 0) -> dict:
     xtr, ytr, xte, yte = _raw(name)
-    itr, iva = split_indices(name, len(xtr))
+    itr, iva = split_indices(name, len(xtr), split_seed)
     itr, iva = torch.from_numpy(itr), torch.from_numpy(iva)
     x_train, y_train, x_val, y_val = xtr[itr], ytr[itr], xtr[iva], ytr[iva]
     xf = x_train.float() / 255.0

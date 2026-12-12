@@ -413,6 +413,10 @@ def build(name: str, in_ch: int, num_classes: int, size, blocks=None) -> nn.Modu
         return ResNetTiny(in_ch, num_classes, (64, 128, 256, 512), (2, 2, 2, 2))
     if name == "cifarresnet":                       # size = kedalaman (20, 32, 44, 56, ...)
         return CifarResNet(in_ch, num_classes, int(size))
+    if name in ("resnettiny_s2c", "cifarresnet_s2c"):   # README 30.173 (R4a): mesma rede com stem conv 3x3 de passo 2 (entrada 64x64 -> 32x32), mesmos parametros; controle do confundimento do piloto XS64A
+        m = build(name[:-4], in_ch, num_classes, size, blocks)
+        m.stem_conv.stride = (2, 2)
+        return m
     if name == "ecn":                               # size = kanal awal; blocks = (jenis blok 1..6, pembilang skala, penyebut skala)
         bl = tuple(blocks or (6, 3, 4))
         return ECN(in_ch, num_classes, int(size), int(bl[0]), int(bl[1]), int(bl[2]), iters=int(bl[3]) if len(bl) > 3 else 3)

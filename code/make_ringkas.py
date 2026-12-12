@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Monta a versao condensada do manuscrito (README 30.158): texto principal de docs/_ringkas_main_en.md (<= 20 paginas) + apendices A a E gerados do manuscrito completo v1.4 (docs/08_MANUSKRIP_JURNAL_EN.md; nada
+"""Monta a versao condensada do manuscrito (README 30.158; v3.0 README 30.192): texto principal de docs/_ringkas_main_en.md (<= 20 paginas) + apendices A a F gerados do manuscrito completo v1.6 (docs/08_MANUSKRIP_JURNAL_EN.md; nada
 e redigitado). Tabelas/figuras usadas no texto principal saem dos apendices; renumera tabelas e figuras (principal 1.., apendice A1..), secoes (3.x -> A.x; 4.x -> B.x a E.x; 5 -> E.7) e citacoes (ordem de aparicao),
 com verificacoes. Saida: docs/09_NASKAH_RINGKAS_EN.md. Uso (em code/): python make_ringkas.py"""
 from __future__ import annotations
@@ -9,9 +9,13 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FULL = (ROOT / "docs" / "08_MANUSKRIP_JURNAL_EN.md").read_text(encoding="utf-8")
+import os
+PREVIEW = bool(os.environ.get("RINGKAS_PREVIEW"))          # ensaio: usa docs/_preview_full_v1.6.md, escreve docs/_preview_ringkas_v3.0.md e aceita marcadores R4b pendentes
+FULL = (ROOT / "docs" / ("_preview_full_v1.6.md" if PREVIEW else "08_MANUSKRIP_JURNAL_EN.md")).read_text(encoding="utf-8")
 MAIN = (ROOT / "docs" / "_ringkas_main_en.md").read_text(encoding="utf-8")
-OUT = ROOT / "docs" / "09_NASKAH_RINGKAS_EN.md"
+if PREVIEW:
+    MAIN = MAIN.replace("{{R4B_ABS}}", "[R4b pending.]").replace("{{R4B_MAIN}}", "[R4b pending.]")
+OUT = ROOT / "docs" / ("_preview_ringkas_v3.0.md" if PREVIEW else "09_NASKAH_RINGKAS_EN.md")
 assert re.search(r"draft v1\.\d+", FULL), "manuscrito completo sem linha STATUS de versao"
 
 # ------------------------------------------------------------------ separar o manuscrito completo em secoes
@@ -43,8 +47,8 @@ def table_block(n):
     return lines[a], "\n".join(lines[b:c])
 
 
-MOVED_T = {"1", "2", "3", "4", "18", "38", "46"}            # v2.3: a tabela 45 (ranking de cinco eixos) fica no apendice
-MOVED_F = {"1", "3", "6", "10", "14", "15", "16"}            # v2.3: a figura 9 (tamanhos de modelo) fica no apendice
+MOVED_T = {"1", "2", "3", "4", "18", "46"}                   # v2.3: a tabela 45 (ranking de cinco eixos) fica no apendice; v3.0: a tabela 38 (receita final) vai para o apendice
+MOVED_F = {"1", "3", "14", "15", "16"}                  # v2.3: a figura 9 (tamanhos de modelo) fica no apendice; v3.0: a figura 10 (receita final) vai para o apendice
 
 
 def strip_moved(body):
@@ -68,13 +72,19 @@ def strip_moved(body):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip("\n")
 
 
-LIMS = "**The limits of the main-text findings, in one place.** ECN is the most accurate network on more datasets than PLS-Net (11 against five for v2028, and at every model size tested; Sections 4.17, 4.18 and 4.23), and the mean advantage of v2028 over ECN is small, depends on two datasets (RetinaMNIST and Oxford-IIIT Pets; without them it is −0.17 points) and is not statistically significant (+0.27 points, p = 0.71; Section 4.24); at about 10 k parameters ECN is 7.5 points more accurate than ResNet-tiny (Sections 4.1 to 4.8). PLS-Net is not faster than dense networks at inference, v2028 needs 2.29 times the training time of ResNet-8 (v2006 1.80 times; these are the two losses that survive Holm's correction), and most of the speed advantage over dense networks comes from channel alignment and needs a GPU with tensor cores (on the GTX 1650 it disappears, ratio 1.00, while v1 remains 11.7 times faster than ECN and 1.57 points less accurate; Sections 4.12 and 4.20). v2002 is less accurate than ECN (−0.69 points, p = 0.014). Two rules fixed in advance failed: a PLS-Net design leads the mean rank on five axes (v2002: 3.23 against 4.00 for ResNet-8, margin 0.77; Table 45) but not on four axes without memory (margin −0.125), and no variant dominates more than one other network on seven axes (Section 4.23). The final recipe lowers the accuracy of small networks (5 k to 128 k parameters on CIFAR, and on Tiny-ImageNet) and remains below ECN trained with the same recipe (one seed), and automatic tuning with Optuna did not improve v2028 on new seeds (−0.16 points, 95 % CI −0.60 to 0.29; Sections 4.6 to 4.8, 4.19 and 4.25). PLS-Net was designed after the first results and is exploratory; images are 28×28 or 32×32, and there is no ImageNet-scale or edge-device test; cost was measured on two consumer GPUs and two CPUs; ECN is our reconstruction; most cells have three seeds (one for ECN on four datasets) and only the training seed varies, so the intervals understate the total variance [54]; the tests across datasets are post hoc; and baselines share one recipe and were not tuned individually. Of the 120 predictions scored in the later stages of the project, 54 were met (Section 4.26). The table of claims below lists every claim with its evidence and status, including those that are not supported."
+import make_revision_tables as MT
+
+_met, _tot = MT.score_total()
+SCORE_TXT = f"{_met} of {_tot}"          # pontuacao da major revision (Tabela 65), dos mesmos dados
+
+LIMS = "**The limits of the main-text findings, in one place.** ECN is the most accurate network on more datasets than PLS-Net (11 against five for v2028, and at every model size tested; Sections 4.17, 4.18 and 4.23), and the mean advantage of v2028 over ECN is small, depends on two datasets (RetinaMNIST and Oxford-IIIT Pets; without them it is −0.17 points) and is not statistically significant (+0.27 points, p = 0.71; Section 4.24); it is +0.73 points on the eleven datasets that took no part in design (p = 0.41) and −0.30 points on the nine design datasets, where ECN is significantly more accurate (p = 0.016; Section 4.27), and it is −0.02 points after equal tuning of all models (Holm p = 0.59; Section 4.28); trained for 200 epochs PLS-Net is not significantly more accurate than ECN trained for 50 (Section 4.32); at about 10 k parameters ECN is 7.5 points more accurate than ResNet-tiny (Sections 4.1 to 4.8). PLS-Net is not faster than dense networks at inference, nor per training step (0.95 to 0.98 of the step time of ResNet-tiny on an idle GPU, with 1.49 times its peak memory; Section 4.29), and at 64×64 with the same stem on both its speed advantage over dense networks disappears (0.88 to 0.89; Section 4.30), v2028 needs 2.29 times the training time of ResNet-8 (v2006 1.80 times; these are the two losses that survive Holm's correction), and most of the speed advantage over dense networks comes from channel alignment and needs a GPU with tensor cores (on the GTX 1650 it disappears, ratio 1.00, while v1 remains 11.7 times faster than ECN and 1.57 points less accurate; Sections 4.12 and 4.20). v2002 is less accurate than ECN (−0.69 points, p = 0.014). Two rules fixed in advance failed: a PLS-Net design leads the mean rank on five axes (v2002: 3.23 against 4.00 for ResNet-8, margin 0.77; Table 45) but not on four axes without memory (margin −0.125), and no variant dominates more than one other network on seven axes (Section 4.23). The final recipe lowers the accuracy of small networks (5 k to 128 k parameters on CIFAR, and on Tiny-ImageNet) and remains below ECN trained with the same recipe (one seed), and automatic tuning with Optuna did not improve v2028 on new seeds (−0.16 points, 95 % CI −0.60 to 0.29; Sections 4.6 to 4.8, 4.19 and 4.25). PLS-Net was designed after the first results and is exploratory; images are 28×28 or 32×32 apart from one pilot at 64×64, and there is no ImageNet-scale or edge-device test (the int8 tests of Section 4.33 are on one laptop CPU); cost was measured on two consumer GPUs and two CPUs; ECN is our reconstruction, tuned with 10 trials against 15 for the others; most cells have three seeds (one for ECN on four datasets) and only the training seed varies (the data split was varied on CIFAR-10 only and added little; Section 4.31), so the intervals understate the total variance [54]; the tests across datasets are post hoc; and the baselines were compared under one recipe and, in Section 4.28, after an equal tuning on CIFAR-10 only, with one seed per trial, without per-dataset tuning. Of the 120 predictions scored in the later stages of the project, 54 were met (Section 4.26), and of the predictions of the major-revision stage " + SCORE_TXT + " were met (Section 4.34). The table of claims below lists every claim with its evidence and status, including those that are not supported."
 
 PLAN = [("A", "Extended protocol and related work", ["3.1", "3.2", "3.3", "3.4", "3.5", "2"]),
         ("B", "Cost of tiny networks and its mechanism", ["4.1", "4.2", "4.3", "4.4", "4.5"]),
         ("C", "Training recipe, reproduction, replication and negative results", ["4.6", "4.7", "4.8", "4.9"]),
         ("D", "PLS-Net: development, controls and extensions", ["4.10", "4.11", "4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.20", "4.21"]),
-        ("E", "Twenty datasets, significance tests, tuning, predictions and full discussion", ["4.22", "4.23", "4.24", "4.25", "4.26", "5"])]
+        ("E", "Twenty datasets, significance tests, tuning, predictions and full discussion", ["4.22", "4.23", "4.24", "4.25", "4.26", "5"]),
+        ("F", "Major-revision stage: confirmation, equal tuning, implementation, resolution, variance, long training and inference", ["4.27", "4.28", "4.29", "4.30", "4.31", "4.32", "4.33", "4.34"])]
 SMAP = {}
 for letter, _, keys in PLAN:
     for n, key in enumerate(keys, 1):
@@ -101,9 +111,9 @@ APP = "\n\n".join(app)
 assert "contribution " not in APP.replace("contributions", ""), re.findall(r".{60}contribution \d.{30}", APP)
 
 # ------------------------------------------------------------------ numeracao de tabelas, figuras e secoes
-TMAIN = {"1": "1", "2": "2", "3": "2", "4": "3", "18": "4", "46": "5", "SEL": "6", "38": "7"}
-FMAIN = {"AR": "1", "1": "2", "3": "3", "6": "4", "15": "5", "14": "6", "16": "7", "10": "8"}
-NT_MAIN, NF_MAIN = 7, 8
+TMAIN = {"POS": "1", "1": "2", "2": "3", "3": "3", "4": "4", "18": "5", "46": "6", "SUR": "7"}
+FMAIN = {"AR": "1", "1": "2", "3": "3", "15": "4", "14": "5", "16": "6"}
+NT_MAIN, NF_MAIN = 7, 6
 tmap, fmap = dict(TMAIN), dict(FMAIN)
 for n, m in enumerate([x for x in re.findall(r"^Table (\d+)\. ", APP, flags=re.M)], 1):
     assert m not in tmap, m
@@ -217,13 +227,10 @@ def sel_table():
 m_txt = m_txt.replace("{{ROWS:SEL}}", fix_sec(sel_table()))
 m_txt = m_txt.replace("{{PARAM_TXT}}", param_txt())
 m_txt = m_txt.replace("{{PARAM_SHORT}}", param_short())
-for n in ("38",):
-    capn, rowsn = table_block(n)
-    m_txt = m_txt.replace("{{TAB:%s}}" % n, fix_sec(capn.replace(f"Table {n}.", "Table {{T:%s}}." % n, 1)) + chr(10) * 2 + fix_sec(rowsn))
-for n in ("14", "10"):
+for n in ("14",):
     fl = [ln for ln in lines if ln.startswith(f"![Fig. {n}.")]
     assert len(fl) == 1, n
-    m_txt = m_txt.replace("{{FIG:%s}}" % n, fix_sec(fl[0].replace(f"![Fig. {n}.", "![Fig. {{F:%s}}." % n, 1)))
+    m_txt = m_txt.replace("{{FIG:%s}}" % n, fix_sec(fl[0].replace(f"![Fig. {n}.", "![Fig. {{F:%s}}." % n, 1)) + "{w=5.4}")
 
 
 def ph(m):
@@ -236,7 +243,7 @@ def ph(m):
 m_txt = re.sub(r"\{\{([TFS]):([^}]+)\}\}", ph, m_txt)
 head, tail = m_txt.split("{{DECLARATIONS}}")
 assert tail.strip() == "{{REFERENCES}}"
-decl_txt = remap(decl, "Sections?", None, smap_all, item_re=r"\d+(?:\.\d+)?").replace("those of Sections E.3 and E.4.", "those of Sections E.3 and E.4 and the script that assembles this condensed version.")
+decl_txt = remap(decl, "Sections?", None, smap_all, item_re=r"\d+(?:\.\d+)?").replace("`build_full_v16.py`).", "`build_full_v16.py`) and the script that assembles this condensed version.")
 DOC_BODY = [head.rstrip(), "## Declarations\n\n" + decl_txt.strip(), "@@REFS@@", "\\pagebreak", APP]
 
 # ------------------------------------------------------------------ citacoes em ordem de aparicao
@@ -301,10 +308,10 @@ for word, caps in (("Tables?", caps_t), (r"Figs?\.", caps_f)):
     assert used <= set(caps), (word, sorted(used - set(caps)))
     sem = [c for c in caps if len([m for m in pat.finditer(whole) if c in re.findall(ITEM, m.group(1))]) < (2 if word == "Tables?" else 1)]
     print(f"{word}: {len(caps)} legendas; sem referencia no texto: {sem}")
-secs = set(re.findall(r"^### ([A-E]\.\d+|\d\.\d+)\.", whole, flags=re.M)) | {"1", "2", "3", "4", "5", "6"}
+secs = set(re.findall(r"^### ([A-F]\.\d+|\d\.\d+)\.", whole, flags=re.M)) | {"1", "2", "3", "4", "5", "6"}
 usados = set()
-for m in re.finditer(rf"\b(?:Sections?|Appendix|Appendices)\s+((?:[A-E]\.\d+|\d(?:\.\d+)?|[A-E])(?:{SEP}(?:[A-E]\.\d+|\d(?:\.\d+)?|[A-E](?![a-z])))*)", whole):
-    usados.update(x for x in re.findall(r"[A-E]\.\d+|\d(?:\.\d+)?", m.group(1)))
+for m in re.finditer(rf"\b(?:Sections?|Appendix|Appendices)\s+((?:[A-F]\.\d+|\d(?:\.\d+)?|[A-F])(?:{SEP}(?:[A-F]\.\d+|\d(?:\.\d+)?|[A-F](?![a-z])))*)", whole):
+    usados.update(x for x in re.findall(r"[A-F]\.\d+|\d(?:\.\d+)?", m.group(1)))
 assert usados <= secs, sorted(usados - secs)
 cited = {x for m in CIT.finditer(whole.split("## References")[0] + whole.split("\\pagebreak")[1]) for x in expand(m.group(1))}
 assert cited == set(range(1, len(refs) + 1)), sorted(set(range(1, len(refs) + 1)) ^ cited)

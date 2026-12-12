@@ -59,6 +59,7 @@ class Cfg:
     nesterov: bool = True          # False = SGD momentum biasa (protokol He et al. dan ThriftyNets)
     eval_bs: int = 0               # ukuran batch EVALUASI; 0 = bawaan (1000). Nilai kecil hanya mengurangi puncak memori saat evaluasi (GTX 1650 4 GB dengan CUDA graph, README 27); hasil sama (BN mode eval), hanya beda derau float
     resume_every: int = 0          # >0: simpan checkpoint pemulihan tiap N epoch di results/resume/ dan lanjutkan dari sana bila ada (run panjang tahan laptop mati); 0 = perilaku lama
+    split_seed: int = 0            # README 30.173 (R5): 0 = pembagian latih/validasi lama (benih 2026); > 0 = permutasi lain; uji tidak berubah
     stage: str = ""
     tag: str = ""
     run_id: str = ""
@@ -218,7 +219,7 @@ def train_one(cfg: Cfg, verbose: bool = False) -> dict:
     set_seed(cfg.seed)
     torch.backends.cudnn.benchmark = True
     data_dev = dev if cfg.data_mode == "gpu" else torch.device("cpu")
-    data = load_dataset(cfg.dataset, data_dev)
+    data = load_dataset(cfg.dataset, data_dev, cfg.split_seed)
     if cfg.trainval:     # latih pada 50.000 gambar (latih + validasi); akurasi 'val' menjadi akurasi-latih dan TIDAK bermakna; hanya untuk tahap konfirmatori yang diumumkan (README 20)
         data["xtr"] = torch.cat([data["xtr"], data["xva"]]); data["ytr"] = torch.cat([data["ytr"], data["yva"]])
     nc, in_ch, size = NUM_CLASSES[cfg.dataset], IN_CH[cfg.dataset], SIZE[cfg.dataset]

@@ -1,0 +1,96 @@
+{
+ "inicio": "2026-12-12 20:17:46",
+ "n_teste": 10000,
+ "n_calibracao": 500,
+ "modelos": {
+  "resnettiny": {
+   "acc_treino_registrada": 89.09,
+   "acc_onnx_fp32": 89.16,
+   "acc_onnx_int8": 88.94,
+   "perda_int8": 0.21999999999999886,
+   "dif_fp32_onnx_vs_treino": 0.06999999999999318,
+   "params_deploy": 109260
+  },
+  "repnet": {
+   "acc_treino_registrada": 88.94,
+   "acc_onnx_fp32": 88.9,
+   "acc_onnx_int8": 88.97,
+   "perda_int8": -0.06999999999999318,
+   "dif_fp32_onnx_vs_treino": -0.03999999999999204,
+   "params_deploy": 113230
+  },
+  "resnet8": {
+   "acc_treino_registrada": 88.01,
+   "acc_onnx_fp32": 87.99,
+   "acc_onnx_int8": 88.13,
+   "perda_int8": -0.14000000000000057,
+   "dif_fp32_onnx_vs_treino": -0.020000000000010232,
+   "params_deploy": 75050
+  },
+  "mbv3small": {
+   "acc_treino_registrada": 84.66,
+   "acc_onnx_fp32": 84.61,
+   "acc_onnx_int8": 84.17,
+   "perda_int8": 0.4399999999999977,
+   "dif_fp32_onnx_vs_treino": -0.04999999999999716,
+   "params_deploy": 87274
+  },
+  "mbv2": {
+   "acc_treino_registrada": 89.04,
+   "acc_onnx_fp32": 88.97,
+   "acc_onnx_int8": 88.78,
+   "perda_int8": 0.18999999999999773,
+   "dif_fp32_onnx_vs_treino": -0.07000000000000739,
+   "params_deploy": 116074
+  },
+  "shufflenetv2": {
+   "acc_treino_registrada": 87.77,
+   "acc_onnx_fp32": 87.8,
+   "acc_onnx_int8": 87.62,
+   "perda_int8": 0.1799999999999926,
+   "dif_fp32_onnx_vs_treino": 0.030000000000001137,
+   "params_deploy": 115420
+  },
+  "ghostnet": {
+   "acc_treino_registrada": 86.2,
+   "acc_onnx_fp32": 86.1,
+   "acc_onnx_int8": 85.8,
+   "perda_int8": 0.29999999999999716,
+   "dif_fp32_onnx_vs_treino": -0.10000000000000853,
+   "params_deploy": 112486
+  },
+  "pls2002": {
+   "acc_treino_registrada": 89.49,
+   "acc_onnx_fp32": 89.45,
+   "acc_onnx_int8": 89.46,
+   "perda_int8": -0.009999999999990905,
+   "dif_fp32_onnx_vs_treino": -0.03999999999999204,
+   "params_deploy": 108522
+  },
+  "pls2006": {
+   "acc_treino_registrada": 89.95,
+   "acc_onnx_fp32": 89.95,
+   "acc_onnx_int8": 90.06,
+   "perda_int8": -0.10999999999999943,
+   "dif_fp32_onnx_vs_treino": 0.0,
+   "params_deploy": 111138
+  },
+  "pls2028": {
+   "acc_treino_registrada": 90.31,
+   "acc_onnx_fp32": 90.34,
+   "acc_onnx_int8": 90.34,
+   "perda_int8": 0.0,
+   "dif_fp32_onnx_vs_treino": 0.030000000000001137,
+   "params_deploy": 114098
+  },
+  "ecn": {
+   "acc_treino_registrada": 90.69,
+   "acc_onnx_fp32": 90.66,
+   "acc_onnx_int8": 90.24,
+   "perda_int8": 0.4200000000000017,
+   "dif_fp32_onnx_vs_treino": -0.030000000000001137,
+   "params_deploy": 108762
+  }
+ },
+ "fim": "2026-12-12 20:19:41"
+}

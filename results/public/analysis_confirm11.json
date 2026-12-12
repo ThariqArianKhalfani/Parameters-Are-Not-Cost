@@ -1,0 +1,778 @@
+{
+ "D9 (desenho)": {
+  "datasets": [
+   "cifar10",
+   "cifar100",
+   "fmnist",
+   "mnist",
+   "kmnist",
+   "svhn",
+   "eurosat",
+   "gtsrb",
+   "bloodmnist"
+  ],
+  "acc_media_por_modelo": {
+   "PLS-Net v2028": 93.19262962962962,
+   "PLS-Net v1": 92.64286666666666,
+   "ResNet-tiny": 92.36927777777778,
+   "RepNet": 92.41618518518518,
+   "ResNet-8": 91.56,
+   "MobileNetV3-small": 90.80703703703703,
+   "MobileNetV2": 92.31814814814814,
+   "ShuffleNetV2": 92.36740740740741,
+   "GhostNet": 91.27944444444445,
+   "ECN b5 32/7/8": 93.49355555555556,
+   "PLS-Net v2002": 92.36437037037037,
+   "PLS-Net v2006": 92.71722222222222
+  },
+  "E1_v2028_menos_ECN": {
+   "n": 9,
+   "media": -0.300925925925927,
+   "ic95": [
+    -0.48190000000000044,
+    -0.12333333333333485
+   ],
+   "p": 0.015625,
+   "a_frente": 2,
+   "empate": 0,
+   "atras": 7
+  },
+  "E2_v2028_contra": {
+   "ResNet-tiny": {
+    "n": 9,
+    "media": 0.8233518518518506,
+    "ic95": [
+     0.27015925925925743,
+     1.547485185185184
+    ],
+    "p": 0.0078125,
+    "a_frente": 8,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "RepNet": {
+    "n": 9,
+    "media": 0.7764444444444436,
+    "ic95": [
+     0.1800370370370356,
+     1.7101342592592572
+    ],
+    "p": 0.01953125,
+    "a_frente": 8,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "ResNet-8": {
+    "n": 9,
+    "media": 1.632629629629631,
+    "ic95": [
+     0.5039879629629631,
+     3.177043518518521
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "MobileNetV3-small": {
+    "n": 9,
+    "media": 2.3855925925925927,
+    "ic95": [
+     0.8952194444444478,
+     4.339361111111111
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "n": 9,
+    "media": 0.8744814814814809,
+    "ic95": [
+     0.3164444444444396,
+     1.6612444444444439
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "n": 9,
+    "media": 0.8252222222222174,
+    "ic95": [
+     0.24339166666666406,
+     1.5114074074074042
+    ],
+    "p": 0.0078125,
+    "a_frente": 8,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "n": 9,
+    "media": 1.9131851851851809,
+    "ic95": [
+     0.5877703703703663,
+     3.714444444444441
+    ],
+    "p": 0.00390625,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "n": 9,
+    "media": -0.300925925925927,
+    "ic95": [
+     -0.48190000000000044,
+     -0.12333333333333485
+    ],
+    "p": 0.015625,
+    "a_frente": 2,
+    "empate": 0,
+    "atras": 7,
+    "p_holm": 0.03125,
+    "holm_sig": true
+   }
+  },
+  "E3_tempo": {
+   "PLS-Net v2002 / ECN b5 32/7/8": {
+    "n": 9,
+    "razao_geom": 0.030075071586501103,
+    "ic95": [
+     0.02784957060799835,
+     0.033927718613130854
+    ],
+    "p": 0.00390625,
+    "mais_rapido": 9
+   },
+   "PLS-Net v2002 / ResNet-8": {
+    "n": 9,
+    "razao_geom": 1.0143650230881642,
+    "ic95": [
+     0.9451518343596196,
+     1.1391394293800243
+    ],
+    "p": 0.25,
+    "mais_rapido": 7
+   },
+   "PLS-Net v2006 / ECN b5 32/7/8": {
+    "n": 9,
+    "razao_geom": 0.05256261347194815,
+    "ic95": [
+     0.05030425554605143,
+     0.055739435936236516
+    ],
+    "p": 0.00390625,
+    "mais_rapido": 9
+   },
+   "PLS-Net v2006 / ResNet-8": {
+    "n": 9,
+    "razao_geom": 1.7728196082491807,
+    "ic95": [
+     1.7006221239041444,
+     1.8765053910531837
+    ],
+    "p": 0.00390625,
+    "mais_rapido": 0
+   },
+   "PLS-Net v2028 / ECN b5 32/7/8": {
+    "n": 9,
+    "razao_geom": 0.0657836662238655,
+    "ic95": [
+     0.0630906930429722,
+     0.0691717932329549
+    ],
+    "p": 0.00390625,
+    "mais_rapido": 9
+   },
+   "PLS-Net v2028 / ResNet-8": {
+    "n": 9,
+    "razao_geom": 2.218736202042689,
+    "ic95": [
+     2.154124654311004,
+     2.318689993766557
+    ],
+    "p": 0.00390625,
+    "mais_rapido": 0
+   }
+  },
+  "E3_mais_rapido_por_modelo": {
+   "PLS-Net v2028": 0,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 0,
+   "RepNet": 0,
+   "ResNet-8": 2,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 0,
+   "ECN b5 32/7/8": 0,
+   "PLS-Net v2002": 7,
+   "PLS-Net v2006": 0
+  },
+  "melhor_acc_por_modelo": {
+   "PLS-Net v2028": 2,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 0,
+   "RepNet": 0,
+   "ResNet-8": 0,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 0,
+   "ECN b5 32/7/8": 7,
+   "PLS-Net v2002": 0,
+   "PLS-Net v2006": 0
+  }
+ },
+ "C11 (confirmacao)": {
+  "datasets": [
+   "retinamnist",
+   "dermamnist",
+   "organcmnist",
+   "organsmnist",
+   "octmnist",
+   "pathmnist",
+   "tissuemnist",
+   "pets",
+   "stl10",
+   "imagenette",
+   "tin32"
+  ],
+  "acc_media_por_modelo": {
+   "PLS-Net v2028": 70.67927272727273,
+   "PLS-Net v1": 69.21460606060606,
+   "ResNet-tiny": 70.19187878787879,
+   "RepNet": 70.07018181818182,
+   "ResNet-8": 69.28039393939395,
+   "MobileNetV3-small": 66.07654545454545,
+   "MobileNetV2": 67.83654545454546,
+   "ShuffleNetV2": 67.49536363636363,
+   "GhostNet": 67.18490909090909,
+   "ECN b5 32/7/8": 69.95024242424242,
+   "PLS-Net v2002": 69.6200909090909,
+   "PLS-Net v2006": 69.75639393939394
+  },
+  "E1_v2028_menos_ECN": {
+   "n": 11,
+   "media": 0.7290303030303051,
+   "ic95": [
+    -0.3229742424242386,
+    1.9836613636363651
+   ],
+   "p": 0.4130859375,
+   "a_frente": 7,
+   "empate": 0,
+   "atras": 4
+  },
+  "E2_v2028_contra": {
+   "ResNet-tiny": {
+    "n": 11,
+    "media": 0.48739393939394016,
+    "ic95": [
+     -0.19928333333333392,
+     1.4299371212121212
+    ],
+    "p": 0.46484375,
+    "a_frente": 7,
+    "empate": 0,
+    "atras": 4,
+    "p_holm": 0.826171875,
+    "holm_sig": false
+   },
+   "RepNet": {
+    "n": 11,
+    "media": 0.60909090909091,
+    "ic95": [
+     -0.3299303030302999,
+     1.5713848484848523
+    ],
+    "p": 0.123046875,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 2,
+    "p_holm": 0.369140625,
+    "holm_sig": false
+   },
+   "ResNet-8": {
+    "n": 11,
+    "media": 1.3988787878787887,
+    "ic95": [
+     0.49008939393939377,
+     2.804909848484848
+    ],
+    "p": 0.0009765625,
+    "a_frente": 11,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.0078125,
+    "holm_sig": true
+   },
+   "MobileNetV3-small": {
+    "n": 11,
+    "media": 4.602727272727273,
+    "ic95": [
+     2.78115984848485,
+     6.71361136363636
+    ],
+    "p": 0.0009765625,
+    "a_frente": 11,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 0.0078125,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "n": 11,
+    "media": 2.8427272727272737,
+    "ic95": [
+     0.9884454545454563,
+     5.352597727272727
+    ],
+    "p": 0.009765625,
+    "a_frente": 10,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.0390625,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "n": 11,
+    "media": 3.1839090909090904,
+    "ic95": [
+     1.2375696969696954,
+     5.427902272727272
+    ],
+    "p": 0.0048828125,
+    "a_frente": 10,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.029296875,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "n": 11,
+    "media": 3.4943636363636386,
+    "ic95": [
+     1.5578704545454585,
+     5.629994696969698
+    ],
+    "p": 0.0068359375,
+    "a_frente": 10,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.0341796875,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "n": 11,
+    "media": 0.7290303030303051,
+    "ic95": [
+     -0.3229742424242386,
+     1.9836613636363651
+    ],
+    "p": 0.4130859375,
+    "a_frente": 7,
+    "empate": 0,
+    "atras": 4,
+    "p_holm": 0.826171875,
+    "holm_sig": false
+   }
+  },
+  "E3_tempo": {
+   "PLS-Net v2002 / ECN b5 32/7/8": {
+    "n": 11,
+    "razao_geom": 0.02923486376493642,
+    "ic95": [
+     0.027812389096110064,
+     0.030679969859790514
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 11
+   },
+   "PLS-Net v2002 / ResNet-8": {
+    "n": 11,
+    "razao_geom": 0.8867997486906857,
+    "ic95": [
+     0.8696701832132585,
+     0.9065824383222381
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 11
+   },
+   "PLS-Net v2006 / ECN b5 32/7/8": {
+    "n": 11,
+    "razao_geom": 0.059814690514276084,
+    "ic95": [
+     0.0542050139810728,
+     0.06765639588091049
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 11
+   },
+   "PLS-Net v2006 / ResNet-8": {
+    "n": 11,
+    "razao_geom": 1.814397116489745,
+    "ic95": [
+     1.676666562051442,
+     2.037839312119667
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 0
+   },
+   "PLS-Net v2028 / ECN b5 32/7/8": {
+    "n": 11,
+    "razao_geom": 0.07769958721884272,
+    "ic95": [
+     0.07029635064814801,
+     0.08850234066460932
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 11
+   },
+   "PLS-Net v2028 / ResNet-8": {
+    "n": 11,
+    "razao_geom": 2.356911083050145,
+    "ic95": [
+     2.1697292675781656,
+     2.6678760866541196
+    ],
+    "p": 0.0009765625,
+    "mais_rapido": 0
+   }
+  },
+  "E3_mais_rapido_por_modelo": {
+   "PLS-Net v2028": 0,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 0,
+   "RepNet": 0,
+   "ResNet-8": 0,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 0,
+   "ECN b5 32/7/8": 0,
+   "PLS-Net v2002": 11,
+   "PLS-Net v2006": 0
+  },
+  "melhor_acc_por_modelo": {
+   "PLS-Net v2028": 3,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 1,
+   "RepNet": 2,
+   "ResNet-8": 0,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 1,
+   "ECN b5 32/7/8": 4,
+   "PLS-Net v2002": 0,
+   "PLS-Net v2006": 0
+  }
+ },
+ "20 (todos)": {
+  "datasets": [
+   "cifar10",
+   "cifar100",
+   "fmnist",
+   "mnist",
+   "kmnist",
+   "svhn",
+   "eurosat",
+   "gtsrb",
+   "bloodmnist",
+   "retinamnist",
+   "dermamnist",
+   "organcmnist",
+   "organsmnist",
+   "octmnist",
+   "pathmnist",
+   "tissuemnist",
+   "pets",
+   "stl10",
+   "imagenette",
+   "tin32"
+  ],
+  "acc_media_por_modelo": {
+   "PLS-Net v2028": 80.81028333333333,
+   "PLS-Net v1": 79.75732333333333,
+   "ResNet-tiny": 80.17170833333333,
+   "RepNet": 80.12588333333333,
+   "ResNet-8": 79.30621666666667,
+   "MobileNetV3-small": 77.20526666666666,
+   "MobileNetV2": 78.85326666666667,
+   "ShuffleNetV2": 78.68778333333333,
+   "GhostNet": 78.02745,
+   "ECN b5 32/7/8": 80.54473333333333,
+   "PLS-Net v2002": 79.85501666666667,
+   "PLS-Net v2006": 80.08876666666667
+  },
+  "E1_v2028_menos_ECN": {
+   "n": 20,
+   "media": 0.26555000000000073,
+   "ic95": [
+    -0.3398724999999993,
+    1.038825000000001
+   ],
+   "p": 0.7088811060457012,
+   "a_frente": 9,
+   "empate": 0,
+   "atras": 11
+  },
+  "E2_v2028_contra": {
+   "ResNet-tiny": {
+    "n": 20,
+    "media": 0.6385749999999998,
+    "ic95": [
+     0.1406490416666669,
+     1.2529185833333325
+    ],
+    "p": 0.01923370361328125,
+    "a_frente": 15,
+    "empate": 0,
+    "atras": 5,
+    "p_holm": 0.0384674072265625,
+    "holm_sig": true
+   },
+   "RepNet": {
+    "n": 20,
+    "media": 0.6844000000000001,
+    "ic95": [
+     0.05878916666666708,
+     1.3495679166666685
+    ],
+    "p": 0.006389617919921875,
+    "a_frente": 17,
+    "empate": 0,
+    "atras": 3,
+    "p_holm": 0.019168853759765625,
+    "holm_sig": true
+   },
+   "ResNet-8": {
+    "n": 20,
+    "media": 1.5040666666666678,
+    "ic95": [
+     0.6877308333333343,
+     2.5496016666666668
+    ],
+    "p": 1.9073486328125e-06,
+    "a_frente": 20,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 1.52587890625e-05,
+    "holm_sig": true
+   },
+   "MobileNetV3-small": {
+    "n": 20,
+    "media": 3.6050166666666668,
+    "ic95": [
+     2.2934612500000005,
+     5.1211262500000005
+    ],
+    "p": 1.9073486328125e-06,
+    "a_frente": 20,
+    "empate": 0,
+    "atras": 0,
+    "p_holm": 1.52587890625e-05,
+    "holm_sig": true
+   },
+   "MobileNetV2": {
+    "n": 20,
+    "media": 1.9570166666666668,
+    "ic95": [
+     0.8465787500000006,
+     3.441741250000001
+    ],
+    "p": 0.000133514404296875,
+    "a_frente": 19,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.0005340576171875,
+    "holm_sig": true
+   },
+   "ShuffleNetV2": {
+    "n": 20,
+    "media": 2.122499999999998,
+    "ic95": [
+     0.9661070833333311,
+     3.520379999999996
+    ],
+    "p": 6.29425048828125e-05,
+    "a_frente": 18,
+    "empate": 0,
+    "atras": 2,
+    "p_holm": 0.000377655029296875,
+    "holm_sig": true
+   },
+   "GhostNet": {
+    "n": 20,
+    "media": 2.7828333333333326,
+    "ic95": [
+     1.5078270833333316,
+     4.18459541666667
+    ],
+    "p": 0.0001049041748046875,
+    "a_frente": 19,
+    "empate": 0,
+    "atras": 1,
+    "p_holm": 0.0005245208740234375,
+    "holm_sig": true
+   },
+   "ECN b5 32/7/8": {
+    "n": 20,
+    "media": 0.26555000000000073,
+    "ic95": [
+     -0.3398724999999993,
+     1.038825000000001
+    ],
+    "p": 0.7088811060457012,
+    "a_frente": 9,
+    "empate": 0,
+    "atras": 11,
+    "p_holm": 0.7088811060457012,
+    "holm_sig": false
+   }
+  },
+  "E3_tempo": {
+   "PLS-Net v2002 / ECN b5 32/7/8": {
+    "n": 20,
+    "razao_geom": 0.029610012605932788,
+    "ic95": [
+     0.028214755335532568,
+     0.03142052548926128
+    ],
+    "p": 1.9073486328125e-06,
+    "mais_rapido": 20
+   },
+   "PLS-Net v2002 / ResNet-8": {
+    "n": 20,
+    "razao_geom": 0.942088013787011,
+    "ic95": [
+     0.9012540046298079,
+     1.0048145380743043
+    ],
+    "p": 0.001209259033203125,
+    "mais_rapido": 18
+   },
+   "PLS-Net v2006 / ECN b5 32/7/8": {
+    "n": 20,
+    "razao_geom": 0.05643505476398096,
+    "ic95": [
+     0.05292009964921116,
+     0.06100172967504063
+    ],
+    "p": 1.9073486328125e-06,
+    "mais_rapido": 20
+   },
+   "PLS-Net v2006 / ResNet-8": {
+    "n": 20,
+    "razao_geom": 1.7955679167764789,
+    "ic95": [
+     1.7073804660986462,
+     1.9233032636136382
+    ],
+    "p": 1.9073486328125e-06,
+    "mais_rapido": 0
+   },
+   "PLS-Net v2028 / ECN b5 32/7/8": {
+    "n": 20,
+    "razao_geom": 0.07209139419682827,
+    "ic95": [
+     0.06734633980640634,
+     0.07845740204989991
+    ],
+    "p": 1.9073486328125e-06,
+    "mais_rapido": 20
+   },
+   "PLS-Net v2028 / ResNet-8": {
+    "n": 20,
+    "razao_geom": 2.293698394320115,
+    "ic95": [
+     2.1814471329080556,
+     2.468025546603677
+    ],
+    "p": 1.9073486328125e-06,
+    "mais_rapido": 0
+   }
+  },
+  "E3_mais_rapido_por_modelo": {
+   "PLS-Net v2028": 0,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 0,
+   "RepNet": 0,
+   "ResNet-8": 2,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 0,
+   "ECN b5 32/7/8": 0,
+   "PLS-Net v2002": 18,
+   "PLS-Net v2006": 0
+  },
+  "melhor_acc_por_modelo": {
+   "PLS-Net v2028": 5,
+   "PLS-Net v1": 0,
+   "ResNet-tiny": 1,
+   "RepNet": 2,
+   "ResNet-8": 0,
+   "MobileNetV3-small": 0,
+   "MobileNetV2": 0,
+   "ShuffleNetV2": 0,
+   "GhostNet": 1,
+   "ECN b5 32/7/8": 11,
+   "PLS-Net v2002": 0,
+   "PLS-Net v2006": 0
+  }
+ },
+ "sensibilidade_sem_Retina_e_Pets": {
+  "datasets": [
+   "cifar10",
+   "cifar100",
+   "fmnist",
+   "mnist",
+   "kmnist",
+   "svhn",
+   "eurosat",
+   "gtsrb",
+   "bloodmnist",
+   "dermamnist",
+   "organcmnist",
+   "organsmnist",
+   "octmnist",
+   "pathmnist",
+   "tissuemnist",
+   "stl10",
+   "imagenette",
+   "tin32"
+  ],
+  "v2028_menos_ECN": {
+   "n": 18,
+   "media": -0.16914814814814724,
+   "ic95": [
+    -0.5002421296296286,
+    0.18006481481481618
+   ],
+   "p": 0.19883149122014465,
+   "a_frente": 7,
+   "empate": 0,
+   "atras": 11
+  }
+ }
+}

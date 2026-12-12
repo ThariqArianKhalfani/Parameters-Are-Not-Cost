@@ -1,0 +1,202 @@
+{
+ "oficial": true,
+ "ecn_status": "R0 menang (tidak ada pembanding kedua)",
+ "lengkap": {
+  "pls2528": 20,
+  "pls2028": 20,
+  "resnettiny": 20,
+  "repnet": 20
+ },
+ "hasil": {
+  "pls2528": {
+   "n": 20,
+   "rata_acc": 81.35421666666666,
+   "lebih_cepat_dari_ECN50": 20,
+   "rasio_waktu_geo": 0.35468054931124376,
+   "rasio_waktu_maks": 0.7446721606881141,
+   "param_tidak_lebih_banyak": 20,
+   "lawan": {
+    "ECN R0 50": {
+     "20": {
+      "n": 20,
+      "rata_selisih": 0.8094833333333323,
+      "ic95": [
+       -0.05494250000000034,
+       2.1580416666666618
+      ],
+      "p": 0.6476554870605469,
+      "di_depan": 11,
+      "di_belakang": 9,
+      "p_holm": 0.6476554870605469,
+      "menang_akurasi": false
+     },
+     "D9": {
+      "n": 9,
+      "rata_selisih": 0.01055555555555385,
+      "ic95": [
+       -0.10559259259259572,
+       0.15882037037037006
+      ],
+      "p": 0.734375,
+      "di_depan": 5,
+      "di_belakang": 4
+     },
+     "C11": {
+      "n": 11,
+      "rata_selisih": 1.4631515151515146,
+      "ic95": [
+       -0.08497499999999798,
+       3.7159704545454515
+      ],
+      "p": 0.2783203125,
+      "di_depan": 6,
+      "di_belakang": 5
+     }
+    }
+   }
+  },
+  "pls2028": {
+   "n": 20,
+   "rata_acc": 81.50856666666667,
+   "lebih_cepat_dari_ECN50": 20,
+   "rasio_waktu_geo": 0.34298187315867756,
+   "rasio_waktu_maks": 0.726219937051008,
+   "param_tidak_lebih_banyak": 1,
+   "lawan": {
+    "ECN R0 50": {
+     "20": {
+      "n": 20,
+      "rata_selisih": 0.9638333333333353,
+      "ic95": [
+       0.08566499999999651,
+       2.2904166666666703
+      ],
+      "p": 0.1402746795029888,
+      "di_depan": 12,
+      "di_belakang": 8,
+      "p_holm": 0.2805493590059776,
+      "menang_akurasi": false
+     },
+     "D9": {
+      "n": 9,
+      "rata_selisih": 0.0498148148148153,
+      "ic95": [
+       -0.026112037037035345,
+       0.13448148148148042
+      ],
+      "p": 0.42578125,
+      "di_depan": 5,
+      "di_belakang": 4
+     },
+     "C11": {
+      "n": 11,
+      "rata_selisih": 1.7116666666666698,
+      "ic95": [
+       0.15286742424242736,
+       3.899056818181821
+      ],
+      "p": 0.1474609375,
+      "di_depan": 7,
+      "di_belakang": 4
+     }
+    }
+   }
+  },
+  "resnettiny": {
+   "n": 20,
+   "rata_acc": 80.95875,
+   "lebih_cepat_dari_ECN50": 20,
+   "rasio_waktu_geo": 0.2834386400843046,
+   "rasio_waktu_maks": 0.3348069484154634,
+   "param_tidak_lebih_banyak": 3,
+   "lawan": {
+    "ECN R0 50": {
+     "20": {
+      "n": 20,
+      "rata_selisih": 0.4140166666666669,
+      "ic95": [
+       -0.6573537499999995,
+       1.8696520833333334
+      ],
+      "p": 0.6742229461669922,
+      "di_depan": 6,
+      "di_belakang": 14
+     },
+     "D9": {
+      "n": 9,
+      "rata_selisih": -0.5345925925925914,
+      "ic95": [
+       -0.8467814814814792,
+       -0.24751851851851983
+      ],
+      "p": 0.00390625,
+      "di_depan": 0,
+      "di_belakang": 9
+     },
+     "C11": {
+      "n": 11,
+      "rata_selisih": 1.1901515151515147,
+      "ic95": [
+       -0.7361893939393964,
+       3.6181378787878793
+      ],
+      "p": 0.4130859375,
+      "di_depan": 6,
+      "di_belakang": 5
+     }
+    }
+   }
+  },
+  "repnet": {
+   "n": 20,
+   "rata_acc": 80.8794,
+   "lebih_cepat_dari_ECN50": 20,
+   "rasio_waktu_geo": 0.2755030679055599,
+   "rasio_waktu_maks": 0.32101310558091595,
+   "param_tidak_lebih_banyak": 1,
+   "lawan": {
+    "ECN R0 50": {
+     "20": {
+      "n": 20,
+      "rata_selisih": 0.33466666666666856,
+      "ic95": [
+       -0.7793379166666641,
+       1.7791962499999991
+      ],
+      "p": 0.4523754119873047,
+      "di_depan": 6,
+      "di_belakang": 14
+     },
+     "D9": {
+      "n": 9,
+      "rata_selisih": -0.6511851851851829,
+      "ic95": [
+       -1.0806416666666623,
+       -0.27962962962962795
+      ],
+      "p": 0.00390625,
+      "di_depan": 0,
+      "di_belakang": 9
+     },
+     "C11": {
+      "n": 11,
+      "rata_selisih": 1.1412727272727288,
+      "ic95": [
+       -0.837898484848482,
+       3.5368318181818172
+      ],
+      "p": 0.6376953125,
+      "di_depan": 6,
+      "di_belakang": 5
+     }
+    }
+   }
+  }
+ },
+ "dugaan": {
+  "H1_v2528_menang_signifikan": false,
+  "H2_v2528_lebih_cepat_20_dari_20": true,
+  "H3_ResNet-tiny_di_atas_ECN50": true,
+  "H4_v2528_v2028_selisih<0,3": true
+ }
+}

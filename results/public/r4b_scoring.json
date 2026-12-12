@@ -1,0 +1,37 @@
+{
+ "P1": {
+  "texto": "PLS-Net nao e mais rapido que ResNet-tiny na inferencia int8 (1 thread): razao >= 0,9 para v2002, v2006 e v2028",
+  "razoes": {
+   "pls2002": 1.1130113999436924,
+   "pls2006": 1.751620832200379,
+   "pls2028": 1.2471495586179318
+  },
+  "cumprida": true
+ },
+ "P2": {
+  "texto": "perda de acuracia int8 <= 1,0 ponto para os 11 modelos",
+  "perdas": {
+   "resnettiny": 0.21999999999999886,
+   "repnet": -0.06999999999999318,
+   "resnet8": -0.14000000000000057,
+   "mbv3small": 0.4399999999999977,
+   "mbv2": 0.18999999999999773,
+   "shufflenetv2": 0.1799999999999926,
+   "ghostnet": 0.29999999999999716,
+   "pls2002": -0.009999999999990905,
+   "pls2006": -0.10999999999999943,
+   "pls2028": 0.0,
+   "ecn": 0.4200000000000017
+  },
+  "maior_perda": 0.4399999999999977,
+  "cumprida": true
+ },
+ "P3": {
+  "texto": "mediana fp32 1 thread do ECN >= 2x a do ResNet-tiny",
+  "razao": 5.565482547578941,
+  "cumprida": true
+ },
+ "nota": "P1 e P3 nao sao limpas: latencias intermediarias do passo que falhou foram vistas antes da v3 (README 30.191); P2 limpa para 10 de 11 (ECN medido depois de ver os outros 10).",
+ "met": 3,
+ "total": 3
+}

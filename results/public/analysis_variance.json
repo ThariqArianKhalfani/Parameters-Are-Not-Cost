@@ -1,0 +1,144 @@
+{
+ "completude": {
+  "pls2028": true,
+  "pls2002": true,
+  "resnettiny": true,
+  "repnet": true,
+  "ecn": true
+ },
+ "n_runs": 75,
+ "oficial": true,
+ "componentes": {
+  "PLS-Net v2028": {
+   "media": 90.23266666666667,
+   "var_seed": 0.10028666666666557,
+   "var_divisao": 0.0,
+   "sd_seed": 0.3166807014433711,
+   "sd_total": 0.3166807014433711,
+   "razao_sd_total_sobre_seed": 1.0
+  },
+  "PLS-Net v2002": {
+   "media": 88.91933333333334,
+   "var_seed": 0.05234666666666608,
+   "var_divisao": 0.008503333333332593,
+   "sd_seed": 0.22879393931366732,
+   "sd_total": 0.24667792767087748,
+   "razao_sd_total_sobre_seed": 1.078166355327673
+  },
+  "ResNet-tiny": {
+   "media": 89.00666666666669,
+   "var_seed": 0.023226666666666226,
+   "var_divisao": 0.006663333333332216,
+   "sd_seed": 0.15240297459914037,
+   "sd_total": 0.17288724649319406,
+   "razao_sd_total_sobre_seed": 1.1344086094640389
+  },
+  "RepNet": {
+   "media": 89.24466666666667,
+   "var_seed": 0.04103333333333354,
+   "var_divisao": 0.0,
+   "sd_seed": 0.20256686138984714,
+   "sd_total": 0.20256686138984714,
+   "razao_sd_total_sobre_seed": 1.0
+  },
+  "ECN b5 32/7/8": {
+   "media": 90.938,
+   "var_seed": 0.04787333333333278,
+   "var_divisao": 0.0,
+   "sd_seed": 0.2187997562460543,
+   "sd_total": 0.2187997562460543,
+   "razao_sd_total_sobre_seed": 1.0
+  }
+ },
+ "contrastes_v2028": {
+  "ResNet-tiny": {
+   "media": 1.2259999999999962,
+   "ic95_divisao_e_seed": [
+    1.0489110654327125,
+    1.40308893456728
+   ],
+   "ic95_so_seed_divisao0": [
+    0.379721028715578,
+    1.6269456379511111
+   ],
+   "largura_ratio": 0.28397280370506395,
+   "cobre_zero_total": false,
+   "cobre_zero_so_seed": false
+  },
+  "RepNet": {
+   "media": 0.9879999999999967,
+   "ic95_divisao_e_seed": [
+    0.8210640333913902,
+    1.154935966608603
+   ],
+   "ic95_so_seed_divisao0": [
+    0.3355207342936378,
+    1.5844792657063782
+   ],
+   "largura_ratio": 0.2673202711058458,
+   "cobre_zero_total": false,
+   "cobre_zero_so_seed": false
+  },
+  "ECN b5 32/7/8": {
+   "media": -0.705333333333337,
+   "ic95_divisao_e_seed": [
+    -0.857055890111754,
+    -0.5536107765549201
+   ],
+   "ic95_so_seed_divisao0": [
+    -1.5099302933891683,
+    -0.21673637327749118
+   ],
+   "largura_ratio": 0.23464780404367291,
+   "cobre_zero_total": false,
+   "cobre_zero_so_seed": false
+  },
+  "PLS-Net v2002": {
+   "media": 1.3133333333333383,
+   "ic95_divisao_e_seed": [
+    1.068631351030973,
+    1.5580353156357036
+   ],
+   "ic95_so_seed_divisao0": [
+    0.47429974019461985,
+    1.7390335931387184
+   ],
+   "largura_ratio": 0.3869620185033207,
+   "cobre_zero_total": false,
+   "cobre_zero_so_seed": false
+  }
+ },
+ "tempo_min_media_geom": {
+  "PLS-Net v2028": 1.3333901701426545,
+  "PLS-Net v2002": 0.544641864416165,
+  "ResNet-tiny": 1.5876228123741833,
+  "RepNet": 1.3924461644746216,
+  "ECN b5 32/7/8": 21.150075646620273
+ },
+ "razao_tempo_sobre_resnettiny": {
+  "PLS-Net v2028": 0.8398658420312436,
+  "PLS-Net v2002": 0.3430549499359295,
+  "ResNet-tiny": 1.0,
+  "RepNet": 0.8770635906851904,
+  "ECN b5 32/7/8": 13.32185169032168
+ },
+ "previsoes": {
+  "V1_var_divisao>=var_seed_em_todos": false,
+  "V2_SD_total_1,3_a_2x": {
+   "razoes": [
+    1.0,
+    1.078166355327673,
+    1.1344086094640389,
+    1.0,
+    1.0
+   ],
+   "ok": false
+  },
+  "V3_IC_v2028-ResNet-tiny_cobre_zero": false,
+  "V4_tempo_inalterado": {
+   "razao_v2028": 0.8398658420312436,
+   "razao_v2002": 0.3430549499359295,
+   "ecn": 13.32185169032168
+  }
+ }
+}

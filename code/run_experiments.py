@@ -2105,10 +2105,84 @@ def stage_XW5(a, st):
 
 Q_STAGES["XW5"] = stage_XW5
 
+# ------------------------------------------------------------------------------------------------ REVISAO MAJOR (README 30.173; protocolo, regras e previsoes gravados ANTES dos dados; desenho em docs/11_RANCANGAN_MAJOR_REVISION.md)
+# RVE1/RVE2: avaliacao final dos modelos com hiperparametros ajustados (selecao so por VALIDACAO, feita por optuna_baselines.py -> results/public/rv_selected_hp.json); modelo cujo vencedor e o proprio R0 nao e reexecutado.
+# RV4: Tiny-ImageNet 64x64, seeds 1 e 2 dos seis bracos de XS64A (seed 0 ja existe) e dois bracos densos novos com stem de passo 2 (3 seeds). RV5: CIFAR-10, 5 divisoes treino/validacao x 3 seeds x 5 modelos, resep R0.
+RV_SELECTED = RESULTS / "public" / "rv_selected_hp.json"
+RV_ALL20 = ("retinamnist", "dermamnist", "bloodmnist", "eurosat", "gtsrb", "pets", "stl10", "organcmnist", "organsmnist", "imagenette", "fmnist", "mnist", "kmnist", "svhn",
+            "octmnist", "pathmnist", "cifar10", "cifar100", "tissuemnist", "tin32")          # pequenos primeiro (como nas ondas XW e XX)
+RV_NON_ECN = ("resnettiny", "repnet", "resnet8", "mbv3small", "mbv2", "shufflenetv2", "ghostnet", "pls2002", "pls2006", "pls2028")
+RV_MODELS = {tag: (model, size, blocks) for tag, model, size, blocks in XX_MODELS}
+RV_MODELS["ecn"] = ("ecn", 32, (5, 7, 8))
+RV4_NEW = (("resnettiny_s2c", "resnettiny_s2c", None, (1, 1, 1)), ("resnet8_s2c", "cifarresnet_s2c", 8, None))
+RV5_MODELS = (("pls2028", "pls", 2028, None), ("pls2002", "pls", 2002, None), ("resnettiny", "resnettiny", None, (1, 1, 1)), ("repnet", "repnet", None, None), ("ecn", "ecn", 32, (5, 7, 8)))
+
+
+def rv_cfg(stage, ds, tag, model, size, blocks, seed, ep, hp, split_seed=0) -> Cfg:
+    """Mesma configuracao de xw_cfg (R0, bf16, CUDA graph; aug 'crop' sem flip nos datasets XW_NOFLIP) com hiperparametros `hp` sobrepostos; CIFAR-10 usa xt_size (como XW6). Sem checkpoint."""
+    sz = size if size is not None else (xt_size(model, blocks) if ds == "cifar10" else xw_fit(model, blocks, ds))
+    kw = {**PROTO_B, **Q_RECIPE, "epochs": ep, "aug": "crop" if ds in XW_NOFLIP else "cropflip", "save_ckpt": False, **hp}
+    t = f"{tag}_E{ep}"
+    if split_seed:
+        kw["split_seed"] = split_seed
+        t += f"_ss{split_seed}"
+    return _pub(stage, t, ds, model, sz, blocks, seed, **kw)
+
+
+def _rv_selected() -> dict:
+    return json.loads(RV_SELECTED.read_text(encoding="utf-8")) if RV_SELECTED.exists() else {}
+
+
+def _rve(stage, tags):
+    sel, out = _rv_selected(), []
+    for ds in RV_ALL20:
+        for seed in (0, 1, 2):
+            for tag in tags:
+                s = sel.get(tag)
+                if s is None or s.get("is_r0"):
+                    continue
+                model, size, blocks = RV_MODELS[tag]
+                out.append(rv_cfg(stage, ds, f"{tag}_tuned", model, size, blocks, seed, 50, s["hp"]))
+    return out
+
+
+def stage_RVE1(a, st):
+    """RVE1 (README 30.173): nove modelos nao-ECN (sete baselines, PLS-Net v2002 e v2006; v2028 idem) com hp selecionados por validacao; 20 datasets x seeds 0, 1, 2 x 50 epocas; so os modelos cujo vencedor nao e R0."""
+    return _rve("RVE1", RV_NON_ECN)
+
+
+def stage_RVE2(a, st):
+    """RVE2 (README 30.173): ECN com hp selecionados por validacao (10 tentativas); 20 datasets x seeds 0, 1, 2 x 50 epocas."""
+    return _rve("RVE2", ("ecn",))
+
+
+def stage_RV4(a, st):
+    """RV4 (README 30.173): Tiny-ImageNet 64x64 (tin64), 50 epocas, R0; seeds 1 e 2 dos 6 bracos de XS64A (seed 0 em XS64A) + 2 bracos densos com stem de passo 2 nas 3 seeds = 18 run."""
+    out = []
+    for seed in (0, 1, 2):
+        for arm in XS64_ARMS + RV4_NEW:
+            if seed == 0 and arm in XS64_ARMS:
+                continue
+            tag, model, size, blocks = arm
+            out.append(rv_cfg("RV4", "tin64", tag, model, size, blocks, seed, 50, {}))
+    return out
+
+
+def stage_RV5(a, st):
+    """RV5 (README 30.173): CIFAR-10, 50 epocas, R0, divisoes treino/validacao 0 a 4 x seeds 0, 1, 2 x 5 modelos (PLS-Net v2028 e v2002, ResNet-tiny, RepNet, ECN) = 75 run; divisao por divisao."""
+    return [rv_cfg("RV5", "cifar10", tag, model, size, blocks, seed, 50, {}, split_seed=ss) for ss in range(5) for seed in (0, 1, 2) for tag, model, size, blocks in RV5_MODELS]
+
+
+for _n, _f in (("RVE1", stage_RVE1), ("RVE2", stage_RVE2), ("RV4", stage_RV4), ("RV5", stage_RV5)):
+    Q_STAGES[_n] = _f
+
+
 STAGES = {"T": stage_T, "S1": stage_S1, "S2a": stage_S2a, "S2": stage_S2, "S2b": stage_S2b, "S3": stage_S3, "S4": stage_S4, "S6": stage_S6, "S7": stage_S7, "S8": stage_S8, "S9": stage_S9, "S10": stage_S10,
           "S11": stage_S11, "S11b": stage_S11b, "S12": stage_S12, "S13": stage_S13, "T2": stage_T2, "S14": stage_S14, "S14b": stage_S14b, "S15": stage_S15, "S16": stage_S16, "S11c": stage_S11c, "T3": stage_T3, "S17": stage_S17, "S17b": stage_S17b, "S18": stage_S18, "S18b": stage_S18b, "T4": stage_T4, "S19": stage_S19, "S20a": stage_S20a, "S20b": stage_S20b, "S15a": stage_S15a, "S15b": stage_S15b,
           "P1a": stage_P1a, "P1b": stage_P1b, "P1c": stage_P1c, "P2a": stage_P2a, "P2b": stage_P2b, "P2c": stage_P2c, "P2d": stage_P2d, "P3a": stage_P3a, "P3b": stage_P3b, **Q_STAGES}
 PHASE2 = {"P1a", "P1b", "P1c", "P2a", "P2b", "P2c", "P2d", "P3a", "P3b", "S15a", "S15b","S7", "S8", "S9", "S10", "S11", "S11b", "S12", "S13", "T2", "S14", "S14b", "S15", "S16", "S11c", "T3", "S17", "S17b", "S18", "S18b", "T4", "S19", "S20a", "S20b"} | set(Q_STAGES)  # tahap Fase 2: berkas keluaran dan kegagalan TERPISAH agar tidak mengganggu pipeline utama (run_all.sh memeriksa failures.jsonl)
+
+PHASE2 |= {"RVE1", "RVE2", "RV4", "RV5"}
 
 
 def out_files(stage: str, worker: int):
